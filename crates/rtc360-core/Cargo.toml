@@ -1,0 +1,14 @@
+# Zweck: Datenmodell und Projektprüfung. Hardware: RTC360-Datenträger. Autor: Codex für Johann Gerner.
+[package]
+name = "rtc360-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+roxmltree.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+openreadout-jpegxr = "=0.4.0"
+image = { version = "=0.25.10", default-features = false, features = ["jpeg", "png", "exr"] }
+e57 = "=0.11.13"
+

@@ -1,0 +1,19 @@
+﻿{
+    "source":  "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv\\0-b4dc664c-1431-49b3-b546-3e434ac5f8dc.scan",
+    "rows":  500,
+    "columns":  16666,
+    "pixel_format":  "Gray32Float",
+    "rust_decoder":  "openreadout-jpegxr 0.4.0",
+    "reference_decoder":  "Windows WIC via WPF WmpBitmapDecoder",
+    "windows_version":  "10.0.22631.0",
+    "comparison":  {
+                       "Samples":  8333000,
+                       "DifferentBitPatterns":  0,
+                       "NonfinitePairs":  0,
+                       "FirstDifference":  -1,
+                       "MaxFiniteAbsoluteDifference":  0
+                   },
+    "rust_sha256":  "b559656b3c52914aa4ea07983a3fc0ced7a606e79813af524be5fdd5301c3b82",
+    "wic_sha256":  "b559656b3c52914aa4ea07983a3fc0ced7a606e79813af524be5fdd5301c3b82",
+    "geometry_verified":  false
+}

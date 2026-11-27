@@ -1,0 +1,205 @@
+{
+  "method": "Nur Strukturhypothesen, keine Messwertdecodierung. Maximal 31 Präfix-/Wertbits. MSB/LSB, vollständiges Raster und gesetzte Maskenbits. Abschluss ohne ganze Restbytes; beliebige bis zu 7 Paddingbits zugelassen. Kontrollzeile ist unmittelbar benachbart, kein unabhängiger Scan. Einzelne Längentreffer sind kein Codecnachweis.",
+  "rows": [
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv\\0-b4dc664c-1431-49b3-b546-3e434ac5f8dc.scan",
+      "global_row": 253,
+      "roles": [
+        "range_extreme"
+      ],
+      "block_bytes": 8293,
+      "sha256": "16244d5f9f38cb0b93216b8dbe575fb1fa118313000e0858027bcc690b1f98b8",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv\\0-b4dc664c-1431-49b3-b546-3e434ac5f8dc.scan",
+      "global_row": 254,
+      "roles": [
+        "adjacent_control"
+      ],
+      "block_bytes": 8361,
+      "sha256": "6281aeb87a260cf530470fe560fb507449a5989cc877678a655269caf6af7011",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv\\15-f296aed2-1fc2-4b66-a2a8-a83b54968872.scan",
+      "global_row": 7940,
+      "roles": [
+        "range_extreme"
+      ],
+      "block_bytes": 7475,
+      "sha256": "72a1e5056bd32e8d6bed2d1a09a253fd5096242b575f9b2284002ab505ce7915",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv\\15-f296aed2-1fc2-4b66-a2a8-a83b54968872.scan",
+      "global_row": 7941,
+      "roles": [
+        "adjacent_control"
+      ],
+      "block_bytes": 7470,
+      "sha256": "28755bc141e33886456ebbd96315a0b7f08f93491d3e8ff8d533b0c4c0e6dc45",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv\\3-5b9c1fcc-079f-4994-b5dc-0f97a3ba04f0.scan",
+      "global_row": 1515,
+      "roles": [
+        "range_extreme"
+      ],
+      "block_bytes": 7527,
+      "sha256": "4761954b2c328934b8e36a77a6fb5dd6d82281f239b8f854e6b40152cc751eca",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv\\3-5b9c1fcc-079f-4994-b5dc-0f97a3ba04f0.scan",
+      "global_row": 1516,
+      "roles": [
+        "adjacent_control"
+      ],
+      "block_bytes": 7437,
+      "sha256": "3121237cb6f7d998a1359add393e02763f409f5e4f7159077ed94e4cbcf12366",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd\\1-5e83cb63-99fe-4f47-a123-f4c1ff624098.scan",
+      "global_row": 542,
+      "roles": [
+        "range_extreme"
+      ],
+      "block_bytes": 7985,
+      "sha256": "ac2d5a765f0f1a741a0e6b149f778d6b4a27f1404ddf5662f70d27bc2b9c24f9",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd\\1-5e83cb63-99fe-4f47-a123-f4c1ff624098.scan",
+      "global_row": 543,
+      "roles": [
+        "adjacent_control"
+      ],
+      "block_bytes": 8057,
+      "sha256": "9bb5aa91c0c9181ab82895f4ddebcaefa8bcda1f95d3c5fd0d8ce1e15ae1e412",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd\\3-4c623cd4-28b6-4d12-94d3-77a43ee37d74.scan",
+      "global_row": 1915,
+      "roles": [
+        "range_extreme"
+      ],
+      "block_bytes": 7807,
+      "sha256": "dfb18e16532a3ea57dce5360391628f82e98f300dea914a492d06a3ee4d85b99",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd\\3-4c623cd4-28b6-4d12-94d3-77a43ee37d74.scan",
+      "global_row": 1916,
+      "roles": [
+        "adjacent_control"
+      ],
+      "block_bytes": 7749,
+      "sha256": "c1ce7cc62f58f398a96eedbba3c65e2132ab10a227ba7b7917380387f3afd931",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd\\16-581ca07c-2c51-449f-9df3-5df819fe6520.scan",
+      "global_row": 8022,
+      "roles": [
+        "range_extreme"
+      ],
+      "block_bytes": 10622,
+      "sha256": "fc044706149a1387921b4c30549926752701be5f8c7d6483e1d57d1c69580b94",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd\\16-581ca07c-2c51-449f-9df3-5df819fe6520.scan",
+      "global_row": 8023,
+      "roles": [
+        "adjacent_control"
+      ],
+      "block_bytes": 10520,
+      "sha256": "d65992a789b0c29052bebe5f38631b8c5b2449fbaad143228f1c2a269d6ca5e6",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN\\1-38361099-0d74-49d4-9764-f144574b27f7.scan",
+      "global_row": 500,
+      "roles": [
+        "range_extreme"
+      ],
+      "block_bytes": 8423,
+      "sha256": "b36a9e816df8ccccc7ead3e3f6a063054f758e0c835ff3dc034a05d5d607695e",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN\\1-38361099-0d74-49d4-9764-f144574b27f7.scan",
+      "global_row": 501,
+      "roles": [
+        "adjacent_control"
+      ],
+      "block_bytes": 8361,
+      "sha256": "17c09cb9397832c1171f4711c335e88fc3a4a1d539b5a4f5947e98990b666517",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN\\10-007af04b-3fcb-495d-ab57-f922056c70e1.scan",
+      "global_row": 5017,
+      "roles": [
+        "range_extreme"
+      ],
+      "block_bytes": 7440,
+      "sha256": "4f1e552182a5ec094ebde9b3d43b985493f069ccf3badd53a750ab3b57265888",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN\\10-007af04b-3fcb-495d-ab57-f922056c70e1.scan",
+      "global_row": 5018,
+      "roles": [
+        "adjacent_control"
+      ],
+      "block_bytes": 7488,
+      "sha256": "30e56814eecda45d87818a513bde9a72c8eef830f4faeec5028f3d23bbd71ccb",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN\\10-007af04b-3fcb-495d-ab57-f922056c70e1.scan",
+      "global_row": 5295,
+      "roles": [
+        "range_extreme"
+      ],
+      "block_bytes": 7275,
+      "sha256": "634f8a6bb8f873ca76f6bb6ca94e7d4c1fea2c15f4810e057867d33d05aff130",
+      "candidates_tested": 730,
+      "length_compatible": []
+    },
+    {
+      "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN\\10-007af04b-3fcb-495d-ab57-f922056c70e1.scan",
+      "global_row": 5296,
+      "roles": [
+        "adjacent_control"
+      ],
+      "block_bytes": 7328,
+      "sha256": "487bdb1dfbd2c8c16a15f3d660bb5b6860b603fd53d564d025f76392a21bad60",
+      "candidates_tested": 730,
+      "length_compatible": []
+    }
+  ],
+  "candidate_matches": {},
+  "compatible_with_all_rows": []
+}

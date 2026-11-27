@@ -1,0 +1,548 @@
+﻿[
+    {
+        "file":  "0-b4dc664c-1431-49b3-b546-3e434ac5f8dc.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1422836,
+                                             "intensity_offset":  12426778,
+                                             "range_bytes":  12426734,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12476042,
+                                             "trailing_offset":  13849614
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  100321,
+                           "non_finite":  0,
+                           "positive_finite":  8232678,
+                           "positive_max_raw":  67.125,
+                           "positive_min_raw":  0.0012664794921875,
+                           "samples":  8333000,
+                           "zero":  1
+                       }
+    },
+    {
+        "file":  "1-da8e85c9-0f8e-442c-80a3-87e5a929c66e.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1307583,
+                                             "intensity_offset":  12670114,
+                                             "range_bytes":  12670070,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  11788296,
+                                             "trailing_offset":  13977697
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  109540,
+                           "non_finite":  0,
+                           "positive_finite":  8223460,
+                           "positive_max_raw":  68.2578125,
+                           "positive_min_raw":  0.001068115234375,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "10-0687b1f1-bb85-46d0-b55c-b4975d744292.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  929883,
+                                             "intensity_offset":  12374020,
+                                             "range_bytes":  12373976,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12297413,
+                                             "trailing_offset":  13303903
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  131045,
+                           "non_finite":  0,
+                           "positive_finite":  8201954,
+                           "positive_max_raw":  67.2265625,
+                           "positive_min_raw":  0.0010223388671875,
+                           "samples":  8333000,
+                           "zero":  1
+                       }
+    },
+    {
+        "file":  "11-ea9f9e4e-90ea-47e2-ab5f-69d1426cb5a5.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1003135,
+                                             "intensity_offset":  12418368,
+                                             "range_bytes":  12418324,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12378433,
+                                             "trailing_offset":  13421503
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  120719,
+                           "non_finite":  0,
+                           "positive_finite":  8212281,
+                           "positive_max_raw":  67.8984375,
+                           "positive_min_raw":  0.001007080078125,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "12-810a1da2-fe80-4161-9bf2-9e0f2df265cd.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1093624,
+                                             "intensity_offset":  11930719,
+                                             "range_bytes":  11930675,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12909733,
+                                             "trailing_offset":  13024343
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  101979,
+                           "non_finite":  0,
+                           "positive_finite":  8231021,
+                           "positive_max_raw":  67.375,
+                           "positive_min_raw":  0.00201416015625,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "13-33b03378-95fa-470f-819b-1aac62263a65.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1270384,
+                                             "intensity_offset":  12071828,
+                                             "range_bytes":  12071784,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12629023,
+                                             "trailing_offset":  13342212
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  110750,
+                           "non_finite":  0,
+                           "positive_finite":  8222250,
+                           "positive_max_raw":  67.8046875,
+                           "positive_min_raw":  0.001678466796875,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "14-131308cc-7ccb-4b5b-a563-3b5d1195af89.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1364927,
+                                             "intensity_offset":  11848650,
+                                             "range_bytes":  11848606,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12624144,
+                                             "trailing_offset":  13213577
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  107838,
+                           "non_finite":  0,
+                           "positive_finite":  8225162,
+                           "positive_max_raw":  67.953125,
+                           "positive_min_raw":  0.002044677734375,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "15-f296aed2-1fc2-4b66-a2a8-a83b54968872.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1286576,
+                                             "intensity_offset":  12408925,
+                                             "range_bytes":  12408881,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12072468,
+                                             "trailing_offset":  13695501
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  110911,
+                           "non_finite":  0,
+                           "positive_finite":  8222089,
+                           "positive_max_raw":  67.4296875,
+                           "positive_min_raw":  0.0045623779296875,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "16-78c1284d-0707-44de-a539-b98a104e9d3d.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1264566,
+                                             "intensity_offset":  12751572,
+                                             "range_bytes":  12751528,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  11734780,
+                                             "trailing_offset":  14016138
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  115562,
+                           "non_finite":  0,
+                           "positive_finite":  8217438,
+                           "positive_max_raw":  66.2890625,
+                           "positive_min_raw":  0.0010986328125,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "17-d23149ab-5109-4ab6-9025-1eaacdc03010.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1227942,
+                                             "intensity_offset":  12795550,
+                                             "range_bytes":  12795506,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  11794796,
+                                             "trailing_offset":  14023492
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  117095,
+                           "non_finite":  0,
+                           "positive_finite":  8215905,
+                           "positive_max_raw":  68.5859375,
+                           "positive_min_raw":  0.002166748046875,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "18-72153554-a797-4e51-a061-8ee710f60551.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1173483,
+                                             "intensity_offset":  12653347,
+                                             "range_bytes":  12653303,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  11572128,
+                                             "trailing_offset":  13826830
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  125025,
+                           "non_finite":  0,
+                           "positive_finite":  8207975,
+                           "positive_max_raw":  68.3828125,
+                           "positive_min_raw":  0.0010528564453125,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "19-a10a3d36-c4b7-4733-8fbc-e3a43f986541.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1345259,
+                                             "intensity_offset":  12371976,
+                                             "range_bytes":  12371932,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12347797,
+                                             "trailing_offset":  13717235
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  113372,
+                           "non_finite":  0,
+                           "positive_finite":  8219628,
+                           "positive_max_raw":  68.359375,
+                           "positive_min_raw":  0.0012969970703125,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "2-34f80e17-95ee-411f-94ee-87fa9728a5d1.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1265223,
+                                             "intensity_offset":  12732278,
+                                             "range_bytes":  12732234,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  11830810,
+                                             "trailing_offset":  13997501
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  115647,
+                           "non_finite":  0,
+                           "positive_finite":  8217353,
+                           "positive_max_raw":  68.5234375,
+                           "positive_min_raw":  0.0010833740234375,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "20-b66a00f3-93d2-44dd-9cfd-2ebafdd3584a.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  486984,
+                                             "intensity_offset":  4302725,
+                                             "range_bytes":  4302681,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  167,
+                                             "trailing_bytes":  4200579,
+                                             "trailing_offset":  4789709
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  35965,
+                           "non_finite":  0,
+                           "positive_finite":  2747257,
+                           "positive_max_raw":  67.3203125,
+                           "positive_min_raw":  0.00140380859375,
+                           "samples":  2783222,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "3-5b9c1fcc-079f-4994-b5dc-0f97a3ba04f0.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1246708,
+                                             "intensity_offset":  12800060,
+                                             "range_bytes":  12800016,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  11989304,
+                                             "trailing_offset":  14046768
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  117772,
+                           "non_finite":  0,
+                           "positive_finite":  8215228,
+                           "positive_max_raw":  67.21875,
+                           "positive_min_raw":  0.00164794921875,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "4-878e3e7d-4a78-4729-884a-e83e76e5c570.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1299886,
+                                             "intensity_offset":  12846388,
+                                             "range_bytes":  12846344,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12009089,
+                                             "trailing_offset":  14146274
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  110361,
+                           "non_finite":  0,
+                           "positive_finite":  8222639,
+                           "positive_max_raw":  66.328125,
+                           "positive_min_raw":  0.0013580322265625,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "5-8cde008c-40cf-497b-b026-1e29147f55f0.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1203715,
+                                             "intensity_offset":  12794408,
+                                             "range_bytes":  12794364,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12067373,
+                                             "trailing_offset":  13998123
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  113347,
+                           "non_finite":  0,
+                           "positive_finite":  8219653,
+                           "positive_max_raw":  67.765625,
+                           "positive_min_raw":  0.001068115234375,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "6-5ee41c01-3fe6-4840-b386-0d6a072682aa.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1108661,
+                                             "intensity_offset":  12693586,
+                                             "range_bytes":  12693542,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12133483,
+                                             "trailing_offset":  13802247
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  113886,
+                           "non_finite":  0,
+                           "positive_finite":  8219114,
+                           "positive_max_raw":  69.015625,
+                           "positive_min_raw":  0.0010986328125,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "7-42f53711-4a1a-4306-8983-4188781ee242.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  1144973,
+                                             "intensity_offset":  12288164,
+                                             "range_bytes":  12288120,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12631573,
+                                             "trailing_offset":  13433137
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  109980,
+                           "non_finite":  0,
+                           "positive_finite":  8223020,
+                           "positive_max_raw":  66.234375,
+                           "positive_min_raw":  0.001953125,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "8-6701fc86-ea97-4035-b77d-0fb3e24f68e2.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  999624,
+                                             "intensity_offset":  12390092,
+                                             "range_bytes":  12390048,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12414713,
+                                             "trailing_offset":  13389716
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  115678,
+                           "non_finite":  0,
+                           "positive_finite":  8217322,
+                           "positive_max_raw":  70.515625,
+                           "positive_min_raw":  0.001007080078125,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    },
+    {
+        "file":  "9-b0dfa533-aeaf-4483-8048-e582a8f5521f.scan",
+        "statistics":  {
+                           "container":  {
+                                             "columns":  16666,
+                                             "header_field_1":  6,
+                                             "intensity_bytes":  925957,
+                                             "intensity_offset":  12490333,
+                                             "range_bytes":  12490289,
+                                             "range_offset":  28,
+                                             "reserved":  2162433,
+                                             "rows":  500,
+                                             "trailing_bytes":  12381260,
+                                             "trailing_offset":  13416290
+                                         },
+                           "intensity_max":  255,
+                           "intensity_min":  0,
+                           "negative":  128802,
+                           "non_finite":  0,
+                           "positive_finite":  8204198,
+                           "positive_max_raw":  67.71875,
+                           "positive_min_raw":  0.001007080078125,
+                           "samples":  8333000,
+                           "zero":  0
+                       }
+    }
+]

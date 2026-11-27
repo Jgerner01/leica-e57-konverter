@@ -1,0 +1,50 @@
+[
+  {
+    "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv",
+    "report": "docs\\control-windows\\transfer-setup-001-controls.json",
+    "selection": "control_points",
+    "records_read": 53632254,
+    "windows": 20,
+    "unique_requested_reference_cells": 500,
+    "missing_reference_cells": 51,
+    "invalid_reference_cells": 0,
+    "neighbor_occurrences": 429,
+    "neighbor_occurrences_at_least_10mm": 41,
+    "large_neighbor_occurrences_same_sign": 12,
+    "windows_without_large_neighbors": 11,
+    "windows_with_lower_e57_variation": 18,
+    "median_e57_to_raw_variation_ratio": 0.9488795364499427
+  },
+  {
+    "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd",
+    "report": "docs\\control-windows\\transfer-setup-005-controls.json",
+    "selection": "control_points",
+    "records_read": 60222008,
+    "windows": 20,
+    "unique_requested_reference_cells": 495,
+    "missing_reference_cells": 82,
+    "invalid_reference_cells": 0,
+    "neighbor_occurrences": 393,
+    "neighbor_occurrences_at_least_10mm": 47,
+    "large_neighbor_occurrences_same_sign": 22,
+    "windows_without_large_neighbors": 11,
+    "windows_with_lower_e57_variation": 19,
+    "median_e57_to_raw_variation_ratio": 0.9074761667095478
+  },
+  {
+    "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN",
+    "report": "docs\\control-windows\\transfer-setup-009-controls.json",
+    "selection": "control_points",
+    "records_read": 58440120,
+    "windows": 20,
+    "unique_requested_reference_cells": 500,
+    "missing_reference_cells": 80,
+    "invalid_reference_cells": 0,
+    "neighbor_occurrences": 400,
+    "neighbor_occurrences_at_least_10mm": 50,
+    "large_neighbor_occurrences_same_sign": 30,
+    "windows_without_large_neighbors": 12,
+    "windows_with_lower_e57_variation": 16,
+    "median_e57_to_raw_variation_ratio": 0.960624307456637
+  }
+]

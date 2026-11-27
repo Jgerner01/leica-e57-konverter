@@ -1,0 +1,1315 @@
+{
+  "profile_report": "D:\\NextCloud\\johanngerner\\Rust-Programme\\LEICA-E57 Konverter\\docs\\e57-test-direction-comparison.json",
+  "source_metadata": {
+    "setup": "D:\\E57-Test\\RTC360Store\\Job 001-HgKx\\Setup 001-zBUd",
+    "attributes": {
+      "Id": "ac01832d-2d77-4b14-aa0e-754c306d2d0e",
+      "Name": "Setup 001",
+      "CreatorDevice": "RTC360-2985738",
+      "Creation": "10/11/2026 15:20:48.232000",
+      "Temperature": "22C",
+      "WarmUpState": "0.045793",
+      "ApiVersion": "5.10.228"
+    },
+    "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+    "kinematic_parameters": {
+      "Lambda1": {
+        "Base": [
+          "Angle",
+          "-3.27091arcmin"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Lambda2": {
+        "Base": [
+          "Angle",
+          "42.8802arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Mu": {
+        "Base": [
+          "Angle",
+          "89.9291deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.947993arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-4.00009arcsec"
+        ]
+      },
+      "Epsilon": {
+        "Base": [
+          "Angle",
+          "89.9879deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.37699arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Soy": {
+        "Base": [
+          "Distance",
+          "-6.21836um"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "DeltaElevation": {
+        "Base": [
+          "Angle",
+          "0arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "-0.198arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-1.5arcsec"
+        ]
+      },
+      "ParaboloidRadius": {
+        "Base": [
+          "Distance",
+          "90mm"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "RangeScale": {
+        "Base": [
+          "float",
+          "1"
+        ],
+        "TemperatureGradient": [
+          "float",
+          "0"
+        ],
+        "WarmupExpScaleFactor": [
+          "float",
+          "0"
+        ]
+      },
+      "RangeOffset": {
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ],
+        "Base": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "Vertex": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90.1142mm"
+          ],
+          "y": [
+            "Distance",
+            "-45mm"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        }
+      },
+      "Laser": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90mm"
+          ],
+          "y": [
+            "Distance",
+            "3.89195um"
+          ],
+          "z": [
+            "Distance",
+            "11.0741um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0.055851um"
+          ],
+          "z": [
+            "Distance",
+            "-0.29627um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "-4.8um"
+          ]
+        }
+      },
+      "IntensityNormalization": {
+        "0": {
+          "x": [
+            "float",
+            "0"
+          ],
+          "y": [
+            "float",
+            "0"
+          ]
+        },
+        "1": {
+          "x": [
+            "float",
+            "1"
+          ],
+          "y": [
+            "float",
+            "1"
+          ]
+        }
+      },
+      "CalibrationTemperature": [
+        "Warming",
+        "37.5C"
+      ],
+      "CooldownExpStretchFactor": [
+        "float",
+        "67"
+      ],
+      "WarmupExpStretchFactor": [
+        "float",
+        "32"
+      ]
+    }
+  },
+  "setups": [
+    {
+      "metadata": {
+        "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv",
+        "attributes": {
+          "Id": "05e6608c-dcee-4d39-b8f1-5a672aa7d4f1",
+          "Name": "Setup 001",
+          "CreatorDevice": "RTC360-2985738",
+          "Creation": "03/07/2026 14:07:11.096000",
+          "Temperature": "32.75C",
+          "WarmUpState": "0.22715",
+          "ApiVersion": "5.10.228"
+        },
+        "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+        "kinematic_parameters": {
+          "Lambda1": {
+            "Base": [
+              "Angle",
+              "-3.27091arcmin"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "0arcsec"
+            ]
+          },
+          "Lambda2": {
+            "Base": [
+              "Angle",
+              "42.8802arcsec"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "0arcsec"
+            ]
+          },
+          "Mu": {
+            "Base": [
+              "Angle",
+              "89.9291deg"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0.947993arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "-4.00009arcsec"
+            ]
+          },
+          "Epsilon": {
+            "Base": [
+              "Angle",
+              "89.9879deg"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0.37699arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "0arcsec"
+            ]
+          },
+          "Soy": {
+            "Base": [
+              "Distance",
+              "-6.21836um"
+            ],
+            "TemperatureGradient": [
+              "Distance",
+              "0um"
+            ],
+            "WarmupExpScaleFactor": [
+              "Distance",
+              "0um"
+            ]
+          },
+          "DeltaElevation": {
+            "Base": [
+              "Angle",
+              "0arcsec"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "-0.198arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "-1.5arcsec"
+            ]
+          },
+          "ParaboloidRadius": {
+            "Base": [
+              "Distance",
+              "90mm"
+            ],
+            "TemperatureGradient": [
+              "Distance",
+              "0um"
+            ],
+            "WarmupExpScaleFactor": [
+              "Distance",
+              "0um"
+            ]
+          },
+          "RangeScale": {
+            "Base": [
+              "float",
+              "1"
+            ],
+            "TemperatureGradient": [
+              "float",
+              "0"
+            ],
+            "WarmupExpScaleFactor": [
+              "float",
+              "0"
+            ]
+          },
+          "RangeOffset": {
+            "TemperatureGradient": [
+              "Distance",
+              "0um"
+            ],
+            "WarmupExpScaleFactor": [
+              "Distance",
+              "0um"
+            ],
+            "Base": [
+              "Distance",
+              "0um"
+            ]
+          },
+          "Vertex": {
+            "Base": {
+              "x": [
+                "Distance",
+                "-90.1142mm"
+              ],
+              "y": [
+                "Distance",
+                "-45mm"
+              ],
+              "z": [
+                "Distance",
+                "0um"
+              ]
+            },
+            "TemperatureGradient": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0um"
+              ],
+              "z": [
+                "Distance",
+                "0um"
+              ]
+            },
+            "WarmupExpScaleFactor": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0um"
+              ],
+              "z": [
+                "Distance",
+                "0um"
+              ]
+            }
+          },
+          "Laser": {
+            "Base": {
+              "x": [
+                "Distance",
+                "-90mm"
+              ],
+              "y": [
+                "Distance",
+                "3.89195um"
+              ],
+              "z": [
+                "Distance",
+                "11.0741um"
+              ]
+            },
+            "TemperatureGradient": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0.055851um"
+              ],
+              "z": [
+                "Distance",
+                "-0.29627um"
+              ]
+            },
+            "WarmupExpScaleFactor": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0um"
+              ],
+              "z": [
+                "Distance",
+                "-4.8um"
+              ]
+            }
+          },
+          "IntensityNormalization": {
+            "0": {
+              "x": [
+                "float",
+                "0"
+              ],
+              "y": [
+                "float",
+                "0"
+              ]
+            },
+            "1": {
+              "x": [
+                "float",
+                "1"
+              ],
+              "y": [
+                "float",
+                "1"
+              ]
+            }
+          },
+          "CalibrationTemperature": [
+            "Warming",
+            "37.5C"
+          ],
+          "CooldownExpStretchFactor": [
+            "float",
+            "67"
+          ],
+          "WarmupExpStretchFactor": [
+            "float",
+            "32"
+          ]
+        }
+      },
+      "same_kinematic_parameters": true,
+      "report": "docs\\control-analysis\\transfer-setup-001.json",
+      "reference_records_read": 53632254,
+      "frozen_all_slices": {
+        "count": 52369,
+        "coefficients_rad": [
+          0.0013126456268464212,
+          -0.0004650048259425312,
+          -6.379203348791382e-05,
+          2.0169552077520455e-05,
+          7.462461755038363e-05,
+          -0.00022999167764874005
+        ],
+        "baseline_xyz_rms_m": 0.022890614340550168,
+        "fitted_xyz_rms_m": 0.00413922366660581,
+        "fitted_direction_rms_arcsec": 29.4679363194201,
+        "fitted_xyz_max_m": 0.21033105067776972
+      },
+      "local_fit_held_out_slices": {
+        "count": 25718,
+        "coefficients_rad": [
+          0.0012447567046249865,
+          -0.0004276685487702631,
+          -5.592715864759607e-05,
+          8.262825999961839e-06,
+          4.72025523543632e-05,
+          -0.0001863305124781334
+        ],
+        "baseline_xyz_rms_m": 0.02257506156838344,
+        "fitted_xyz_rms_m": 0.0035539483395750984,
+        "fitted_direction_rms_arcsec": 22.276735557810433,
+        "fitted_xyz_max_m": 0.17288208902847535
+      },
+      "range_error_distribution": [
+        {
+          "absolute_error_lower_inclusive_m": 0.0,
+          "absolute_error_upper_exclusive_m": 0.001,
+          "count": 47357,
+          "range_rms_m": 0.0003726474942958637,
+          "squared_error_fraction": 0.008471249506504686
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.001,
+          "absolute_error_upper_exclusive_m": 0.002,
+          "count": 2217,
+          "range_rms_m": 0.0013690511431963094,
+          "squared_error_fraction": 0.00535268784997506
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.002,
+          "absolute_error_upper_exclusive_m": 0.005,
+          "count": 1445,
+          "range_rms_m": 0.0032893422407998373,
+          "squared_error_fraction": 0.020139693247120654
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.005,
+          "absolute_error_upper_exclusive_m": 0.01,
+          "count": 646,
+          "range_rms_m": 0.0072117754481331444,
+          "squared_error_fraction": 0.04327965492406827
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.01,
+          "absolute_error_upper_exclusive_m": 0.05,
+          "count": 658,
+          "range_rms_m": 0.022255456933015193,
+          "squared_error_fraction": 0.41982259067360334
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.05,
+          "absolute_error_upper_exclusive_m": 0.1,
+          "count": 33,
+          "range_rms_m": 0.07040099883603229,
+          "squared_error_fraction": 0.21068735046718456
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.1,
+          "absolute_error_upper_exclusive_m": null,
+          "count": 13,
+          "range_rms_m": 0.13210514931553777,
+          "squared_error_fraction": 0.2922467733315436
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd",
+        "attributes": {
+          "Id": "fe3ccf75-2040-43d9-a748-3acdb9e48eeb",
+          "Name": "Setup 005",
+          "CreatorDevice": "RTC360-2985738",
+          "Creation": "03/07/2026 14:27:46.178000",
+          "Temperature": "35.75C",
+          "WarmUpState": "0.593569",
+          "ApiVersion": "5.10.228"
+        },
+        "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+        "kinematic_parameters": {
+          "Lambda1": {
+            "Base": [
+              "Angle",
+              "-3.27091arcmin"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "0arcsec"
+            ]
+          },
+          "Lambda2": {
+            "Base": [
+              "Angle",
+              "42.8802arcsec"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "0arcsec"
+            ]
+          },
+          "Mu": {
+            "Base": [
+              "Angle",
+              "89.9291deg"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0.947993arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "-4.00009arcsec"
+            ]
+          },
+          "Epsilon": {
+            "Base": [
+              "Angle",
+              "89.9879deg"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0.37699arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "0arcsec"
+            ]
+          },
+          "Soy": {
+            "Base": [
+              "Distance",
+              "-6.21836um"
+            ],
+            "TemperatureGradient": [
+              "Distance",
+              "0um"
+            ],
+            "WarmupExpScaleFactor": [
+              "Distance",
+              "0um"
+            ]
+          },
+          "DeltaElevation": {
+            "Base": [
+              "Angle",
+              "0arcsec"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "-0.198arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "-1.5arcsec"
+            ]
+          },
+          "ParaboloidRadius": {
+            "Base": [
+              "Distance",
+              "90mm"
+            ],
+            "TemperatureGradient": [
+              "Distance",
+              "0um"
+            ],
+            "WarmupExpScaleFactor": [
+              "Distance",
+              "0um"
+            ]
+          },
+          "RangeScale": {
+            "Base": [
+              "float",
+              "1"
+            ],
+            "TemperatureGradient": [
+              "float",
+              "0"
+            ],
+            "WarmupExpScaleFactor": [
+              "float",
+              "0"
+            ]
+          },
+          "RangeOffset": {
+            "TemperatureGradient": [
+              "Distance",
+              "0um"
+            ],
+            "WarmupExpScaleFactor": [
+              "Distance",
+              "0um"
+            ],
+            "Base": [
+              "Distance",
+              "0um"
+            ]
+          },
+          "Vertex": {
+            "Base": {
+              "x": [
+                "Distance",
+                "-90.1142mm"
+              ],
+              "y": [
+                "Distance",
+                "-45mm"
+              ],
+              "z": [
+                "Distance",
+                "0um"
+              ]
+            },
+            "TemperatureGradient": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0um"
+              ],
+              "z": [
+                "Distance",
+                "0um"
+              ]
+            },
+            "WarmupExpScaleFactor": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0um"
+              ],
+              "z": [
+                "Distance",
+                "0um"
+              ]
+            }
+          },
+          "Laser": {
+            "Base": {
+              "x": [
+                "Distance",
+                "-90mm"
+              ],
+              "y": [
+                "Distance",
+                "3.89195um"
+              ],
+              "z": [
+                "Distance",
+                "11.0741um"
+              ]
+            },
+            "TemperatureGradient": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0.055851um"
+              ],
+              "z": [
+                "Distance",
+                "-0.29627um"
+              ]
+            },
+            "WarmupExpScaleFactor": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0um"
+              ],
+              "z": [
+                "Distance",
+                "-4.8um"
+              ]
+            }
+          },
+          "IntensityNormalization": {
+            "0": {
+              "x": [
+                "float",
+                "0"
+              ],
+              "y": [
+                "float",
+                "0"
+              ]
+            },
+            "1": {
+              "x": [
+                "float",
+                "1"
+              ],
+              "y": [
+                "float",
+                "1"
+              ]
+            }
+          },
+          "CalibrationTemperature": [
+            "Warming",
+            "37.5C"
+          ],
+          "CooldownExpStretchFactor": [
+            "float",
+            "67"
+          ],
+          "WarmupExpStretchFactor": [
+            "float",
+            "32"
+          ]
+        }
+      },
+      "same_kinematic_parameters": true,
+      "report": "docs\\control-analysis\\transfer-setup-005.json",
+      "reference_records_read": 60222008,
+      "frozen_all_slices": {
+        "count": 58798,
+        "coefficients_rad": [
+          0.0013126456268464212,
+          -0.0004650048259425312,
+          -6.379203348791382e-05,
+          2.0169552077520455e-05,
+          7.462461755038363e-05,
+          -0.00022999167764874005
+        ],
+        "baseline_xyz_rms_m": 0.018140106962360816,
+        "fitted_xyz_rms_m": 0.0035380865019919096,
+        "fitted_direction_rms_arcsec": 34.52889533528956,
+        "fitted_xyz_max_m": 0.17308581206238638
+      },
+      "local_fit_held_out_slices": {
+        "count": 29095,
+        "coefficients_rad": [
+          0.0012442635787099066,
+          -0.0003852959804928213,
+          -6.0419534694321167e-05,
+          2.131855010172413e-05,
+          7.70125722785314e-05,
+          -0.00015047720073109385
+        ],
+        "baseline_xyz_rms_m": 0.018267914452797965,
+        "fitted_xyz_rms_m": 0.003402551874856242,
+        "fitted_direction_rms_arcsec": 23.157065946984275,
+        "fitted_xyz_max_m": 0.17300482824216795
+      },
+      "range_error_distribution": [
+        {
+          "absolute_error_lower_inclusive_m": 0.0,
+          "absolute_error_upper_exclusive_m": 0.001,
+          "count": 54766,
+          "range_rms_m": 0.00039508924123887544,
+          "squared_error_fraction": 0.014792212107240955
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.001,
+          "absolute_error_upper_exclusive_m": 0.002,
+          "count": 2140,
+          "range_rms_m": 0.001315595324229375,
+          "squared_error_fraction": 0.006408997652062449
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.002,
+          "absolute_error_upper_exclusive_m": 0.005,
+          "count": 935,
+          "range_rms_m": 0.003210880024289189,
+          "squared_error_fraction": 0.016679824009128843
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.005,
+          "absolute_error_upper_exclusive_m": 0.01,
+          "count": 415,
+          "range_rms_m": 0.0071359499568493774,
+          "squared_error_fraction": 0.03656649927491501
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.01,
+          "absolute_error_upper_exclusive_m": 0.05,
+          "count": 503,
+          "range_rms_m": 0.022975343063550892,
+          "squared_error_fraction": 0.4594345922284082
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.05,
+          "absolute_error_upper_exclusive_m": 0.1,
+          "count": 32,
+          "range_rms_m": 0.06868341292810184,
+          "squared_error_fraction": 0.2612073599515816
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.1,
+          "absolute_error_upper_exclusive_m": null,
+          "count": 7,
+          "range_rms_m": 0.13006703909742484,
+          "squared_error_fraction": 0.204910514776663
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN",
+        "attributes": {
+          "Id": "96c8ffda-14ad-4d8a-94a6-8acffe67ebf0",
+          "Name": "Setup 009",
+          "CreatorDevice": "RTC360-2985738",
+          "Creation": "03/07/2026 14:59:21.430000",
+          "Temperature": "37C",
+          "WarmUpState": "0.760962",
+          "ApiVersion": "5.10.228"
+        },
+        "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+        "kinematic_parameters": {
+          "Lambda1": {
+            "Base": [
+              "Angle",
+              "-3.27091arcmin"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "0arcsec"
+            ]
+          },
+          "Lambda2": {
+            "Base": [
+              "Angle",
+              "42.8802arcsec"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "0arcsec"
+            ]
+          },
+          "Mu": {
+            "Base": [
+              "Angle",
+              "89.9291deg"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0.947993arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "-4.00009arcsec"
+            ]
+          },
+          "Epsilon": {
+            "Base": [
+              "Angle",
+              "89.9879deg"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "0.37699arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "0arcsec"
+            ]
+          },
+          "Soy": {
+            "Base": [
+              "Distance",
+              "-6.21836um"
+            ],
+            "TemperatureGradient": [
+              "Distance",
+              "0um"
+            ],
+            "WarmupExpScaleFactor": [
+              "Distance",
+              "0um"
+            ]
+          },
+          "DeltaElevation": {
+            "Base": [
+              "Angle",
+              "0arcsec"
+            ],
+            "TemperatureGradient": [
+              "Angle",
+              "-0.198arcsec"
+            ],
+            "WarmupExpScaleFactor": [
+              "Angle",
+              "-1.5arcsec"
+            ]
+          },
+          "ParaboloidRadius": {
+            "Base": [
+              "Distance",
+              "90mm"
+            ],
+            "TemperatureGradient": [
+              "Distance",
+              "0um"
+            ],
+            "WarmupExpScaleFactor": [
+              "Distance",
+              "0um"
+            ]
+          },
+          "RangeScale": {
+            "Base": [
+              "float",
+              "1"
+            ],
+            "TemperatureGradient": [
+              "float",
+              "0"
+            ],
+            "WarmupExpScaleFactor": [
+              "float",
+              "0"
+            ]
+          },
+          "RangeOffset": {
+            "TemperatureGradient": [
+              "Distance",
+              "0um"
+            ],
+            "WarmupExpScaleFactor": [
+              "Distance",
+              "0um"
+            ],
+            "Base": [
+              "Distance",
+              "0um"
+            ]
+          },
+          "Vertex": {
+            "Base": {
+              "x": [
+                "Distance",
+                "-90.1142mm"
+              ],
+              "y": [
+                "Distance",
+                "-45mm"
+              ],
+              "z": [
+                "Distance",
+                "0um"
+              ]
+            },
+            "TemperatureGradient": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0um"
+              ],
+              "z": [
+                "Distance",
+                "0um"
+              ]
+            },
+            "WarmupExpScaleFactor": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0um"
+              ],
+              "z": [
+                "Distance",
+                "0um"
+              ]
+            }
+          },
+          "Laser": {
+            "Base": {
+              "x": [
+                "Distance",
+                "-90mm"
+              ],
+              "y": [
+                "Distance",
+                "3.89195um"
+              ],
+              "z": [
+                "Distance",
+                "11.0741um"
+              ]
+            },
+            "TemperatureGradient": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0.055851um"
+              ],
+              "z": [
+                "Distance",
+                "-0.29627um"
+              ]
+            },
+            "WarmupExpScaleFactor": {
+              "x": [
+                "Distance",
+                "0um"
+              ],
+              "y": [
+                "Distance",
+                "0um"
+              ],
+              "z": [
+                "Distance",
+                "-4.8um"
+              ]
+            }
+          },
+          "IntensityNormalization": {
+            "0": {
+              "x": [
+                "float",
+                "0"
+              ],
+              "y": [
+                "float",
+                "0"
+              ]
+            },
+            "1": {
+              "x": [
+                "float",
+                "1"
+              ],
+              "y": [
+                "float",
+                "1"
+              ]
+            }
+          },
+          "CalibrationTemperature": [
+            "Warming",
+            "37.5C"
+          ],
+          "CooldownExpStretchFactor": [
+            "float",
+            "67"
+          ],
+          "WarmupExpStretchFactor": [
+            "float",
+            "32"
+          ]
+        }
+      },
+      "same_kinematic_parameters": true,
+      "report": "docs\\control-analysis\\transfer-setup-009.json",
+      "reference_records_read": 58440120,
+      "frozen_all_slices": {
+        "count": 57065,
+        "coefficients_rad": [
+          0.0013126456268464212,
+          -0.0004650048259425312,
+          -6.379203348791382e-05,
+          2.0169552077520455e-05,
+          7.462461755038363e-05,
+          -0.00022999167764874005
+        ],
+        "baseline_xyz_rms_m": 0.016737951446284465,
+        "fitted_xyz_rms_m": 0.004062117664284324,
+        "fitted_direction_rms_arcsec": 37.45218207623909,
+        "fitted_xyz_max_m": 0.20928354361339865
+      },
+      "local_fit_held_out_slices": {
+        "count": 27986,
+        "coefficients_rad": [
+          0.0012400908105720148,
+          -0.00037456716555298025,
+          -6.032783549157698e-05,
+          -8.906962843972635e-06,
+          4.0803774174391405e-05,
+          -0.00014082286403687837
+        ],
+        "baseline_xyz_rms_m": 0.016537683258056757,
+        "fitted_xyz_rms_m": 0.0036019001608539273,
+        "fitted_direction_rms_arcsec": 25.235640008385868,
+        "fitted_xyz_max_m": 0.20927982387142727
+      },
+      "range_error_distribution": [
+        {
+          "absolute_error_lower_inclusive_m": 0.0,
+          "absolute_error_upper_exclusive_m": 0.001,
+          "count": 53191,
+          "range_rms_m": 0.0003497779065965592,
+          "squared_error_fraction": 0.008324677845559115
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.001,
+          "absolute_error_upper_exclusive_m": 0.002,
+          "count": 1730,
+          "range_rms_m": 0.0013611960275772723,
+          "squared_error_fraction": 0.004100454351105279
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.002,
+          "absolute_error_upper_exclusive_m": 0.005,
+          "count": 926,
+          "range_rms_m": 0.0033210770209840266,
+          "squared_error_fraction": 0.013065120341299707
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.005,
+          "absolute_error_upper_exclusive_m": 0.01,
+          "count": 509,
+          "range_rms_m": 0.007248219670467563,
+          "squared_error_fraction": 0.034207789297523813
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.01,
+          "absolute_error_upper_exclusive_m": 0.05,
+          "count": 651,
+          "range_rms_m": 0.022231662998590147,
+          "squared_error_fraction": 0.4115943664284553
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.05,
+          "absolute_error_upper_exclusive_m": 0.1,
+          "count": 48,
+          "range_rms_m": 0.06597388229756238,
+          "squared_error_fraction": 0.26725746965588
+        },
+        {
+          "absolute_error_lower_inclusive_m": 0.1,
+          "absolute_error_upper_exclusive_m": null,
+          "count": 10,
+          "range_rms_m": 0.14296250797527482,
+          "squared_error_fraction": 0.26145012208017687
+        }
+      ]
+    }
+  ]
+}

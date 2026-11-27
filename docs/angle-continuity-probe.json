@@ -1,0 +1,20 @@
+{
+  "file": "0-b4dc664c-1431-49b3-b546-3e434ac5f8dc.scan",
+  "assumption": "raw values interpreted as radians; no calibrated geometry",
+  "results": [
+    {
+      "hypothesis": "columns",
+      "comparisons": 499,
+      "min_deg": -0.00412435552731254,
+      "max_deg": -0.0021029342996353446,
+      "rms_deg": 0.0029440392165364744
+    },
+    {
+      "hypothesis": "full_turn",
+      "comparisons": 499,
+      "min_deg": -0.0005281442699742719,
+      "max_deg": 0.0009967850049069993,
+      "rms_deg": 0.00026726433558372885
+    }
+  ]
+}

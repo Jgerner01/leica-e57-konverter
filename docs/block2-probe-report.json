@@ -1,0 +1,2477 @@
+{
+  "file": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv\\0-b4dc664c-1431-49b3-b546-3e434ac5f8dc.scan",
+  "rows_tested": 10,
+  "note": "Nur Bitlängenprüfung. Auch ein passender Abschluss bestätigt weder Codec noch Messwerte.",
+  "rows": [
+    {
+      "row": 0,
+      "columns": 16666,
+      "block_bytes": 8725,
+      "candidates": [
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 42987,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 25703,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 8717,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14899,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12516,
+          "remaining_bits": 3,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 16916,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 25379,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 8379,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 15016,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 13091,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 11080,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 106,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 42986,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 25948,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 9189,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14997,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12282,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 17421,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 25380,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 8018,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14942,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12531,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 11000,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16606,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "columns": 16666,
+      "block_bytes": 8638,
+      "candidates": [
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 42035,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 25020,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7898,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14689,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12332,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 16372,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24931,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 8259,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14945,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12990,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10978,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16636,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 42035,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 25380,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 8127,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14823,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12140,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 16591,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24932,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7728,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14849,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12413,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10949,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16551,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "columns": 16666,
+      "block_bytes": 8566,
+      "candidates": [
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 41750,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24293,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7454,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14568,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12244,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 15777,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24449,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7359,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14816,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12911,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10874,
+          "remaining_bits": 3,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16492,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 41750,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24731,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7749,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14670,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12039,
+          "remaining_bits": 3,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 16101,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24449,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7004,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14733,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12337,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10863,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16406,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "columns": 16666,
+      "block_bytes": 8532,
+      "candidates": [
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 41311,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23924,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7065,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14510,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12218,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 15388,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24229,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7350,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14831,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12869,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10907,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16501,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 41310,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24321,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7440,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14627,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12012,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 15696,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24227,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6874,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14723,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12321,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10859,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16401,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "columns": 16666,
+      "block_bytes": 8529,
+      "candidates": [
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 41404,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23977,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7238,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14493,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12231,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 15662,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24273,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7494,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14750,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12798,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10867,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16481,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 41404,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24456,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7514,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14665,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12009,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 16022,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24272,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7122,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14649,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12263,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10796,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16393,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "columns": 16666,
+      "block_bytes": 8389,
+      "candidates": [
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 40023,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 22878,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 5916,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14294,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12008,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 14429,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23437,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6467,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14572,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12673,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10664,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16287,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 40022,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23248,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6302,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14413,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 11803,
+          "remaining_bits": 3,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 14809,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23434,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6065,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14482,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12083,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10653,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16174,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "columns": 16666,
+      "block_bytes": 8481,
+      "candidates": [
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 40980,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23688,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6609,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14440,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12133,
+          "remaining_bits": 3,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 15243,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23726,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6648,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14657,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12777,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10752,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16352,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 40979,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24046,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7075,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14586,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 11917,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 15595,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23727,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6426,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14509,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12189,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10747,
+          "remaining_bits": 3,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16274,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "columns": 16666,
+      "block_bytes": 8436,
+      "candidates": [
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 40460,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23083,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 5925,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14341,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12058,
+          "remaining_bits": 3,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 14473,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23710,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7042,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14650,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12708,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10786,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16422,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 40459,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23539,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6475,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14495,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 11853,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 14963,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23708,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6517,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14573,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12175,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10737,
+          "remaining_bits": 3,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16325,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "columns": 16666,
+      "block_bytes": 8481,
+      "candidates": [
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 40817,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23672,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6552,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14453,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12151,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 15023,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23888,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6838,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14604,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12755,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10767,
+          "remaining_bits": 3,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16310,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 40818,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24170,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7050,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14575,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 11925,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 15467,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23890,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6431,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14562,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12203,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10708,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16253,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "columns": 16666,
+      "block_bytes": 8486,
+      "candidates": [
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 40934,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23756,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6640,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14435,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 12164,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 15227,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23714,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6748,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14621,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12762,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10779,
+          "remaining_bits": 3,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "msb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16313,
+          "remaining_bits": 0,
+          "reason": "unary_terminator_missing",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 40933,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 24250,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "2",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 7077,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "3",
+          "complete": false,
+          "samples": 14567,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "4",
+          "complete": false,
+          "samples": 11914,
+          "remaining_bits": 2,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 0,
+          "width": "nibble_high_first_shift1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 15566,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "0",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 23714,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "1",
+          "complete": true,
+          "samples": 16666,
+          "remaining_bits": 6448,
+          "reason": null,
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "2",
+          "complete": false,
+          "samples": 14553,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "3",
+          "complete": false,
+          "samples": 12200,
+          "remaining_bits": 0,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "4",
+          "complete": false,
+          "samples": 10762,
+          "remaining_bits": 3,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        },
+        {
+          "order": "lsb",
+          "stop": 1,
+          "width": "nibble_high_first_shift1",
+          "complete": false,
+          "samples": 16264,
+          "remaining_bits": 1,
+          "reason": "remainder_truncated",
+          "length_compatible": false
+        }
+      ]
+    }
+  ]
+}

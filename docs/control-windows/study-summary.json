@@ -1,0 +1,95 @@
+{
+  "method": "Nachbarvorkommen ohne Mittelpunkt. Zusätzliche reine Darstellungsprobe: E57-Distanzen auf nächstgelegenen 13-Bit-Mantissenwert gerundet, bei Gleichstand nach unten. Identische gültige Kanten; keine Änderung von Eingangs- oder Exportdaten. Kein Nachweis der tatsächlichen Leica-Rundung oder Filterung.",
+  "setups": [
+    {
+      "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv",
+      "matched_controls": 20,
+      "same_slice_matches": 20,
+      "maximum_relative_distance_difference": 0.05571533572390542,
+      "extremes": {
+        "windows": 20,
+        "unique_requested_cells": 490,
+        "missing_cells": 131,
+        "neighbor_occurrences": 339,
+        "neighbors_inside_13bit_rounding_bracket": 26,
+        "windows_with_large_neighbors": 20,
+        "large_neighbor_occurrences": 163,
+        "windows_with_lower_e57_variation": 19,
+        "windows_with_lower_quantized_e57_variation": 19,
+        "median_quantized_e57_to_raw_variation_ratio": 0.902398620580019
+      },
+      "controls": {
+        "windows": 20,
+        "unique_requested_cells": 500,
+        "missing_cells": 51,
+        "neighbor_occurrences": 429,
+        "neighbors_inside_13bit_rounding_bracket": 71,
+        "windows_with_large_neighbors": 9,
+        "large_neighbor_occurrences": 41,
+        "windows_with_lower_e57_variation": 18,
+        "windows_with_lower_quantized_e57_variation": 14,
+        "median_quantized_e57_to_raw_variation_ratio": 0.9530735651925004
+      }
+    },
+    {
+      "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd",
+      "matched_controls": 20,
+      "same_slice_matches": 20,
+      "maximum_relative_distance_difference": 0.16460997393990315,
+      "extremes": {
+        "windows": 20,
+        "unique_requested_cells": 500,
+        "missing_cells": 169,
+        "neighbor_occurrences": 311,
+        "neighbors_inside_13bit_rounding_bracket": 6,
+        "windows_with_large_neighbors": 19,
+        "large_neighbor_occurrences": 235,
+        "windows_with_lower_e57_variation": 20,
+        "windows_with_lower_quantized_e57_variation": 20,
+        "median_quantized_e57_to_raw_variation_ratio": 0.7448760724499524
+      },
+      "controls": {
+        "windows": 20,
+        "unique_requested_cells": 495,
+        "missing_cells": 82,
+        "neighbor_occurrences": 393,
+        "neighbors_inside_13bit_rounding_bracket": 60,
+        "windows_with_large_neighbors": 9,
+        "large_neighbor_occurrences": 47,
+        "windows_with_lower_e57_variation": 19,
+        "windows_with_lower_quantized_e57_variation": 19,
+        "median_quantized_e57_to_raw_variation_ratio": 0.9016269944502255
+      }
+    },
+    {
+      "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN",
+      "matched_controls": 20,
+      "same_slice_matches": 20,
+      "maximum_relative_distance_difference": 0.015540501904420675,
+      "extremes": {
+        "windows": 20,
+        "unique_requested_cells": 490,
+        "missing_cells": 186,
+        "neighbor_occurrences": 284,
+        "neighbors_inside_13bit_rounding_bracket": 23,
+        "windows_with_large_neighbors": 18,
+        "large_neighbor_occurrences": 120,
+        "windows_with_lower_e57_variation": 18,
+        "windows_with_lower_quantized_e57_variation": 18,
+        "median_quantized_e57_to_raw_variation_ratio": 0.9336213487861384
+      },
+      "controls": {
+        "windows": 20,
+        "unique_requested_cells": 500,
+        "missing_cells": 80,
+        "neighbor_occurrences": 400,
+        "neighbors_inside_13bit_rounding_bracket": 58,
+        "windows_with_large_neighbors": 8,
+        "large_neighbor_occurrences": 50,
+        "windows_with_lower_e57_variation": 16,
+        "windows_with_lower_quantized_e57_variation": 15,
+        "median_quantized_e57_to_raw_variation_ratio": 0.9636502578807973
+      }
+    }
+  ]
+}

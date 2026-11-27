@@ -1,0 +1,213 @@
+﻿{
+  "clouds": [
+    {
+      "guid": "0000000000000001",
+      "metadata": "PointCloud {\n    guid: Some(\n        \"0000000000000001\",\n    ),\n    file_offset: 48,\n    records: 105855219,\n    prototype: [\n        Record {\n            name: CartesianX,\n            data_type: ScaledInteger {\n                min: -2147483647,\n                max: 2147483647,\n                scale: 1e-5,\n                offset: 0.0,\n            },\n        },\n        Record {\n            name: CartesianY,\n            data_type: ScaledInteger {\n                min: -2147483647,\n                max: 2147483647,\n                scale: 1e-5,\n                offset: 0.0,\n            },\n        },\n        Record {\n            name: CartesianZ,\n            data_type: ScaledInteger {\n                min: -2147483647,\n                max: 2147483647,\n                scale: 1e-5,\n                offset: 0.0,\n            },\n        },\n        Record {\n            name: Intensity,\n            data_type: Single {\n                min: Some(\n                    0.0,\n                ),\n                max: Some(\n                    1.0,\n                ),\n            },\n        },\n        Record {\n            name: ColorRed,\n            data_type: Integer {\n                min: 0,\n                max: 255,\n            },\n        },\n        Record {\n            name: ColorGreen,\n            data_type: Integer {\n                min: 0,\n                max: 255,\n            },\n        },\n        Record {\n            name: ColorBlue,\n            data_type: Integer {\n                min: 0,\n                max: 255,\n            },\n        },\n        Record {\n            name: RowIndex,\n            data_type: Integer {\n                min: 0,\n                max: 8332,\n            },\n        },\n        Record {\n            name: ColumnIndex,\n            data_type: Integer {\n                min: 0,\n                max: 20333,\n            },\n        },\n        Record {\n            name: CartesianInvalidState,\n            data_type: Integer {\n                min: 0,\n                max: 2,\n            },\n        },\n    ],\n    original_guids: None,\n    name: Some(\n        \"Job 001- Setup 001\",\n    ),\n    description: None,\n    cartesian_bounds: Some(\n        CartesianBounds {\n            x_min: Some(\n                -28.337501525878906,\n            ),\n            x_max: Some(\n                5.255498886108398,\n            ),\n            y_min: Some(\n                -36.81522750854492,\n            ),\n            y_max: Some(\n                4.9307732582092285,\n            ),\n            z_min: Some(\n                -2.053525924682617,\n            ),\n            z_max: Some(\n                2.1554741859436035,\n            ),\n        },\n    ),\n    spherical_bounds: None,\n    index_bounds: Some(\n        IndexBounds {\n            row_min: Some(\n                0,\n            ),\n            row_max: Some(\n                8332,\n            ),\n            column_min: Some(\n                0,\n            ),\n            column_max: Some(\n                20333,\n            ),\n            return_min: Some(\n                0,\n            ),\n            return_max: Some(\n                0,\n            ),\n        },\n    ),\n    intensity_limits: Some(\n        IntensityLimits {\n            intensity_min: Some(\n                Double(\n                    0.0,\n                ),\n            ),\n            intensity_max: Some(\n                Double(\n                    1.0,\n                ),\n            ),\n        },\n    ),\n    color_limits: Some(\n        ColorLimits {\n            red_min: Some(\n                Integer(\n                    0,\n                ),\n            ),\n            red_max: Some(\n                Integer(\n                    255,\n                ),\n            ),\n            green_min: Some(\n                Integer(\n                    0,\n                ),\n            ),\n            green_max: Some(\n                Integer(\n                    255,\n                ),\n            ),\n            blue_min: Some(\n                Integer(\n                    0,\n                ),\n            ),\n            blue_max: Some(\n                Integer(\n                    255,\n                ),\n            ),\n        },\n    ),\n    transform: Some(\n        Transform {\n            rotation: Quaternion {\n                w: 1.0,\n                x: 0.0,\n                y: 0.0,\n                z: 0.0,\n            },\n            translation: Translation {\n                x: 0.0,\n                y: 0.0,\n                z: 0.0,\n            },\n        },\n    ),\n    acquisition_start: None,\n    acquisition_end: None,\n    sensor_vendor: None,\n    sensor_model: None,\n    sensor_serial: None,\n    sensor_hw_version: None,\n    sensor_sw_version: Some(\n        \"Leica Geosystems\",\n    ),\n    sensor_fw_version: None,\n    temperature: None,\n    humidity: None,\n    atmospheric_pressure: None,\n}",
+      "name": "Job 001- Setup 001",
+      "points": 105855219,
+      "samples_local": [
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.04650000000000001,
+          "CartesianY": -0.05523,
+          "CartesianZ": 2.0974700000000004,
+          "ColorBlue": 152.0,
+          "ColorGreen": 157.0,
+          "ColorRed": 160.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.5118028521537781,
+          "RowIndex": 7.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.0475,
+          "CartesianY": -0.05423000000000001,
+          "CartesianZ": 2.0984700000000003,
+          "ColorBlue": 152.0,
+          "ColorGreen": 157.0,
+          "ColorRed": 160.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.496055543422699,
+          "RowIndex": 9.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.0495,
+          "CartesianY": -0.05423000000000001,
+          "CartesianZ": 2.0984700000000003,
+          "ColorBlue": 152.0,
+          "ColorGreen": 157.0,
+          "ColorRed": 160.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.46456092596054077,
+          "RowIndex": 12.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.051500000000000004,
+          "CartesianY": -0.053230000000000006,
+          "CartesianZ": 2.0984700000000003,
+          "ColorBlue": 152.0,
+          "ColorGreen": 157.0,
+          "ColorRed": 160.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.4763714075088501,
+          "RowIndex": 15.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.05550000000000001,
+          "CartesianY": -0.052230000000000006,
+          "CartesianZ": 2.0974700000000004,
+          "ColorBlue": 152.0,
+          "ColorGreen": 157.0,
+          "ColorRed": 160.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.5157396793365479,
+          "RowIndex": 21.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.0565,
+          "CartesianY": -0.052230000000000006,
+          "CartesianZ": 2.0974700000000004,
+          "ColorBlue": 152.0,
+          "ColorGreen": 157.0,
+          "ColorRed": 160.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.5039291977882385,
+          "RowIndex": 24.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.059500000000000004,
+          "CartesianY": -0.051230000000000005,
+          "CartesianZ": 2.0974700000000004,
+          "ColorBlue": 152.0,
+          "ColorGreen": 157.0,
+          "ColorRed": 160.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.5275501608848572,
+          "RowIndex": 28.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.060500000000000005,
+          "CartesianY": -0.051230000000000005,
+          "CartesianZ": 2.0974700000000004,
+          "ColorBlue": 152.0,
+          "ColorGreen": 157.0,
+          "ColorRed": 160.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.5275501608848572,
+          "RowIndex": 29.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.061500000000000006,
+          "CartesianY": -0.050230000000000004,
+          "CartesianZ": 2.0974700000000004,
+          "ColorBlue": 152.0,
+          "ColorGreen": 157.0,
+          "ColorRed": 160.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.5118028521537781,
+          "RowIndex": 31.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.0655,
+          "CartesianY": -0.04923,
+          "CartesianZ": 2.0984700000000003,
+          "ColorBlue": 152.0,
+          "ColorGreen": 157.0,
+          "ColorRed": 160.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.5078660249710083,
+          "RowIndex": 37.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.0685,
+          "CartesianY": -0.04923,
+          "CartesianZ": 2.0974700000000004,
+          "ColorBlue": 152.0,
+          "ColorGreen": 157.0,
+          "ColorRed": 160.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.4803082346916199,
+          "RowIndex": 42.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.0695,
+          "CartesianY": -0.04823,
+          "CartesianZ": 2.0974700000000004,
+          "ColorBlue": 151.0,
+          "ColorGreen": 156.0,
+          "ColorRed": 159.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.46849775314331055,
+          "RowIndex": 43.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.07250000000000001,
+          "CartesianY": -0.04823,
+          "CartesianZ": 2.0974700000000004,
+          "ColorBlue": 151.0,
+          "ColorGreen": 156.0,
+          "ColorRed": 159.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.4291294813156128,
+          "RowIndex": 48.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.07350000000000001,
+          "CartesianY": -0.04723,
+          "CartesianZ": 2.0974700000000004,
+          "ColorBlue": 151.0,
+          "ColorGreen": 156.0,
+          "ColorRed": 159.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.4724345803260803,
+          "RowIndex": 50.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.0785,
+          "CartesianY": -0.04623000000000001,
+          "CartesianZ": 2.0984700000000003,
+          "ColorBlue": 151.0,
+          "ColorGreen": 156.0,
+          "ColorRed": 159.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.5236133337020874,
+          "RowIndex": 57.0
+        },
+        {
+          "CartesianInvalidState": 0.0,
+          "CartesianX": -0.0785,
+          "CartesianY": -0.04623000000000001,
+          "CartesianZ": 2.0974700000000004,
+          "ColorBlue": 151.0,
+          "ColorGreen": 156.0,
+          "ColorRed": 159.0,
+          "ColumnIndex": 0.0,
+          "Intensity": 0.4921187162399292,
+          "RowIndex": 58.0
+        }
+      ]
+    }
+  ],
+  "coordinate_metadata": "",
+  "images": [
+    "Image {\n    guid: Some(\n        \"0000000000000000\",\n    ),\n    visual_reference: None,\n    projection: Some(\n        Pinhole(\n            PinholeImage {\n                blob: ImageBlob {\n                    data: Blob {\n                        offset: 2432451156,\n                        length: 224014,\n                    },\n                    format: Jpeg,\n                },\n                properties: PinholeImageProperties {\n                    width: 2048,\n                    height: 2048,\n                    focal_length: 0.006140999824858135,\n                    pixel_width: 6e-6,\n                    pixel_height: 6e-6,\n                    principal_x: 1023.5,\n                    principal_y: 1023.5,\n                },\n                mask: None,\n            },\n        ),\n    ),\n    transform: Some(\n        Transform {\n            rotation: Quaternion {\n                w: 0.7071067811865475,\n                x: 0.7071067811865476,\n                y: 0.0,\n                z: 0.0,\n            },\n            translation: Translation {\n                x: 0.0,\n                y: 0.0,\n                z: 0.0,\n            },\n        },\n    ),\n    pointcloud_guid: Some(\n        \"0000000000000001\",\n    ),\n    name: Some(\n        \"125dafb6-adaa-43c5-b38d-0974155d267a\",\n    ),\n    description: None,\n    acquisition: Some(\n        DateTime {\n            gps_time: 1478355425.8360112,\n            atomic_reference: false,\n        },\n    ),\n    sensor_vendor: None,\n    sensor_model: Some(\n        \"CycloneRegister360\",\n    ),\n    sensor_serial: None,\n}",
+    "Image {\n    guid: Some(\n        \"0000000000000000\",\n    ),\n    visual_reference: None,\n    projection: Some(\n        Pinhole(\n            PinholeImage {\n                blob: ImageBlob {\n                    data: Blob {\n                        offset: 2432676068,\n                        length: 184714,\n                    },\n                    format: Jpeg,\n                },\n                properties: PinholeImageProperties {\n                    width: 2048,\n                    height: 2048,\n                    focal_length: 0.006140999824858135,\n                    pixel_width: 6e-6,\n                    pixel_height: 6e-6,\n                    principal_x: 1023.5,\n                    principal_y: 1023.5,\n                },\n                mask: None,\n            },\n        ),\n    ),\n    transform: Some(\n        Transform {\n            rotation: Quaternion {\n                w: 0.5000000000000002,\n                x: 0.5000000000000006,\n                y: -0.49999999999999967,\n                z: -0.4999999999999996,\n            },\n            translation: Translation {\n                x: 0.0,\n                y: 0.0,\n                z: 0.0,\n            },\n        },\n    ),\n    pointcloud_guid: Some(\n        \"0000000000000001\",\n    ),\n    name: Some(\n        \"125dafb6-adaa-43c5-b38d-0974155d267a\",\n    ),\n    description: None,\n    acquisition: Some(\n        DateTime {\n            gps_time: 1478355425.842006,\n            atomic_reference: false,\n        },\n    ),\n    sensor_vendor: None,\n    sensor_model: Some(\n        \"CycloneRegister360\",\n    ),\n    sensor_serial: None,\n}",
+    "Image {\n    guid: Some(\n        \"0000000000000000\",\n    ),\n    visual_reference: None,\n    projection: Some(\n        Pinhole(\n            PinholeImage {\n                blob: ImageBlob {\n                    data: Blob {\n                        offset: 2432861524,\n                        length: 229004,\n                    },\n                    format: Jpeg,\n                },\n                properties: PinholeImageProperties {\n                    width: 2048,\n                    height: 2048,\n                    focal_length: 0.006140999824858135,\n                    pixel_width: 6e-6,\n                    pixel_height: 6e-6,\n                    principal_x: 1023.5,\n                    principal_y: 1023.5,\n                },\n                mask: None,\n            },\n        ),\n    ),\n    transform: Some(\n        Transform {\n            rotation: Quaternion {\n                w: -1.1423625164212487e-15,\n                x: -1.142362516421249e-15,\n                y: 0.7071067811865477,\n                z: 0.7071067811865474,\n            },\n            translation: Translation {\n                x: 0.0,\n                y: 0.0,\n                z: 0.0,\n            },\n        },\n    ),\n    pointcloud_guid: Some(\n        \"0000000000000001\",\n    ),\n    name: Some(\n        \"125dafb6-adaa-43c5-b38d-0974155d267a\",\n    ),\n    description: None,\n    acquisition: Some(\n        DateTime {\n            gps_time: 1478355425.845989,\n            atomic_reference: false,\n        },\n    ),\n    sensor_vendor: None,\n    sensor_model: Some(\n        \"CycloneRegister360\",\n    ),\n    sensor_serial: None,\n}",
+    "Image {\n    guid: Some(\n        \"0000000000000000\",\n    ),\n    visual_reference: None,\n    projection: Some(\n        Pinhole(\n            PinholeImage {\n                blob: ImageBlob {\n                    data: Blob {\n                        offset: 2433091440,\n                        length: 195048,\n                    },\n                    format: Jpeg,\n                },\n                properties: PinholeImageProperties {\n                    width: 2048,\n                    height: 2048,\n                    focal_length: 0.006140999824858135,\n                    pixel_width: 6e-6,\n                    pixel_height: 6e-6,\n                    principal_x: 1023.5,\n                    principal_y: 1023.5,\n                },\n                mask: None,\n            },\n        ),\n    ),\n    transform: Some(\n        Transform {\n            rotation: Quaternion {\n                w: 0.4999999999999989,\n                x: 0.49999999999999883,\n                y: 0.500000000000001,\n                z: 0.5000000000000011,\n            },\n            translation: Translation {\n                x: 0.0,\n                y: 0.0,\n                z: 0.0,\n            },\n        },\n    ),\n    pointcloud_guid: Some(\n        \"0000000000000001\",\n    ),\n    name: Some(\n        \"125dafb6-adaa-43c5-b38d-0974155d267a\",\n    ),\n    description: None,\n    acquisition: Some(\n        DateTime {\n            gps_time: 1478355425.8510182,\n            atomic_reference: false,\n        },\n    ),\n    sensor_vendor: None,\n    sensor_model: Some(\n        \"CycloneRegister360\",\n    ),\n    sensor_serial: None,\n}",
+    "Image {\n    guid: Some(\n        \"0000000000000000\",\n    ),\n    visual_reference: None,\n    projection: Some(\n        Pinhole(\n            PinholeImage {\n                blob: ImageBlob {\n                    data: Blob {\n                        offset: 2433287272,\n                        length: 111577,\n                    },\n                    format: Jpeg,\n                },\n                properties: PinholeImageProperties {\n                    width: 2048,\n                    height: 2048,\n                    focal_length: 0.006140999824858135,\n                    pixel_width: 6e-6,\n                    pixel_height: 6e-6,\n                    principal_x: 1023.5,\n                    principal_y: 1023.5,\n                },\n                mask: None,\n            },\n        ),\n    ),\n    transform: Some(\n        Transform {\n            rotation: Quaternion {\n                w: 7.159237772802419e-16,\n                x: 1.0,\n                y: 0.0,\n                z: 0.0,\n            },\n            translation: Translation {\n                x: 0.0,\n                y: 0.0,\n                z: 0.0,\n            },\n        },\n    ),\n    pointcloud_guid: Some(\n        \"0000000000000001\",\n    ),\n    name: Some(\n        \"125dafb6-adaa-43c5-b38d-0974155d267a\",\n    ),\n    description: None,\n    acquisition: Some(\n        DateTime {\n            gps_time: 1478355425.856007,\n            atomic_reference: false,\n        },\n    ),\n    sensor_vendor: None,\n    sensor_model: Some(\n        \"CycloneRegister360\",\n    ),\n    sensor_serial: None,\n}",
+    "Image {\n    guid: Some(\n        \"0000000000000000\",\n    ),\n    visual_reference: None,\n    projection: Some(\n        Pinhole(\n            PinholeImage {\n                blob: ImageBlob {\n                    data: Blob {\n                        offset: 2433399304,\n                        length: 158611,\n                    },\n                    format: Jpeg,\n                },\n                properties: PinholeImageProperties {\n                    width: 2048,\n                    height: 2048,\n                    focal_length: 0.006140999824858135,\n                    pixel_width: 6e-6,\n                    pixel_height: 6e-6,\n                    principal_x: 1023.5,\n                    principal_y: 1023.5,\n                },\n                mask: None,\n            },\n        ),\n    ),\n    transform: Some(\n        Transform {\n            rotation: Quaternion {\n                w: 1.0,\n                x: 8.996207865893457e-16,\n                y: 0.0,\n                z: 0.0,\n            },\n            translation: Translation {\n                x: 0.0,\n                y: 0.0,\n                z: 0.0,\n            },\n        },\n    ),\n    pointcloud_guid: Some(\n        \"0000000000000001\",\n    ),\n    name: Some(\n        \"125dafb6-adaa-43c5-b38d-0974155d267a\",\n    ),\n    description: None,\n    acquisition: Some(\n        DateTime {\n            gps_time: 1478355425.8589842,\n            atomic_reference: false,\n        },\n    ),\n    sensor_vendor: None,\n    sensor_model: Some(\n        \"CycloneRegister360\",\n    ),\n    sensor_serial: None,\n}"
+  ]
+}

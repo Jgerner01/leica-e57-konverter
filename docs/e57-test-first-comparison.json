@@ -1,0 +1,66 @@
+﻿{
+  "hypothesis": "Erste Hemisphäre: raw_row=E57.column, raw_col=raw_width/2-E57.row; az=p0+raw_col*p2, el=p1+raw_col*p3; XYZ=(r*cos(el)*sin(az),r*cos(el)*cos(az),r*sin(el)). Keine Kinematikkorrektur.",
+  "reference_name": "Job 001- Setup 001",
+  "source_slice": "D:\\E57-Test\\RTC360Store\\Job 001-HgKx\\Setup 001-zBUd\\0-13d650c1-44d2-4505-a8d4-a0dfada18209.scan",
+  "scope": "Maximal die ersten 100000 Referenzdatensätze; nur erste Hemisphäre innerhalb des ersten Rohdaten-Slices. Keine Vollscan- oder Genauigkeitsfreigabe. Zuordnung ist eine geprüfte Hypothese, kein Nachweis jeder Punktkorrespondenz.",
+  "geometry_verified": false,
+  "reference_records_read": 100000,
+  "matched": 100000,
+  "skipped_invalid_or_outside": 0,
+  "range_rms_m": 0.0003950448284640265,
+  "range_max_abs_m": 0.004504096915792566,
+  "xyz_rms_m": 0.06295134529953034,
+  "xyz_max_m": 0.08746297097865177,
+  "mean_xyz_residual_m": [
+    0.007514005897948482,
+    0.007930758493163102,
+    0.03535693141476904
+  ],
+  "tilt_forward_rms_m": 0.00410267909462107,
+  "tilt_transposed_rms_m": 0.12583840801764107,
+  "reference_row_span": [
+    6,
+    8318
+  ],
+  "reference_column_span": [
+    0,
+    21
+  ],
+  "range_abs_median_m": 0.00026771383483037425,
+  "range_abs_p95_m": 0.0007562129058786837,
+  "tilt_xyz_median_m": 0.0040577437825822325,
+  "tilt_xyz_p95_m": 0.005365548349059269,
+  "tilt_xyz_max_m": 0.006639597146709115,
+  "pixel_shift_comparison": [
+    {
+      "raw_column_shift": -2,
+      "matched": 100000,
+      "range_rms_m": 0.026662392392649992,
+      "tilt_xyz_rms_m": 0.027008795935428008
+    },
+    {
+      "raw_column_shift": -1,
+      "matched": 100000,
+      "range_rms_m": 0.0017598686230901332,
+      "tilt_xyz_rms_m": 0.004430719216752303
+    },
+    {
+      "raw_column_shift": 0,
+      "matched": 100000,
+      "range_rms_m": 0.0003950448284640265,
+      "tilt_xyz_rms_m": 0.004102679094621072
+    },
+    {
+      "raw_column_shift": 1,
+      "matched": 100000,
+      "range_rms_m": 0.0017095534284579735,
+      "tilt_xyz_rms_m": 0.004683847404847438
+    },
+    {
+      "raw_column_shift": 2,
+      "matched": 100000,
+      "range_rms_m": 0.028242492273722473,
+      "tilt_xyz_rms_m": 0.02865646882386786
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Zweck: Lokale Build-Artefakte ausschließen. Hardware: keine. Autor: Codex für Johann Gerner.
+/target/
+
+/dist/
+__pycache__/

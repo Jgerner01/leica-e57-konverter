@@ -1,0 +1,101 @@
+[
+  {
+    "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv",
+    "report": "D:\\NextCloud\\johanngerner\\Rust-Programme\\LEICA-E57 Konverter\\docs\\range-analysis\\transfer-setup-001.json",
+    "compared": 52369,
+    "sampled": 52376,
+    "range_rms_m": 0.003850165689380635,
+    "signed_range_mean_m": 4.4063018959875006e-05,
+    "range_squared_fraction_of_frozen_xyz": 0.8652090429765309,
+    "below_1mm_count": 47357,
+    "below_1mm_percent": 90.42945253871565,
+    "at_least_10mm_count": 704,
+    "at_least_10mm_percent": 1.344306746357578,
+    "at_least_10mm_squared_error_fraction": 0.9227567144723315,
+    "best_constant_offset_squared_error_reduction_fraction": 0.00013097537775663047,
+    "neighborhoods": 20,
+    "reference_inside_window_count": 20,
+    "neighbor_median_closer_count": 8,
+    "negative_range_error_count": 8,
+    "window_span_min_m": 0.19140625,
+    "window_span_max_m": 56.3291015625,
+    "center_codes": [
+      {
+        "run": 0,
+        "nibble": 4,
+        "count": 17
+      },
+      {
+        "run": 0,
+        "nibble": 6,
+        "count": 3
+      }
+    ]
+  },
+  {
+    "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd",
+    "report": "D:\\NextCloud\\johanngerner\\Rust-Programme\\LEICA-E57 Konverter\\docs\\range-analysis\\transfer-setup-005.json",
+    "compared": 58798,
+    "sampled": 58811,
+    "range_rms_m": 0.003135110660260502,
+    "signed_range_mean_m": 6.016306012807993e-05,
+    "range_squared_fraction_of_frozen_xyz": 0.7851793263293985,
+    "below_1mm_count": 54766,
+    "below_1mm_percent": 93.14262389877207,
+    "at_least_10mm_count": 542,
+    "at_least_10mm_percent": 0.9218000612265723,
+    "at_least_10mm_squared_error_fraction": 0.9255524669566528,
+    "best_constant_offset_squared_error_reduction_fraction": 0.00036825960804522616,
+    "neighborhoods": 20,
+    "reference_inside_window_count": 20,
+    "neighbor_median_closer_count": 7,
+    "negative_range_error_count": 10,
+    "window_span_min_m": 0.26171875,
+    "window_span_max_m": 64.6724853515625,
+    "center_codes": [
+      {
+        "run": 0,
+        "nibble": 4,
+        "count": 17
+      },
+      {
+        "run": 0,
+        "nibble": 6,
+        "count": 3
+      }
+    ]
+  },
+  {
+    "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN",
+    "report": "D:\\NextCloud\\johanngerner\\Rust-Programme\\LEICA-E57 Konverter\\docs\\range-analysis\\transfer-setup-009.json",
+    "compared": 57065,
+    "sampled": 57071,
+    "range_rms_m": 0.0037012022973727976,
+    "signed_range_mean_m": 5.197462176028642e-05,
+    "range_squared_fraction_of_frozen_xyz": 0.8301960216320626,
+    "below_1mm_count": 53191,
+    "below_1mm_percent": 93.21125032857267,
+    "at_least_10mm_count": 709,
+    "at_least_10mm_percent": 1.2424428283536317,
+    "at_least_10mm_squared_error_fraction": 0.9403019581645122,
+    "best_constant_offset_squared_error_reduction_fraction": 0.0001971955130376416,
+    "neighborhoods": 20,
+    "reference_inside_window_count": 20,
+    "neighbor_median_closer_count": 3,
+    "negative_range_error_count": 4,
+    "window_span_min_m": 0.138671875,
+    "window_span_max_m": 59.95947265625,
+    "center_codes": [
+      {
+        "run": 0,
+        "nibble": 4,
+        "count": 12
+      },
+      {
+        "run": 0,
+        "nibble": 6,
+        "count": 8
+      }
+    ]
+  }
+]

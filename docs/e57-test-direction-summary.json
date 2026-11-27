@@ -1,0 +1,110 @@
+﻿{
+    "method":  "Nur Diagnose: Referenz mit transponiertem XML-Tilt zurückgedreht. Anpassung auf geraden, Prüfung auf ungeraden Slice-Indizes (ab 0), beide Hemisphären gemeinsam. Gleiche Punktgewichte; keine Ausreißerentfernung. Profilkoeffizienten: quer [1,sin(el),cos(el)], längs [1,sin(el),cos(el)]. Tangentiale Kleinstquadrate, Richtung danach normiert, Rohdistanz unverändert. Prüfslices sind kein unabhängiger Standpunkt und keine Kalibrierfreigabe.",
+    "production_correction":  false,
+    "rejected":  0,
+    "models":  [
+                   {
+                       "model":  "small_rigid_rotation_xyz",
+                       "coefficients_rad":  [
+                                                -7.5580784087423195E-06,
+                                                -0.000013198606208779002,
+                                                0.00007461962369709286
+                                            ],
+                       "groups":  [
+                                      {
+                                          "partition":  "training_even_slices",
+                                          "hemisphere":  0,
+                                          "count":  26057,
+                                          "baseline_direction_rms_arcsec":  257.41243565536416,
+                                          "fitted_direction_rms_arcsec":  269.771780596257,
+                                          "baseline_xyz_rms_m":  0.004729700897394478,
+                                          "fitted_xyz_rms_m":  0.004979659854559976,
+                                          "fitted_xyz_max_m":  0.02670056670721074
+                                      },
+                                      {
+                                          "partition":  "training_even_slices",
+                                          "hemisphere":  1,
+                                          "count":  26329,
+                                          "baseline_direction_rms_arcsec":  283.5104048844619,
+                                          "fitted_direction_rms_arcsec":  271.270337882607,
+                                          "baseline_xyz_rms_m":  0.00399722485941324,
+                                          "fitted_xyz_rms_m":  0.0038146419877219027,
+                                          "fitted_xyz_max_m":  0.016244308379362735
+                                      },
+                                      {
+                                          "partition":  "held_out_odd_slices",
+                                          "hemisphere":  0,
+                                          "count":  25523,
+                                          "baseline_direction_rms_arcsec":  257.9913614692459,
+                                          "fitted_direction_rms_arcsec":  270.33484316476176,
+                                          "baseline_xyz_rms_m":  0.0046672435628528925,
+                                          "fitted_xyz_rms_m":  0.00491317736587418,
+                                          "fitted_xyz_max_m":  0.038473257327845
+                                      },
+                                      {
+                                          "partition":  "held_out_odd_slices",
+                                          "hemisphere":  1,
+                                          "count":  25466,
+                                          "baseline_direction_rms_arcsec":  284.1650027434121,
+                                          "fitted_direction_rms_arcsec":  271.8796721722522,
+                                          "baseline_xyz_rms_m":  0.003906009100803695,
+                                          "fitted_xyz_rms_m":  0.0037283738675519024,
+                                          "fitted_xyz_max_m":  0.021000976849888116
+                                      }
+                                  ]
+                   },
+                   {
+                       "model":  "profile_tangents_1_sin_el_cos_el",
+                       "coefficients_rad":  [
+                                                0.0013126456268464212,
+                                                -0.0004650048259425312,
+                                                -0.00006379203348791382,
+                                                0.000020169552077520458,
+                                                0.00007462461755038363,
+                                                -0.00022999167764874005
+                                            ],
+                       "groups":  [
+                                      {
+                                          "partition":  "training_even_slices",
+                                          "hemisphere":  0,
+                                          "count":  26057,
+                                          "baseline_direction_rms_arcsec":  257.41243565536416,
+                                          "fitted_direction_rms_arcsec":  32.70679720843708,
+                                          "baseline_xyz_rms_m":  0.004729700897394478,
+                                          "fitted_xyz_rms_m":  0.0008763035858842778,
+                                          "fitted_xyz_max_m":  0.02612583721920938
+                                      },
+                                      {
+                                          "partition":  "training_even_slices",
+                                          "hemisphere":  1,
+                                          "count":  26329,
+                                          "baseline_direction_rms_arcsec":  283.5104048844619,
+                                          "fitted_direction_rms_arcsec":  31.8390705446634,
+                                          "baseline_xyz_rms_m":  0.00399722485941324,
+                                          "fitted_xyz_rms_m":  0.0007049687035654639,
+                                          "fitted_xyz_max_m":  0.015671765515620856
+                                      },
+                                      {
+                                          "partition":  "held_out_odd_slices",
+                                          "hemisphere":  0,
+                                          "count":  25523,
+                                          "baseline_direction_rms_arcsec":  257.9913614692459,
+                                          "fitted_direction_rms_arcsec":  32.87101735982912,
+                                          "baseline_xyz_rms_m":  0.0046672435628528925,
+                                          "fitted_xyz_rms_m":  0.0008825904567242378,
+                                          "fitted_xyz_max_m":  0.03667674027540889
+                                      },
+                                      {
+                                          "partition":  "held_out_odd_slices",
+                                          "hemisphere":  1,
+                                          "count":  25466,
+                                          "baseline_direction_rms_arcsec":  284.1650027434121,
+                                          "fitted_direction_rms_arcsec":  32.17336869908406,
+                                          "baseline_xyz_rms_m":  0.003906009100803695,
+                                          "fitted_xyz_rms_m":  0.0007106474201846489,
+                                          "fitted_xyz_max_m":  0.020538632057144512
+                                      }
+                                  ]
+                   }
+               ]
+}

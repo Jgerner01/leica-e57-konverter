@@ -1,0 +1,3911 @@
+{
+  "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN",
+  "reference": "D:\\3D-Scann Blaubeurer Tor\\E57\\Job 006- Setup 009.e57",
+  "reference_records_read": 58440120,
+  "requested_reference_cells": 490,
+  "missing_reference_cells": 186,
+  "invalid_reference_cells": 0,
+  "method": "5x5-Fenster in Rohdatenorientierung, direkte Hemisphärenzuordnung. E57 vollständig gelesen, lokale XYZ ohne Pose. Keine Neuzuordnung, Interpolation oder Filterung. Not_requested: Rohwert fehlt/ist nicht endlich oder Fenster überschreitet die Hemisphäre. Statistik nur aus positiven endlichen Paaren. Nachbarfehler ohne Mittelpunkt; Variation über identische horizontale/vertikale Kanten jeweils einmal.",
+  "windows": [
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 0,
+          "slice_index": 1,
+          "raw_global_row": 500,
+          "raw_column": 3463,
+          "reference_xyz_m": [
+            21.33558,
+            -5.19704,
+            0.95493
+          ],
+          "predicted_xyz_m": [
+            21.544719794410472,
+            -5.221235416261989,
+            0.9672536869310804
+          ],
+          "signed_range_error_m": 0.20927819387400604,
+          "xyz_error_m": 0.21089510433796396
+        },
+        "source_slice": "1-38361099-0d74-49d4-9764-f144574b27f7.scan",
+        "center_range_m": 22.189453125,
+        "reference_range_m": 21.980174931126005,
+        "signed_center_error_m": 0.20927819387399538,
+        "ranges_m": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            23.261719,
+            22.052734,
+            22.189453,
+            15.607422,
+            19.892578
+          ],
+          [
+            22.40039,
+            17.015625,
+            27.482422,
+            20.861328,
+            19.800781
+          ],
+          [
+            19.070312,
+            16.677734,
+            25.652344,
+            22.060547,
+            21.492188
+          ]
+        ],
+        "positive_window_samples": 15,
+        "window_min_m": 15.607421875,
+        "window_max_m": 27.482421875,
+        "window_span_m": 11.875,
+        "reference_inside_window_range": true,
+        "center_intensity": 1,
+        "center_sparse_raw": 84,
+        "center_run_raw": 0,
+        "center_nibble_raw": 6,
+        "neighbor_median_m": 21.1767578125,
+        "neighbor_mad_m": 1.73046875,
+        "center_minus_neighbor_median_m": 1.0126953125
+      },
+      "reference_ranges_m": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          21.980174931126005,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "reference_status": [
+        [
+          "not_requested",
+          "not_requested",
+          "not_requested",
+          "not_requested",
+          "not_requested"
+        ],
+        [
+          "not_requested",
+          "not_requested",
+          "not_requested",
+          "not_requested",
+          "not_requested"
+        ],
+        [
+          "missing",
+          "missing",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          0.20927819387399538,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 0,
+        "neighbor_error_rms_m": null,
+        "neighbors_at_least_10mm": 0,
+        "large_neighbors_same_sign_as_center": 0,
+        "paired_edges": 0,
+        "raw_total_variation_m": 0.0,
+        "reference_total_variation_m": 0.0
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 10,
+          "raw_global_row": 5017,
+          "raw_column": 13447,
+          "reference_xyz_m": [
+            -13.343420000000002,
+            -32.519040000000004,
+            -0.10007
+          ],
+          "predicted_xyz_m": [
+            -13.44291139969725,
+            -32.640830948376745,
+            -0.09718518267735798
+          ],
+          "signed_range_error_m": 0.1504635583645424,
+          "xyz_error_m": 0.1572892109815823
+        },
+        "source_slice": "10-007af04b-3fcb-495d-ab57-f922056c70e1.scan",
+        "center_range_m": 35.30078125,
+        "reference_range_m": 35.15031769163546,
+        "signed_center_error_m": 0.1504635583645424,
+        "ranges_m": [
+          [
+            33.003906,
+            33.0,
+            33.0,
+            32.992188,
+            32.34375
+          ],
+          [
+            33.0,
+            32.992188,
+            32.992188,
+            35.296875,
+            40.660156
+          ],
+          [
+            34.527344,
+            34.523438,
+            35.30078,
+            35.29297,
+            40.660156
+          ],
+          [
+            33.164062,
+            34.515625,
+            34.660156,
+            35.203125,
+            40.660156
+          ],
+          [
+            33.160156,
+            33.152344,
+            33.148438,
+            33.148438,
+            34.597656
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 32.34375,
+        "window_max_m": 40.66015625,
+        "window_span_m": 8.31640625,
+        "reference_inside_window_range": true,
+        "center_intensity": 5,
+        "center_sparse_raw": 95,
+        "center_run_raw": 0,
+        "center_nibble_raw": 6,
+        "neighbor_median_m": 33.162109375,
+        "neighbor_mad_m": 0.494140625,
+        "center_minus_neighbor_median_m": 2.138671875
+      },
+      "reference_ranges_m": [
+        [
+          null,
+          32.9976117696857,
+          32.995418019231096,
+          null,
+          null
+        ],
+        [
+          null,
+          32.997891451771586,
+          33.02169730501144,
+          null,
+          null
+        ],
+        [
+          34.39186765158008,
+          34.519284441653774,
+          35.15031769163546,
+          35.29297147340955,
+          null
+        ],
+        [
+          33.14959369981629,
+          34.512489079214504,
+          34.55876251001764,
+          35.183504175448476,
+          null
+        ],
+        [
+          33.16527916033423,
+          33.15322868293374,
+          33.145640805736434,
+          33.14791288246969,
+          34.59789880300392
+        ]
+      ],
+      "reference_status": [
+        [
+          "missing",
+          "valid",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "valid",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          null,
+          0.002388230314302575,
+          0.004581980768904259,
+          null,
+          null
+        ],
+        [
+          null,
+          -0.005703951771586446,
+          -0.02950980501144329,
+          null,
+          null
+        ],
+        [
+          0.1354760984199217,
+          0.004153058346226146,
+          0.1504635583645424,
+          -2.7234095512085332e-06,
+          null
+        ],
+        [
+          0.014468800183706776,
+          0.0031359207854961824,
+          0.10139373998236323,
+          0.019620824551523697,
+          null
+        ],
+        [
+          -0.0051229103342294025,
+          -0.000884932933736593,
+          0.0027966942635657688,
+          0.0005246175303099676,
+          -0.00024255300392184154
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 16,
+        "neighbor_error_rms_m": 0.04346055201709025,
+        "neighbors_at_least_10mm": 5,
+        "large_neighbors_same_sign_as_center": 4,
+        "paired_edges": 24,
+        "raw_total_variation_m": 15.1796875,
+        "reference_total_variation_m": 14.883233245234479
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 10,
+          "raw_global_row": 5295,
+          "raw_column": 13411,
+          "reference_xyz_m": [
+            -11.72142,
+            -37.60604,
+            0.35493
+          ],
+          "predicted_xyz_m": [
+            -11.814031660371285,
+            -37.731105580081845,
+            0.36026519588840866
+          ],
+          "signed_range_error_m": 0.14703403480288557,
+          "xyz_error_m": 0.15571378639382544
+        },
+        "source_slice": "10-007af04b-3fcb-495d-ab57-f922056c70e1.scan",
+        "center_range_m": 39.5390625,
+        "reference_range_m": 39.39202846519712,
+        "signed_center_error_m": 0.14703403480287847,
+        "ranges_m": [
+          [
+            35.3125,
+            35.32422,
+            37.898438,
+            33.875,
+            33.875
+          ],
+          [
+            33.84375,
+            33.847656,
+            33.86328,
+            33.871094,
+            33.882812
+          ],
+          [
+            35.32422,
+            35.33203,
+            39.539062,
+            33.890625,
+            33.890625
+          ],
+          [
+            35.320312,
+            35.347656,
+            38.585938,
+            33.898438,
+            33.89453
+          ],
+          [
+            34.515625,
+            34.507812,
+            34.503906,
+            33.902344,
+            33.898438
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 33.84375,
+        "window_max_m": 39.5390625,
+        "window_span_m": 5.6953125,
+        "reference_inside_window_range": true,
+        "center_intensity": 4,
+        "center_sparse_raw": 85,
+        "center_run_raw": 0,
+        "center_nibble_raw": 6,
+        "neighbor_median_m": 33.900390625,
+        "neighbor_mad_m": 0.0546875,
+        "center_minus_neighbor_median_m": 5.638671875
+      },
+      "reference_ranges_m": [
+        [
+          35.31279629770064,
+          35.302252840630445,
+          37.641488313334534,
+          33.875891980046816,
+          33.881166703108086
+        ],
+        [
+          null,
+          33.862652614686,
+          null,
+          null,
+          33.886418920325596
+        ],
+        [
+          35.3207986937286,
+          35.290321791716494,
+          39.39202846519712,
+          null,
+          33.89452854758272
+        ],
+        [
+          35.307745199076365,
+          35.264622194529466,
+          38.594251705970414,
+          null,
+          33.89443656979417
+        ],
+        [
+          34.52290611758807,
+          34.51773060332617,
+          null,
+          null,
+          null
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "missing",
+          "valid",
+          "missing",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "missing",
+          "missing",
+          "missing"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          -0.00029629770064332206,
+          0.021965909369555447,
+          0.25694918666546585,
+          -0.000891980046816343,
+          -0.006166703108085869
+        ],
+        [
+          null,
+          -0.014996364685998742,
+          null,
+          null,
+          -0.0036064203255961047
+        ],
+        [
+          0.003420056271401961,
+          0.04170945828350625,
+          0.14703403480287847,
+          null,
+          -0.0039035475827233768
+        ],
+        [
+          0.012567300923635116,
+          0.08303405547053444,
+          -0.008314205970414434,
+          null,
+          9.468020582659165e-05
+        ],
+        [
+          -0.007281117588071595,
+          -0.00991810332617149,
+          null,
+          null,
+          null
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 16,
+        "neighbor_error_rms_m": 0.06883944990124366,
+        "neighbors_at_least_10mm": 6,
+        "large_neighbors_same_sign_as_center": 5,
+        "paired_edges": 19,
+        "raw_total_variation_m": 19.6953125,
+        "reference_total_variation_m": 18.87974534086144
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 0,
+          "raw_global_row": 141,
+          "raw_column": 12420,
+          "reference_xyz_m": [
+            -25.29742,
+            9.53096,
+            7.773930000000001
+          ],
+          "predicted_xyz_m": [
+            -25.416792216872615,
+            9.611373131323294,
+            7.817025964594123
+          ],
+          "signed_range_error_m": 0.14653275940404242,
+          "xyz_error_m": 0.1502440015927329
+        },
+        "source_slice": "0-b7f247e2-e51f-481f-8df4-7d0118f11b91.scan",
+        "center_range_m": 28.275390625,
+        "reference_range_m": 28.128857865595965,
+        "signed_center_error_m": 0.14653275940403532,
+        "ranges_m": [
+          [
+            25.94336,
+            25.986328,
+            25.955078,
+            25.966797,
+            25.960938
+          ],
+          [
+            25.953125,
+            25.933594,
+            28.208984,
+            25.99414,
+            25.957031
+          ],
+          [
+            25.966797,
+            22.552734,
+            28.27539,
+            25.980469,
+            25.972656
+          ],
+          [
+            25.949219,
+            24.332031,
+            25.988281,
+            25.998047,
+            25.982422
+          ],
+          [
+            25.96875,
+            25.97461,
+            25.982422,
+            25.955078,
+            25.976562
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 22.552734375,
+        "window_max_m": 28.275390625,
+        "window_span_m": 5.72265625,
+        "reference_inside_window_range": true,
+        "center_intensity": 3,
+        "center_sparse_raw": 115,
+        "center_run_raw": 0,
+        "center_nibble_raw": 6,
+        "neighbor_median_m": 25.9677734375,
+        "neighbor_mad_m": 0.0146484375,
+        "center_minus_neighbor_median_m": 2.3076171875
+      },
+      "reference_ranges_m": [
+        [
+          25.95557257859861,
+          null,
+          null,
+          null,
+          25.95915277860393
+        ],
+        [
+          25.953820343504347,
+          25.959131456635838,
+          28.149712900186035,
+          null,
+          25.961889636983287
+        ],
+        [
+          25.96318589008098,
+          null,
+          28.128857865595965,
+          25.969525626451095,
+          25.972151056156285
+        ],
+        [
+          25.964689278766656,
+          null,
+          null,
+          null,
+          25.97697067756169
+        ],
+        [
+          25.967432716441184,
+          null,
+          null,
+          25.981022019214336,
+          25.978814489558605
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "missing",
+          "missing",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "missing",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "missing",
+          "missing",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "missing",
+          "missing",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          -0.012213203598609113,
+          null,
+          null,
+          null,
+          0.0017847213960706654
+        ],
+        [
+          -0.000695343504347079,
+          -0.025537706635837765,
+          0.059271474813964886,
+          null,
+          -0.004858386983286778
+        ],
+        [
+          0.0036109849190211207,
+          null,
+          0.14653275940403532,
+          0.010943123548905476,
+          0.0005051938437148351
+        ],
+        [
+          -0.015470528766655889,
+          null,
+          null,
+          null,
+          0.005451197438308242
+        ],
+        [
+          0.0013172835588157739,
+          null,
+          null,
+          -0.025943894214336183,
+          -0.002251989558605061
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 14,
+        "neighbor_error_rms_m": 0.01968267680293984,
+        "neighbors_at_least_10mm": 6,
+        "large_neighbors_same_sign_as_center": 2,
+        "paired_edges": 14,
+        "raw_total_variation_m": 4.78125,
+        "reference_total_variation_m": 4.415939108763325
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 0,
+          "slice_index": 19,
+          "raw_global_row": 9784,
+          "raw_column": 5373,
+          "reference_xyz_m": [
+            -34.47842,
+            18.35295,
+            28.48093
+          ],
+          "predicted_xyz_m": [
+            -34.3945216038052,
+            18.25383504175804,
+            28.40074887897008
+          ],
+          "signed_range_error_m": -0.14468742825609837,
+          "xyz_error_m": 0.1526162769857105
+        },
+        "source_slice": "19-26e7c61b-1c16-4a87-af78-b3ea42fb02df.scan",
+        "center_range_m": 48.1953125,
+        "reference_range_m": 48.339999928256105,
+        "signed_center_error_m": -0.14468742825610548,
+        "ranges_m": [
+          [
+            48.382812,
+            48.59375,
+            48.734375,
+            48.75,
+            48.757812
+          ],
+          [
+            48.359375,
+            48.36328,
+            48.38672,
+            48.390625,
+            48.421875
+          ],
+          [
+            48.140625,
+            48.19922,
+            48.195312,
+            48.195312,
+            48.21875
+          ],
+          [
+            48.820312,
+            48.796875,
+            48.785156,
+            48.76953,
+            48.714844
+          ],
+          [
+            48.82422,
+            48.804688,
+            48.79297,
+            48.773438,
+            48.765625
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 48.140625,
+        "window_max_m": 48.82421875,
+        "window_span_m": 0.68359375,
+        "reference_inside_window_range": true,
+        "center_intensity": 7,
+        "center_sparse_raw": 115,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 48.724609375,
+        "neighbor_mad_m": 0.09765625,
+        "center_minus_neighbor_median_m": -0.529296875
+      },
+      "reference_ranges_m": [
+        [
+          null,
+          48.607162175166124,
+          48.744625533518054,
+          48.75582220353689,
+          48.757357006742076
+        ],
+        [
+          48.39124419544201,
+          48.399702300147474,
+          48.43039444092729,
+          null,
+          null
+        ],
+        [
+          null,
+          48.19943202095747,
+          48.339999928256105,
+          null,
+          null
+        ],
+        [
+          null,
+          48.79657605347839,
+          48.785066483953884,
+          null,
+          null
+        ],
+        [
+          48.819330413718305,
+          48.80601714279604,
+          48.792116057647064,
+          48.775820650439094,
+          48.76361475139943
+        ]
+      ],
+      "reference_status": [
+        [
+          "missing",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "valid",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "valid",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          null,
+          -0.01341217516612403,
+          -0.010250533518053828,
+          -0.005822203536887116,
+          0.00045549325792393347
+        ],
+        [
+          -0.031869195442013165,
+          -0.03642105014747443,
+          -0.04367569092728729,
+          null,
+          null
+        ],
+        [
+          null,
+          -0.00021327095746670466,
+          -0.14468742825610548,
+          null,
+          null
+        ],
+        [
+          null,
+          0.00029894652161033264,
+          8.97660461163241e-05,
+          null,
+          null
+        ],
+        [
+          0.00488833628169516,
+          -0.0013296427960369783,
+          0.0008526923529359465,
+          -0.002383150439094095,
+          0.002010248600569753
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 15,
+        "neighbor_error_rms_m": 0.017521461470440206,
+        "neighbors_at_least_10mm": 5,
+        "large_neighbors_same_sign_as_center": 5,
+        "paired_edges": 19,
+        "raw_total_variation_m": 2.40234375,
+        "reference_total_variation_m": 2.26819522690338
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 11,
+          "raw_global_row": 5614,
+          "raw_column": 13457,
+          "reference_xyz_m": [
+            -7.29642,
+            -35.639050000000005,
+            -0.18507
+          ],
+          "predicted_xyz_m": [
+            -7.370268949725892,
+            -35.76362168966171,
+            -0.18267016201317232
+          ],
+          "signed_range_error_m": 0.1368691028585971,
+          "xyz_error_m": 0.14483622634946303
+        },
+        "source_slice": "11-3f14a533-39b2-4080-9405-28a7e3eaf059.scan",
+        "center_range_m": 36.515625,
+        "reference_range_m": 36.3787558971414,
+        "signed_center_error_m": 0.1368691028585971,
+        "ranges_m": [
+          [
+            35.11328,
+            35.11328,
+            35.9375,
+            39.339844,
+            35.652344
+          ],
+          [
+            35.117188,
+            35.121094,
+            39.339844,
+            39.304688,
+            38.89453
+          ],
+          [
+            35.125,
+            35.125,
+            36.515625,
+            36.507812,
+            38.871094
+          ],
+          [
+            35.140625,
+            35.13672,
+            38.98047,
+            38.9375,
+            36.484375
+          ],
+          [
+            35.13672,
+            35.140625,
+            38.964844,
+            38.90625,
+            38.867188
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 35.11328125,
+        "window_max_m": 39.33984375,
+        "window_span_m": 4.2265625,
+        "reference_inside_window_range": true,
+        "center_intensity": 7,
+        "center_sparse_raw": 85,
+        "center_run_raw": 0,
+        "center_nibble_raw": 6,
+        "neighbor_median_m": 36.2109375,
+        "neighbor_mad_m": 1.095703125,
+        "center_minus_neighbor_median_m": 0.3046875
+      },
+      "reference_ranges_m": [
+        [
+          35.10514160636445,
+          35.11245170851646,
+          35.854628618951,
+          39.315448941133816,
+          35.608614422115615
+        ],
+        [
+          35.117046541002,
+          35.1200508935252,
+          39.19530176263222,
+          39.31068105061143,
+          38.89418069226938
+        ],
+        [
+          35.12719652922647,
+          35.12627256915969,
+          36.3787558971414,
+          36.5004186598428,
+          38.87059777573404
+        ],
+        [
+          35.137159032907036,
+          35.13525526282398,
+          38.940426762464995,
+          38.936386016729905,
+          36.48472787459021
+        ],
+        [
+          35.1410365968877,
+          35.141092282167335,
+          38.947053227732134,
+          38.9072951612278,
+          38.86952010822619
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          0.008139643635551863,
+          0.0008295414835401971,
+          0.08287138104900293,
+          0.024394808866183837,
+          0.04372932788438533
+        ],
+        [
+          0.00014095899800281586,
+          0.0010428564747968494,
+          0.14454198736778068,
+          -0.005993550611428589,
+          0.0003505577306199825
+        ],
+        [
+          -0.002196529226466737,
+          -0.0012725691596884303,
+          0.1368691028585971,
+          0.0073938401571993495,
+          0.0004959742659593758
+        ],
+        [
+          0.003465967092964206,
+          0.0014634871760179635,
+          0.04004198753500532,
+          0.0011139832700948205,
+          -0.0003528745902130481
+        ],
+        [
+          -0.0043178468877016485,
+          -0.00046728216733527006,
+          0.017790522267866038,
+          -0.0010451612278004063,
+          -0.0023326082261903025
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 24,
+        "neighbor_error_rms_m": 0.036738743109066184,
+        "neighbors_at_least_10mm": 6,
+        "large_neighbors_same_sign_as_center": 6,
+        "paired_edges": 40,
+        "raw_total_variation_m": 48.70703125,
+        "reference_total_variation_m": 48.56880151541544
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 0,
+          "raw_global_row": 266,
+          "raw_column": 12212,
+          "reference_xyz_m": [
+            -22.67942,
+            7.604960000000001,
+            8.639930000000001
+          ],
+          "predicted_xyz_m": [
+            -22.787884796152134,
+            7.6729737988554385,
+            8.68785981352228
+          ],
+          "signed_range_error_m": 0.13335887964148796,
+          "xyz_error_m": 0.13670316698362586
+        },
+        "source_slice": "0-b7f247e2-e51f-481f-8df4-7d0118f11b91.scan",
+        "center_range_m": 25.56640625,
+        "reference_range_m": 25.433047370358516,
+        "signed_center_error_m": 0.1333588796414844,
+        "ranges_m": [
+          [
+            25.240234,
+            25.234375,
+            25.22461,
+            25.236328,
+            25.234375
+          ],
+          [
+            25.240234,
+            25.259766,
+            25.316406,
+            25.460938,
+            25.246094
+          ],
+          [
+            25.273438,
+            25.664062,
+            25.566406,
+            25.578125,
+            25.261719
+          ],
+          [
+            25.248047,
+            25.66211,
+            25.52539,
+            25.322266,
+            25.269531
+          ],
+          [
+            25.242188,
+            25.269531,
+            25.238281,
+            25.271484,
+            25.257812
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 25.224609375,
+        "window_max_m": 25.6640625,
+        "window_span_m": 0.439453125,
+        "reference_inside_window_range": true,
+        "center_intensity": 1,
+        "center_sparse_raw": 114,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 25.2607421875,
+        "neighbor_mad_m": 0.021484375,
+        "center_minus_neighbor_median_m": 0.3056640625
+      },
+      "reference_ranges_m": [
+        [
+          null,
+          25.25085490796104,
+          25.249918898541043,
+          25.24023490466957,
+          25.241726452501226
+        ],
+        [
+          25.24421323081589,
+          25.262606660099433,
+          null,
+          null,
+          25.250164488234525
+        ],
+        [
+          25.258688637831145,
+          25.47353790157347,
+          25.433047370358516,
+          null,
+          null
+        ],
+        [
+          25.257189514728278,
+          null,
+          25.40830974273771,
+          null,
+          25.26467068542355
+        ],
+        [
+          25.25356913632012,
+          25.294267947558794,
+          25.289126767504253,
+          25.296351786036265,
+          25.263726532380375
+        ]
+      ],
+      "reference_status": [
+        [
+          "missing",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "missing",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "valid",
+          "missing",
+          "valid",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          null,
+          -0.016479907961038265,
+          -0.025309523541043433,
+          -0.003906779669570426,
+          -0.007351452501225708
+        ],
+        [
+          -0.00397885581589108,
+          -0.002841035099432787,
+          null,
+          null,
+          -0.00407073823452464
+        ],
+        [
+          0.014748862168854515,
+          0.19052459842653136,
+          0.1333588796414844,
+          null,
+          null
+        ],
+        [
+          -0.009142639728278112,
+          null,
+          0.11708088226228952,
+          null,
+          0.0048605645764503436
+        ],
+        [
+          -0.011381636320120236,
+          -0.024736697558793708,
+          -0.05084551750425348,
+          -0.024867411036264997,
+          -0.005914032380374579
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 17,
+        "neighbor_error_rms_m": 0.05705225350351554,
+        "neighbors_at_least_10mm": 9,
+        "large_neighbors_same_sign_as_center": 3,
+        "paired_edges": 19,
+        "raw_total_variation_m": 1.482421875,
+        "reference_total_variation_m": 0.7671157326145028
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 0,
+          "slice_index": 3,
+          "raw_global_row": 1776,
+          "raw_column": 3491,
+          "reference_xyz_m": [
+            29.88058,
+            4.8799600000000005,
+            1.17693
+          ],
+          "predicted_xyz_m": [
+            30.00127985465444,
+            4.936009057807445,
+            1.185765937909013
+          ],
+          "signed_range_error_m": 0.12842357486957923,
+          "xyz_error_m": 0.1333717571056073
+        },
+        "source_slice": "3-027f17af-9472-4a38-b673-c0afd7463a81.scan",
+        "center_range_m": 30.427734375,
+        "reference_range_m": 30.29931080013042,
+        "signed_center_error_m": 0.12842357486957923,
+        "ranges_m": [
+          [
+            28.75,
+            28.13086,
+            29.308594,
+            26.22461,
+            29.808594
+          ],
+          [
+            31.603516,
+            25.585938,
+            29.824219,
+            26.794922,
+            29.234375
+          ],
+          [
+            29.716797,
+            25.607422,
+            30.427734,
+            27.355469,
+            30.966797
+          ],
+          [
+            29.789062,
+            25.572266,
+            29.21875,
+            27.414062,
+            30.980469
+          ],
+          [
+            29.175781,
+            24.960938,
+            31.052734,
+            27.339844,
+            28.072266
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 24.9609375,
+        "window_max_m": 31.603515625,
+        "window_span_m": 6.642578125,
+        "reference_inside_window_range": true,
+        "center_intensity": 2,
+        "center_sparse_raw": 84,
+        "center_run_raw": 0,
+        "center_nibble_raw": 6,
+        "neighbor_median_m": 28.962890625,
+        "neighbor_mad_m": 1.578125,
+        "center_minus_neighbor_median_m": 1.46484375
+      },
+      "reference_ranges_m": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          30.299310800130424,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "reference_status": [
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          0.12842357486957567,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 0,
+        "neighbor_error_rms_m": null,
+        "neighbors_at_least_10mm": 0,
+        "large_neighbors_same_sign_as_center": 0,
+        "paired_edges": 0,
+        "raw_total_variation_m": 0.0,
+        "reference_total_variation_m": 0.0
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 0,
+          "slice_index": 9,
+          "raw_global_row": 4837,
+          "raw_column": 3402,
+          "reference_xyz_m": [
+            20.355580000000003,
+            42.28395,
+            -0.51707
+          ],
+          "predicted_xyz_m": [
+            20.26068206182233,
+            42.215147463701214,
+            -0.5092916878738276
+          ],
+          "signed_range_error_m": -0.10320170321392652,
+          "xyz_error_m": 0.1174730173744284
+        },
+        "source_slice": "9-4ca442d2-479d-4e86-aafa-09d63e8a58c2.scan",
+        "center_range_m": 46.828125,
+        "reference_range_m": 46.93132670321392,
+        "signed_center_error_m": -0.10320170321391942,
+        "ranges_m": [
+          [
+            62.785156,
+            46.86328,
+            46.84375,
+            46.945312,
+            47.23047
+          ],
+          [
+            62.82422,
+            62.82422,
+            46.820312,
+            46.996094,
+            47.179688
+          ],
+          [
+            62.878906,
+            62.89453,
+            46.828125,
+            46.94922,
+            47.117188
+          ],
+          [
+            62.929688,
+            62.9375,
+            62.933594,
+            47.01172,
+            47.16797
+          ],
+          [
+            62.964844,
+            62.976562,
+            62.98828,
+            47.226562,
+            47.234375
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 46.8203125,
+        "window_max_m": 62.98828125,
+        "window_span_m": 16.16796875,
+        "reference_inside_window_range": true,
+        "center_intensity": 6,
+        "center_sparse_raw": 105,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 47.232421875,
+        "neighbor_mad_m": 0.400390625,
+        "center_minus_neighbor_median_m": -0.404296875
+      },
+      "reference_ranges_m": [
+        [
+          62.780972206257694,
+          46.869791942399324,
+          46.86068157617642,
+          46.93569474081427,
+          47.2329820816228
+        ],
+        [
+          62.830461192823506,
+          62.83917407877749,
+          46.875669273129326,
+          46.97792504830115,
+          47.19068836945378
+        ],
+        [
+          62.87680788798761,
+          62.89315157139846,
+          46.931326703213934,
+          47.0090006248144,
+          47.12738697894145
+        ],
+        [
+          62.928122582061036,
+          62.938639670585516,
+          62.94511159354474,
+          47.09781767601235,
+          47.179947492804615
+        ],
+        [
+          62.97134422309008,
+          62.97692230923801,
+          62.989688185630044,
+          47.2523425485224,
+          47.288846991270574
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          0.004184043742306187,
+          -0.006510692399324114,
+          -0.01693157617641816,
+          0.009617759185729824,
+          -0.002513331622800763
+        ],
+        [
+          -0.006242442823506167,
+          -0.014955328777489285,
+          -0.05535677312932563,
+          0.018168701698847656,
+          -0.011000869453781092
+        ],
+        [
+          0.002098362012389998,
+          0.0013796786015376483,
+          -0.10320170321393363,
+          -0.059781874814397895,
+          -0.0101994789414519
+        ],
+        [
+          0.0015649179389640722,
+          -0.0011396705855162281,
+          -0.011517843544737616,
+          -0.08609892601234748,
+          -0.011978742804615194
+        ],
+        [
+          -0.006500473090078174,
+          -0.00035980923801304243,
+          -0.001406935630043904,
+          -0.025780048522399568,
+          -0.05447199127057445
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 24,
+        "neighbor_error_rms_m": 0.02834079886355127,
+        "neighbors_at_least_10mm": 12,
+        "large_neighbors_same_sign_as_center": 11,
+        "paired_edges": 40,
+        "raw_total_variation_m": 114.03515625,
+        "reference_total_variation_m": 113.50287545482459
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 14,
+          "raw_global_row": 7221,
+          "raw_column": 12903,
+          "reference_xyz_m": [
+            16.58358,
+            -52.643040000000006,
+            9.21493
+          ],
+          "predicted_xyz_m": [
+            16.546629046565982,
+            -52.758145356057184,
+            9.238674093830772
+          ],
+          "signed_range_error_m": 0.1012910901782007,
+          "xyz_error_m": 0.12320064100716878
+        },
+        "source_slice": "14-9291d467-ad80-4b15-ad53-5a441a28b6b9.scan",
+        "center_range_m": 56.05859375,
+        "reference_range_m": 55.957302659821806,
+        "signed_center_error_m": 0.1012910901781936,
+        "ranges_m": [
+          [
+            55.9375,
+            55.964844,
+            56.10547,
+            56.164062,
+            55.67578
+          ],
+          [
+            55.929688,
+            55.933594,
+            56.183594,
+            56.1875,
+            55.664062
+          ],
+          [
+            55.933594,
+            55.914062,
+            56.058594,
+            56.015625,
+            55.671875
+          ],
+          [
+            55.929688,
+            55.79297,
+            55.78125,
+            55.777344,
+            55.67578
+          ],
+          [
+            55.859375,
+            55.76953,
+            55.765625,
+            55.757812,
+            55.652344
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 55.65234375,
+        "window_max_m": 56.1875,
+        "window_span_m": 0.53515625,
+        "reference_inside_window_range": true,
+        "center_intensity": 10,
+        "center_sparse_raw": 94,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 55.88671875,
+        "neighbor_mad_m": 0.119140625,
+        "center_minus_neighbor_median_m": 0.171875
+      },
+      "reference_ranges_m": [
+        [
+          55.94526100093645,
+          55.95479652489946,
+          56.11773205648817,
+          null,
+          55.70772518586449
+        ],
+        [
+          55.93854924561237,
+          55.94726532282789,
+          56.18331424403335,
+          null,
+          55.68630804913269
+        ],
+        [
+          55.93013579389738,
+          55.922929687766725,
+          55.957302659821806,
+          null,
+          55.68305994683572
+        ],
+        [
+          55.9298701472022,
+          55.81085189766324,
+          null,
+          null,
+          55.67735140147922
+        ],
+        [
+          55.84071496733276,
+          55.782146341135,
+          55.77076430948209,
+          null,
+          55.67769295062252
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "missing",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          -0.007761000936447715,
+          0.01004722510054279,
+          -0.012263306488172532,
+          null,
+          -0.03194393586448996
+        ],
+        [
+          -0.008861745612371408,
+          -0.013671572827888667,
+          0.0002795059666524935,
+          null,
+          -0.022245549132691167
+        ],
+        [
+          0.0034579561026220063,
+          -0.008867187766725237,
+          0.1012910901781936,
+          null,
+          -0.011184946835719245
+        ],
+        [
+          -0.00018264720220173558,
+          -0.01788314766324106,
+          null,
+          null,
+          -0.0015701514792212379
+        ],
+        [
+          0.01866003266724192,
+          -0.012615091134996703,
+          -0.005139309482089516,
+          null,
+          -0.02534920062252155
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 18,
+        "neighbor_error_rms_m": 0.01454245441925647,
+        "neighbors_at_least_10mm": 10,
+        "large_neighbors_same_sign_as_center": 2,
+        "paired_edges": 23,
+        "raw_total_variation_m": 1.34765625,
+        "reference_total_variation_m": 1.2472893622014993
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 14,
+          "raw_global_row": 7077,
+          "raw_column": 13056,
+          "reference_xyz_m": [
+            14.374580000000002,
+            -54.23505,
+            6.6529300000000005
+          ],
+          "predicted_xyz_m": [
+            14.33060320193464,
+            -54.34537506806175,
+            6.671485110045364
+          ],
+          "signed_range_error_m": 0.09694230527359338,
+          "xyz_error_m": 0.120207618392955
+        },
+        "source_slice": "14-9291d467-ad80-4b15-ad53-5a441a28b6b9.scan",
+        "center_range_m": 56.59765625,
+        "reference_range_m": 56.5007139447264,
+        "signed_center_error_m": 0.09694230527360048,
+        "ranges_m": [
+          [
+            45.23047,
+            9.459961,
+            1.21521,
+            0.9755249,
+            17.94336
+          ],
+          [
+            39.03125,
+            7.5307617,
+            23.03711,
+            37.242188,
+            43.183594
+          ],
+          [
+            56.472656,
+            56.535156,
+            56.597656,
+            53.53125,
+            10.631836
+          ],
+          [
+            56.460938,
+            56.464844,
+            56.51172,
+            56.58203,
+            48.140625
+          ],
+          [
+            56.414062,
+            56.42578,
+            56.472656,
+            56.484375,
+            56.48047
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 0.97552490234375,
+        "window_max_m": 56.59765625,
+        "window_span_m": 55.62213134765625,
+        "reference_inside_window_range": true,
+        "center_intensity": 8,
+        "center_sparse_raw": 94,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 50.8359375,
+        "neighbor_mad_m": 5.6875,
+        "center_minus_neighbor_median_m": 5.76171875
+      },
+      "reference_ranges_m": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          56.5007139447264,
+          null,
+          null
+        ],
+        [
+          56.460161875465786,
+          56.47151157905905,
+          56.506706354412486,
+          56.48387467837968,
+          null
+        ],
+        [
+          56.419116694103785,
+          56.43046630414195,
+          56.462781709218866,
+          56.47510205553329,
+          56.464568324064075
+        ]
+      ],
+      "reference_status": [
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          0.09694230527360048,
+          null,
+          null
+        ],
+        [
+          0.0007756245342136481,
+          -0.006667829059047392,
+          0.005012395587513652,
+          0.0981565716203221,
+          null
+        ],
+        [
+          -0.005054194103784937,
+          -0.004685054141951639,
+          0.00987454078113359,
+          0.009272944466708566,
+          0.015900425935925
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 9,
+        "neighbor_error_rms_m": 0.033646380702794465,
+        "neighbors_at_least_10mm": 2,
+        "large_neighbors_same_sign_as_center": 2,
+        "paired_edges": 12,
+        "raw_total_variation_m": 0.50390625,
+        "reference_total_variation_m": 0.2766753818834218
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 14,
+          "raw_global_row": 7169,
+          "raw_column": 12872,
+          "reference_xyz_m": [
+            16.24258,
+            -54.660050000000005,
+            10.10593
+          ],
+          "predicted_xyz_m": [
+            16.200068879685322,
+            -54.76682335524771,
+            10.129460406523854
+          ],
+          "signed_range_error_m": 0.09300665222306748,
+          "xyz_error_m": 0.11730909927384464
+        },
+        "source_slice": "14-9291d467-ad80-4b15-ad53-5a441a28b6b9.scan",
+        "center_range_m": 58.00390625,
+        "reference_range_m": 57.91089959777694,
+        "signed_center_error_m": 0.09300665222306037,
+        "ranges_m": [
+          [
+            56.61328,
+            56.585938,
+            56.609375,
+            56.625,
+            56.625
+          ],
+          [
+            56.597656,
+            56.55078,
+            56.589844,
+            56.58203,
+            56.64453
+          ],
+          [
+            58.039062,
+            58.035156,
+            58.003906,
+            58.03125,
+            58.023438
+          ],
+          [
+            57.16797,
+            57.19922,
+            57.195312,
+            57.097656,
+            57.179688
+          ],
+          [
+            57.15625,
+            57.195312,
+            57.035156,
+            39.15625,
+            57.066406
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 39.15625,
+        "window_max_m": 58.0390625,
+        "window_span_m": 18.8828125,
+        "reference_inside_window_range": true,
+        "center_intensity": 16,
+        "center_sparse_raw": 84,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 57.05078125,
+        "neighbor_mad_m": 0.431640625,
+        "center_minus_neighbor_median_m": 0.953125
+      },
+      "reference_ranges_m": [
+        [
+          56.619620652242105,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          56.64469511634608,
+          null,
+          null,
+          56.64014810505796,
+          null
+        ],
+        [
+          57.89326879355579,
+          57.90075771580024,
+          57.91089959777694,
+          57.88461524570929,
+          57.887417100289596
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "valid",
+          "missing",
+          "missing",
+          "valid",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          -0.006339402242105052,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          -0.04703886634607812,
+          null,
+          null,
+          -0.05811685505796049,
+          null
+        ],
+        [
+          0.1457937064442092,
+          0.1343985341997609,
+          0.09300665222306037,
+          0.1466347542907087,
+          0.1360203997104037
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 7,
+        "neighbor_error_rms_m": 0.11016382796725872,
+        "neighbors_at_least_10mm": 6,
+        "large_neighbors_same_sign_as_center": 4,
+        "paired_edges": 7,
+        "raw_total_variation_m": 2.9765625,
+        "reference_total_variation_m": 2.5648322928341187
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 10,
+          "raw_global_row": 5027,
+          "raw_column": 9355,
+          "reference_xyz_m": [
+            -5.32742,
+            -12.23304,
+            45.01993
+          ],
+          "predicted_xyz_m": [
+            -5.375692492746804,
+            -12.237092408399938,
+            45.10428370371469
+          ],
+          "signed_range_error_m": 0.08742840913181027,
+          "xyz_error_m": 0.09727385517299024
+        },
+        "source_slice": "10-007af04b-3fcb-495d-ab57-f922056c70e1.scan",
+        "center_range_m": 47.04296875,
+        "reference_range_m": 46.95554034086819,
+        "signed_center_error_m": 0.08742840913181027,
+        "ranges_m": [
+          [
+            46.765625,
+            46.882812,
+            47.109375,
+            47.04297,
+            46.98047
+          ],
+          [
+            46.765625,
+            46.808594,
+            47.03125,
+            46.98828,
+            46.95703
+          ],
+          [
+            46.765625,
+            46.789062,
+            47.04297,
+            46.972656,
+            46.941406
+          ],
+          [
+            46.765625,
+            46.785156,
+            47.003906,
+            46.96875,
+            46.945312
+          ],
+          [
+            46.773438,
+            46.78125,
+            46.929688,
+            46.972656,
+            46.945312
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 46.765625,
+        "window_max_m": 47.109375,
+        "window_span_m": 0.34375,
+        "reference_inside_window_range": true,
+        "center_intensity": 11,
+        "center_sparse_raw": 96,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 46.943359375,
+        "neighbor_mad_m": 0.07421875,
+        "center_minus_neighbor_median_m": 0.099609375
+      },
+      "reference_ranges_m": [
+        [
+          46.768442110069266,
+          46.88246487870386,
+          47.09548709084343,
+          47.03924583157983,
+          46.980828136835775
+        ],
+        [
+          46.770799766979614,
+          46.79992209184648,
+          47.009807412324086,
+          47.00269364241692,
+          46.96428829082583
+        ],
+        [
+          46.77470246920765,
+          46.78541063625391,
+          46.95554034086819,
+          46.979880336414226,
+          46.951694377772995
+        ],
+        [
+          46.77982457494792,
+          46.781269017021124,
+          46.930580275795656,
+          46.96813200164342,
+          46.94743673921826
+        ],
+        [
+          46.78207291456632,
+          46.78122373135295,
+          46.8970555939592,
+          46.95365298571454,
+          46.94233991998908
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          -0.0028171100692659934,
+          0.0003476212961430747,
+          0.013887909156572675,
+          0.003722918420173471,
+          -0.0003593868357754104
+        ],
+        [
+          -0.005174766979614276,
+          0.008671658153517114,
+          0.02144258767591367,
+          -0.01441239241692216,
+          -0.007257040825827232
+        ],
+        [
+          -0.009077469207646516,
+          0.0036518637460929426,
+          0.08742840913181027,
+          -0.007224086414225894,
+          -0.010288127772994926
+        ],
+        [
+          -0.01419957494791646,
+          0.003887232978875943,
+          0.07332597420434439,
+          0.000617998356581495,
+          -0.0021242392182614367
+        ],
+        [
+          -0.008635414566320776,
+          2.6268647047800187e-05,
+          0.03263190604079824,
+          0.019003264285458954,
+          0.002972580010919046
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 24,
+        "neighbor_error_rms_m": 0.018706656462517315,
+        "neighbors_at_least_10mm": 8,
+        "large_neighbors_same_sign_as_center": 5,
+        "paired_edges": 40,
+        "raw_total_variation_m": 2.1484375,
+        "reference_total_variation_m": 1.7905732313375964
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 0,
+          "slice_index": 19,
+          "raw_global_row": 9991,
+          "raw_column": 3772,
+          "reference_xyz_m": [
+            -27.914420000000003,
+            11.95695,
+            3.95393
+          ],
+          "predicted_xyz_m": [
+            -28.007038312232854,
+            11.958230782467988,
+            3.970919749788788
+          ],
+          "signed_range_error_m": 0.08713858993987245,
+          "xyz_error_m": 0.09417241508253778
+        },
+        "source_slice": "19-26e7c61b-1c16-4a87-af78-b3ea42fb02df.scan",
+        "center_range_m": 30.7109375,
+        "reference_range_m": 30.62379891006013,
+        "signed_center_error_m": 0.0871385899398689,
+        "ranges_m": [
+          [
+            29.091797,
+            29.103516,
+            29.095703,
+            29.080078,
+            30.658203
+          ],
+          [
+            29.089844,
+            29.105469,
+            29.08789,
+            29.09375,
+            29.11914
+          ],
+          [
+            29.095703,
+            29.117188,
+            30.710938,
+            30.707031,
+            29.074219
+          ],
+          [
+            29.103516,
+            29.121094,
+            30.667969,
+            30.669922,
+            30.677734
+          ],
+          [
+            29.115234,
+            29.121094,
+            29.15625,
+            30.68164,
+            29.109375
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 29.07421875,
+        "window_max_m": 30.7109375,
+        "window_span_m": 1.63671875,
+        "reference_inside_window_range": true,
+        "center_intensity": 6,
+        "center_sparse_raw": 95,
+        "center_run_raw": 0,
+        "center_nibble_raw": 6,
+        "neighbor_median_m": 29.1123046875,
+        "neighbor_mad_m": 0.01953125,
+        "center_minus_neighbor_median_m": 1.5986328125
+      },
+      "reference_ranges_m": [
+        [
+          29.114030423541504,
+          29.096309609345653,
+          29.11192095659268,
+          null,
+          null
+        ],
+        [
+          29.104653999023935,
+          29.099432613075127,
+          29.09746789160356,
+          29.107352896525995,
+          29.107607674676736
+        ],
+        [
+          29.11350207968461,
+          29.106071086336957,
+          30.62379891006013,
+          30.676520719646486,
+          29.10044741997793
+        ],
+        [
+          29.118192056235227,
+          29.119349998992085,
+          30.67054485696171,
+          30.677566043982374,
+          30.67026900180206
+        ],
+        [
+          29.12041485801499,
+          29.119355308519456,
+          null,
+          30.626663735114867,
+          29.108002846018138
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "missing",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          -0.022233548541503723,
+          0.007206015654347198,
+          -0.0162178315926802,
+          null,
+          null
+        ],
+        [
+          -0.014810249023934574,
+          0.006036136924873148,
+          -0.00957726660356073,
+          -0.013602896525995334,
+          0.011532950323264402
+        ],
+        [
+          -0.017798954684611346,
+          0.011116413663042835,
+          0.0871385899398689,
+          0.030510530353513587,
+          -0.02622866997792883
+        ],
+        [
+          -0.014676431235226772,
+          0.0017437510079147955,
+          -0.002576106961708291,
+          -0.007644168982373856,
+          0.007465373197941716
+        ],
+        [
+          -0.005180483014989079,
+          0.0017384414805441395,
+          null,
+          0.05497688988513261,
+          0.0013721539818618567
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 21,
+        "neighbor_error_rms_m": 0.018162597870449725,
+        "neighbors_at_least_10mm": 11,
+        "large_neighbors_same_sign_as_center": 4,
+        "paired_edges": 33,
+        "raw_total_variation_m": 13.0859375,
+        "reference_total_variation_m": 12.687079908442328
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 0,
+          "raw_global_row": 332,
+          "raw_column": 12250,
+          "reference_xyz_m": [
+            -25.52942,
+            7.96496,
+            9.32193
+          ],
+          "predicted_xyz_m": [
+            -25.5974307858696,
+            8.0206278196001,
+            9.352383190039433
+          ],
+          "signed_range_error_m": 0.08700519371715032,
+          "xyz_error_m": 0.09301489083586124
+        },
+        "source_slice": "0-b7f247e2-e51f-481f-8df4-7d0118f11b91.scan",
+        "center_range_m": 28.408203125,
+        "reference_range_m": 28.32119793128285,
+        "signed_center_error_m": 0.08700519371715032,
+        "ranges_m": [
+          [
+            26.076172,
+            26.029297,
+            26.042969,
+            26.054688,
+            26.058594
+          ],
+          [
+            26.054688,
+            26.054688,
+            26.060547,
+            26.078125,
+            26.0625
+          ],
+          [
+            26.05664,
+            28.419922,
+            28.408203,
+            26.107422,
+            26.078125
+          ],
+          [
+            26.080078,
+            28.416016,
+            26.15039,
+            26.074219,
+            26.076172
+          ],
+          [
+            26.058594,
+            26.09375,
+            26.0625,
+            26.109375,
+            26.072266
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 26.029296875,
+        "window_max_m": 28.419921875,
+        "window_span_m": 2.390625,
+        "reference_inside_window_range": true,
+        "center_intensity": 2,
+        "center_sparse_raw": 95,
+        "center_run_raw": 0,
+        "center_nibble_raw": 6,
+        "neighbor_median_m": 26.0732421875,
+        "neighbor_mad_m": 0.015625,
+        "center_minus_neighbor_median_m": 2.3349609375
+      },
+      "reference_ranges_m": [
+        [
+          26.056566554381263,
+          26.0614605147697,
+          26.05669470103413,
+          26.060410387077564,
+          null
+        ],
+        [
+          26.053082668715046,
+          26.054661978289033,
+          26.0716342564654,
+          null,
+          null
+        ],
+        [
+          26.06290777374812,
+          28.368811967773695,
+          28.321197931282853,
+          null,
+          null
+        ],
+        [
+          26.070041241296494,
+          null,
+          null,
+          null,
+          26.08025973112423
+        ],
+        [
+          26.072572675953943,
+          26.081963031238658,
+          null,
+          26.087833785174656,
+          26.07402968708328
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "valid",
+          "missing",
+          "missing",
+          "missing",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "missing",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          0.01960532061873721,
+          -0.03216363976969916,
+          -0.01372595103412877,
+          -0.005722887077563854,
+          null
+        ],
+        [
+          0.0016048312849541446,
+          2.552171096681377e-05,
+          -0.011087381465401336,
+          null,
+          null
+        ],
+        [
+          -0.006267148748118956,
+          0.05110990722630504,
+          0.08700519371714677,
+          null,
+          null
+        ],
+        [
+          0.010036883703506305,
+          null,
+          null,
+          null,
+          -0.004087856124229461
+        ],
+        [
+          -0.013978925953942678,
+          0.01178696876134211,
+          null,
+          0.021541214825344213,
+          -0.001764062083278617
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 15,
+        "neighbor_error_rms_m": 0.018860816308840136,
+        "neighbors_at_least_10mm": 9,
+        "large_neighbors_same_sign_as_center": 5,
+        "paired_edges": 18,
+        "raw_total_variation_m": 7.353515625,
+        "reference_total_variation_m": 7.023295424970424
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 0,
+          "slice_index": 19,
+          "raw_global_row": 9616,
+          "raw_column": 3800,
+          "reference_xyz_m": [
+            -33.71242,
+            19.416960000000003,
+            5.262930000000001
+          ],
+          "predicted_xyz_m": [
+            -33.80672090571576,
+            19.420165661744853,
+            5.2814251235748815
+          ],
+          "signed_range_error_m": 0.08506904810224825,
+          "xyz_error_m": 0.0961509577803793
+        },
+        "source_slice": "19-26e7c61b-1c16-4a87-af78-b3ea42fb02df.scan",
+        "center_range_m": 39.34375,
+        "reference_range_m": 39.25868095189776,
+        "signed_center_error_m": 0.08506904810224114,
+        "ranges_m": [
+          [
+            10.060547,
+            30.394531,
+            2.4975586,
+            5.449707,
+            28.75
+          ],
+          [
+            34.85547,
+            62.45703,
+            23.486328,
+            45.945312,
+            60.625
+          ],
+          [
+            39.339844,
+            39.33203,
+            39.34375,
+            39.34375,
+            39.335938
+          ],
+          [
+            38.601562,
+            38.617188,
+            38.61328,
+            38.609375,
+            38.617188
+          ],
+          [
+            38.597656,
+            38.609375,
+            38.601562,
+            38.61328,
+            38.625
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 2.49755859375,
+        "window_max_m": 62.45703125,
+        "window_span_m": 59.95947265625,
+        "reference_inside_window_range": true,
+        "center_intensity": 8,
+        "center_sparse_raw": 94,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 38.611328125,
+        "neighbor_mad_m": 0.7265625,
+        "center_minus_neighbor_median_m": 0.732421875
+      },
+      "reference_ranges_m": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          39.236249940111506,
+          39.31971637312381,
+          39.25868095189776,
+          39.3036153174603,
+          39.21131295510137
+        ],
+        [
+          38.60459704235883,
+          38.611977637553096,
+          38.6128591847703,
+          38.6144695773864,
+          38.62027760390777
+        ],
+        [
+          38.603085672829316,
+          38.60753371639919,
+          38.61049371275768,
+          38.61358669048759,
+          38.61962988174408
+        ]
+      ],
+      "reference_status": [
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          0.10359380988849409,
+          0.012314876876189373,
+          0.08506904810224114,
+          0.040134682539701316,
+          0.12462454489863006
+        ],
+        [
+          -0.0030345423588329368,
+          0.005209862446903912,
+          0.0004220652296993421,
+          -0.005094577386401511,
+          -0.0030901039077733117
+        ],
+        [
+          -0.005429422829315911,
+          0.001841283600811039,
+          -0.008931212757680385,
+          -0.00030544048758684994,
+          0.005370118255918044
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 14,
+        "neighbor_error_rms_m": 0.04491182096246703,
+        "neighbors_at_least_10mm": 4,
+        "large_neighbors_same_sign_as_center": 4,
+        "paired_edges": 22,
+        "raw_total_variation_m": 3.7734375,
+        "reference_total_variation_m": 3.5892092161004214
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 0,
+          "slice_index": 19,
+          "raw_global_row": 9741,
+          "raw_column": 3601,
+          "reference_xyz_m": [
+            -23.39542,
+            12.22095,
+            1.93593
+          ],
+          "predicted_xyz_m": [
+            -23.335656273628015,
+            12.155499607693836,
+            1.934882677734421
+          ],
+          "signed_range_error_m": -0.08311126705940808,
+          "xyz_error_m": 0.08863720283731952
+        },
+        "source_slice": "19-26e7c61b-1c16-4a87-af78-b3ea42fb02df.scan",
+        "center_range_m": 26.3828125,
+        "reference_range_m": 26.46592376705941,
+        "signed_center_error_m": -0.08311126705941163,
+        "ranges_m": [
+          [
+            27.988281,
+            27.996094,
+            28.0,
+            28.003906,
+            26.408203
+          ],
+          [
+            27.99414,
+            27.99414,
+            26.388672,
+            26.388672,
+            28.001953
+          ],
+          [
+            27.99414,
+            26.404297,
+            26.382812,
+            28.011719,
+            27.996094
+          ],
+          [
+            26.378906,
+            26.414062,
+            28.023438,
+            28.001953,
+            28.007812
+          ],
+          [
+            26.388672,
+            27.996094,
+            28.00586,
+            28.001953,
+            28.015625
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 26.37890625,
+        "window_max_m": 28.0234375,
+        "window_span_m": 1.64453125,
+        "reference_inside_window_range": true,
+        "center_intensity": 5,
+        "center_sparse_raw": 95,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 27.99609375,
+        "neighbor_mad_m": 0.0087890625,
+        "center_minus_neighbor_median_m": -1.61328125
+      },
+      "reference_ranges_m": [
+        [
+          27.989281261293584,
+          null,
+          null,
+          null,
+          26.45439588202498
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          26.46592376705941,
+          null,
+          28.001512894536614
+        ],
+        [
+          null,
+          26.471872503920086,
+          28.007680186029333,
+          28.00657182632141,
+          28.005810631077974
+        ],
+        [
+          null,
+          28.003755234305636,
+          28.005753147948013,
+          28.00776310637642,
+          28.008882457245598
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "missing",
+          "missing",
+          "missing",
+          "valid"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "valid",
+          "missing",
+          "valid"
+        ],
+        [
+          "missing",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "missing",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          -0.0010000112935841798,
+          null,
+          null,
+          null,
+          -0.04619275702497916
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          -0.08311126705941163,
+          null,
+          -0.005419144536613629
+        ],
+        [
+          null,
+          -0.057810003920085506,
+          0.015757313970667042,
+          -0.004618701321408736,
+          0.002001868922025807
+        ],
+        [
+          null,
+          -0.007661484305636179,
+          0.00010622705198670701,
+          -0.005809981376419415,
+          0.006742542754402336
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 11,
+        "neighbor_error_rms_m": 0.023194228752965822,
+        "neighbors_at_least_10mm": 3,
+        "large_neighbors_same_sign_as_center": 2,
+        "paired_edges": 12,
+        "raw_total_variation_m": 4.923828125,
+        "reference_total_variation_m": 4.626931490201354
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 0,
+          "raw_global_row": 246,
+          "raw_column": 13349,
+          "reference_xyz_m": [
+            -28.34042,
+            9.30795,
+            -0.31507
+          ],
+          "predicted_xyz_m": [
+            -28.40499700129081,
+            9.369739962943395,
+            -0.31369674120797886
+          ],
+          "signed_range_error_m": 0.08063927907948099,
+          "xyz_error_m": 0.08938721640127836
+        },
+        "source_slice": "0-b7f247e2-e51f-481f-8df4-7d0118f11b91.scan",
+        "center_range_m": 29.912109375,
+        "reference_range_m": 29.83147009592052,
+        "signed_center_error_m": 0.08063927907948099,
+        "ranges_m": [
+          [
+            29.800781,
+            29.816406,
+            29.826172,
+            29.826172,
+            29.876953
+          ],
+          [
+            29.81836,
+            29.81836,
+            29.873047,
+            29.847656,
+            29.84961
+          ],
+          [
+            29.822266,
+            29.8125,
+            29.91211,
+            29.859375,
+            29.814453
+          ],
+          [
+            29.824219,
+            29.828125,
+            29.796875,
+            29.810547,
+            29.810547
+          ],
+          [
+            29.835938,
+            29.830078,
+            29.830078,
+            29.773438,
+            29.783203
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 29.7734375,
+        "window_max_m": 29.912109375,
+        "window_span_m": 0.138671875,
+        "reference_inside_window_range": true,
+        "center_intensity": 1,
+        "center_sparse_raw": 95,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 29.8232421875,
+        "neighbor_mad_m": 0.01171875,
+        "center_minus_neighbor_median_m": 0.0888671875
+      },
+      "reference_ranges_m": [
+        [
+          29.806551236983122,
+          29.818974954612376,
+          29.82950789340817,
+          29.836886043684252,
+          29.84330956653099
+        ],
+        [
+          29.81416549868368,
+          29.822487389280596,
+          29.83112053012592,
+          29.831227823924714,
+          29.83417703344438
+        ],
+        [
+          29.815780172635094,
+          null,
+          29.83147009592052,
+          null,
+          null
+        ],
+        [
+          29.811707974951723,
+          29.81591401924315,
+          null,
+          null,
+          null
+        ],
+        [
+          29.79657559322715,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "missing",
+          "valid",
+          "missing",
+          "missing"
+        ],
+        [
+          "valid",
+          "valid",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "valid",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          -0.005769986983121811,
+          -0.002568704612375683,
+          -0.003336018408170105,
+          -0.010714168684252456,
+          0.03364355846900935
+        ],
+        [
+          0.004193876316321621,
+          -0.0041280142805959485,
+          0.04192634487408142,
+          0.016428426075286495,
+          0.0154323415556199
+        ],
+        [
+          0.0064854523649060525,
+          null,
+          0.08063927907948099,
+          null,
+          null
+        ],
+        [
+          0.012510775048276912,
+          0.012210980756851342,
+          null,
+          null,
+          null
+        ],
+        [
+          0.03936190677285012,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 14,
+        "neighbor_error_rms_m": 0.01981206096174397,
+        "neighbors_at_least_10mm": 8,
+        "large_neighbors_same_sign_as_center": 7,
+        "paired_edges": 18,
+        "raw_total_variation_m": 0.333984375,
+        "reference_total_variation_m": 0.10967481368663101
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 0,
+          "slice_index": 19,
+          "raw_global_row": 9997,
+          "raw_column": 3657,
+          "reference_xyz_m": [
+            -26.47742,
+            11.24296,
+            2.6949300000000003
+          ],
+          "predicted_xyz_m": [
+            -26.417246191148173,
+            11.181895451369256,
+            2.6934130839726804
+          ],
+          "signed_range_error_m": -0.07903106228362589,
+          "xyz_error_m": 0.08574419750307846
+        },
+        "source_slice": "19-26e7c61b-1c16-4a87-af78-b3ea42fb02df.scan",
+        "center_range_m": 28.8125,
+        "reference_range_m": 28.891531062283633,
+        "signed_center_error_m": -0.07903106228363299,
+        "ranges_m": [
+          [
+            28.878906,
+            28.882812,
+            28.916016,
+            28.923828,
+            28.894531
+          ],
+          [
+            29.902344,
+            29.498047,
+            28.876953,
+            28.867188,
+            29.90625
+          ],
+          [
+            29.511719,
+            29.50586,
+            28.8125,
+            29.91211,
+            29.890625
+          ],
+          [
+            28.8125,
+            28.81836,
+            28.816406,
+            28.816406,
+            28.816406
+          ],
+          [
+            29.638672,
+            29.511719,
+            29.574219,
+            29.529297,
+            29.49414
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 28.8125,
+        "window_max_m": 29.912109375,
+        "window_span_m": 1.099609375,
+        "reference_inside_window_range": true,
+        "center_intensity": 3,
+        "center_sparse_raw": 94,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 29.208984375,
+        "neighbor_mad_m": 0.3369140625,
+        "center_minus_neighbor_median_m": -0.396484375
+      },
+      "reference_ranges_m": [
+        [
+          28.88176909614264,
+          28.88583537242605,
+          28.900099331367358,
+          28.902335570050393,
+          28.890965381651753
+        ],
+        [
+          29.832433236041943,
+          29.49168104267541,
+          28.877319523525728,
+          28.874109531947475,
+          29.81150685897813
+        ],
+        [
+          29.484341306240847,
+          29.502750102370122,
+          28.891531062283633,
+          29.724059280369165,
+          29.713168424181898
+        ],
+        [
+          28.812100227905987,
+          28.81616724311025,
+          28.815995794400376,
+          28.81601378370888,
+          28.824435980324058
+        ],
+        [
+          null,
+          29.511925200211866,
+          29.540234620986002,
+          29.517221063369096,
+          29.50281071902981
+        ]
+      ],
+      "reference_status": [
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "valid",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ],
+        [
+          "missing",
+          "valid",
+          "valid",
+          "valid",
+          "valid"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          -0.0028628461426407625,
+          -0.0030228724260510376,
+          0.015916293632642464,
+          0.021492554949606557,
+          0.0035658683482466813
+        ],
+        [
+          0.0699105139580567,
+          0.006365832324590315,
+          -0.0003663985257276181,
+          -0.0069220319474752046,
+          0.09474314102186909
+        ],
+        [
+          0.027377443759153408,
+          0.003109272629878035,
+          -0.07903106228363299,
+          0.18805009463083522,
+          0.17745657581810192
+        ],
+        [
+          0.0003997720940134286,
+          0.00219213188974976,
+          0.0004104555996242709,
+          0.0003924662911209964,
+          -0.008029730324057738
+        ],
+        [
+          null,
+          -0.00020645021186638246,
+          0.033984129013997944,
+          0.012075811630904099,
+          -0.008670094029810116
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 23,
+        "neighbor_error_rms_m": 0.060345459410254036,
+        "neighbors_at_least_10mm": 9,
+        "large_neighbors_same_sign_as_center": 0,
+        "paired_edges": 38,
+        "raw_total_variation_m": 14.791015625,
+        "reference_total_variation_m": 13.359550369428778
+      }
+    },
+    {
+      "raw": {
+        "original_error": {
+          "hemisphere": 1,
+          "slice_index": 5,
+          "raw_global_row": 2567,
+          "raw_column": 12966,
+          "reference_xyz_m": [
+            -12.904420000000002,
+            -5.5780400000000006,
+            1.88693
+          ],
+          "predicted_xyz_m": [
+            -12.981583495832952,
+            -5.5921188872594305,
+            1.8982407633320608
+          ],
+          "signed_range_error_m": 0.07725222485708194,
+          "xyz_error_m": 0.07924868152076328
+        },
+        "source_slice": "5-1bcfb7c1-8a21-4b35-828c-202094f6e9cb.scan",
+        "center_range_m": 14.26171875,
+        "reference_range_m": 14.18446652514292,
+        "signed_center_error_m": 0.07725222485708017,
+        "ranges_m": [
+          [
+            11.8515625,
+            18.302734,
+            12.125977,
+            14.416016,
+            13.264648
+          ],
+          [
+            13.483398,
+            13.948242,
+            12.705078,
+            17.947266,
+            13.15332
+          ],
+          [
+            11.71875,
+            14.15918,
+            14.261719,
+            14.399414,
+            13.198242
+          ],
+          [
+            11.980469,
+            17.154297,
+            14.130859,
+            16.15625,
+            18.03125
+          ],
+          [
+            11.189453,
+            15.003906,
+            13.542969,
+            16.84375,
+            12.572266
+          ]
+        ],
+        "positive_window_samples": 25,
+        "window_min_m": 11.189453125,
+        "window_max_m": 18.302734375,
+        "window_span_m": 7.11328125,
+        "reference_inside_window_range": true,
+        "center_intensity": 1,
+        "center_sparse_raw": 84,
+        "center_run_raw": 0,
+        "center_nibble_raw": 4,
+        "neighbor_median_m": 13.74560546875,
+        "neighbor_mad_m": 1.2158203125,
+        "center_minus_neighbor_median_m": 0.51611328125
+      },
+      "reference_ranges_m": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          14.152062230039126,
+          14.18446652514292,
+          14.315816453940027,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "reference_status": [
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "valid",
+          "valid",
+          "valid",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ],
+        [
+          "missing",
+          "missing",
+          "missing",
+          "missing",
+          "missing"
+        ]
+      ],
+      "signed_range_errors_m": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          0.007117457460873666,
+          0.07725222485708017,
+          0.08359760855997322,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "statistics": {
+        "paired_neighbors": 2,
+        "neighbor_error_rms_m": 0.05932629416057375,
+        "neighbors_at_least_10mm": 1,
+        "large_neighbors_same_sign_as_center": 1,
+        "paired_edges": 2,
+        "raw_total_variation_m": 0.240234375,
+        "reference_total_variation_m": 0.16375422390090044
+      }
+    }
+  ]
+}

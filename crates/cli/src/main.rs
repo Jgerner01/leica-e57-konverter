@@ -1,0 +1,147 @@
+//! Zweck: RTC360-Inventar als JSON ausgeben. Hardware: Windows-PC. Autor: Codex für Johann Gerner.
+use std::{path::PathBuf, process::ExitCode};
+fn main() -> ExitCode {
+    let args: Vec<_> = std::env::args_os().skip(1).collect();
+    if args.len() == 3 && (args[0] == "compare-windows" || args[0] == "compare-control-windows") {
+        let compare = if args[0] == "compare-control-windows" {
+            rtc360_core::reference_windows::compare_control_windows
+        } else {
+            rtc360_core::reference_windows::compare_windows
+        };
+        return match compare(&PathBuf::from(&args[1]), &PathBuf::from(&args[2]))
+            .and_then(|report| serde_json::to_string_pretty(&report).map_err(|e| e.to_string()))
+        {
+            Ok(json) => {
+                println!("{json}");
+                ExitCode::SUCCESS
+            }
+            Err(error) => {
+                eprintln!("Fenstervergleich fehlgeschlagen: {error}");
+                ExitCode::FAILURE
+            }
+        };
+    }
+    if args.len() == 3 && (args[0] == "inspect-outliers" || args[0] == "inspect-range-outliers") {
+        let inspect = if args[0] == "inspect-range-outliers" {
+            rtc360_core::reference_neighborhood::inspect_range_outliers
+        } else {
+            rtc360_core::reference_neighborhood::inspect_outliers
+        };
+        return match inspect(&PathBuf::from(&args[1]), &PathBuf::from(&args[2]))
+            .and_then(|report| serde_json::to_string_pretty(&report).map_err(|e| e.to_string()))
+        {
+            Ok(json) => {
+                println!("{json}");
+                ExitCode::SUCCESS
+            }
+            Err(error) => {
+                eprintln!("Umgebungsprüfung fehlgeschlagen: {error}");
+                ExitCode::FAILURE
+            }
+        };
+    }
+    if (args.len() == 3 || args.len() == 4) && args[0] == "compare-grid" {
+        let profile_report = args.get(3).map(PathBuf::from);
+        return match rtc360_core::reference_grid::compare_grid_with_profile(
+            &PathBuf::from(&args[1]),
+            &PathBuf::from(&args[2]),
+            profile_report.as_deref(),
+        )
+        .and_then(|report| serde_json::to_string_pretty(&report).map_err(|e| e.to_string()))
+        {
+            Ok(json) => {
+                println!("{json}");
+                ExitCode::SUCCESS
+            }
+            Err(error) => {
+                eprintln!("Rastervergleich fehlgeschlagen: {error}");
+                ExitCode::FAILURE
+            }
+        };
+    }
+    if args.len() == 3 && args[0] == "compare-reference" {
+        return match rtc360_core::reference::compare_first_slice(
+            &PathBuf::from(&args[1]),
+            &PathBuf::from(&args[2]),
+        ) {
+            Ok(report) => match serde_json::to_string_pretty(&report) {
+                Ok(json) => {
+                    println!("{json}");
+                    ExitCode::SUCCESS
+                }
+                Err(error) => {
+                    eprintln!("{error}");
+                    ExitCode::FAILURE
+                }
+            },
+            Err(error) => {
+                eprintln!("Vergleich fehlgeschlagen: {error}");
+                ExitCode::FAILURE
+            }
+        };
+    }
+    if args.len() != 2
+        || (args[0] != "inspect"
+            && args[0] != "inspect-e57"
+            && args[0] != "inspect-scan"
+            && args[0] != "decode-scan"
+            && args[0] != "inspect-rows"
+            && args[0] != "analyze-scan"
+            && args[0] != "inspect-raster")
+    {
+        eprintln!(
+            "Zusätzlich: rtc360-cli compare-grid <Standpunktordner> <Referenz.e57> [Profilbericht.json]"
+        );
+        eprintln!("Zusätzlich: rtc360-cli inspect-outliers <Standpunktordner> <Vergleich.json>");
+        eprintln!("Zusätzlich: rtc360-cli compare-windows <Standpunktordner> <Vergleich.json>");
+        eprintln!(
+            "Zusätzlich: rtc360-cli compare-control-windows <Standpunktordner> <Vergleich.json>"
+        );
+        eprintln!(
+            "Zusätzlich: rtc360-cli inspect-range-outliers <Standpunktordner> <Vergleich.json>"
+        );
+        eprintln!(
+            "Aufruf: rtc360-cli inspect <Projektordner oder project.rtc360>\n        rtc360-cli inspect-scan <SCV6-Datei.scan>\n        rtc360-cli decode-scan <SCV6-Datei.scan>\n        rtc360-cli inspect-raster <Standpunktordner>\n        rtc360-cli inspect-rows <SCV6-Datei.scan>\n        rtc360-cli analyze-scan <SCV6-Datei.scan>\n        rtc360-cli inspect-e57 <Referenz.e57>\n        rtc360-cli compare-reference <erster Slice.scan> <Referenz.e57>"
+        );
+        return ExitCode::FAILURE;
+    }
+    let path = PathBuf::from(&args[1]);
+    let result = if args[0] == "inspect-e57" {
+        rtc360_core::reference::inspect_reference(&path)
+            .and_then(|report| serde_json::to_value(report).map_err(|e| e.to_string()))
+    } else if args[0] == "analyze-scan" {
+        rtc360_core::scan_analysis::analyze_scan(&path)
+            .and_then(|report| serde_json::to_value(report).map_err(|e| e.to_string()))
+    } else if args[0] == "inspect-rows" {
+        rtc360_core::scv6::inspect_scan_rows(&path)
+            .and_then(|report| serde_json::to_value(report).map_err(|e| e.to_string()))
+    } else if args[0] == "inspect-raster" {
+        rtc360_core::raster::inspect_setup_raster(&path)
+            .and_then(|report| serde_json::to_value(report).map_err(|e| e.to_string()))
+    } else if args[0] == "inspect-scan" {
+        rtc360_core::scv6::inspect_scan_container(&path)
+            .and_then(|scan| serde_json::to_value(scan).map_err(|e| e.to_string()))
+    } else if args[0] == "decode-scan" {
+        rtc360_core::scv6::decode_scan_slice(&path)
+            .and_then(|scan| serde_json::to_value(scan.statistics()).map_err(|e| e.to_string()))
+    } else {
+        rtc360_core::inspect_project(&path)
+            .and_then(|project| serde_json::to_value(project).map_err(|e| e.to_string()))
+    };
+    match result {
+        Ok(value) => match serde_json::to_string_pretty(&value) {
+            Ok(json) => {
+                println!("{json}");
+                ExitCode::SUCCESS
+            }
+            Err(error) => {
+                eprintln!("JSON-Ausgabe fehlgeschlagen: {error}");
+                ExitCode::FAILURE
+            }
+        },
+        Err(error) => {
+            eprintln!("Projektprüfung fehlgeschlagen: {error}");
+            ExitCode::FAILURE
+        }
+    }
+}

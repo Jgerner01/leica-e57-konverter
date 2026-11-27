@@ -1,0 +1,167 @@
+[
+  {
+    "hemisphere": 0,
+    "row_order": "direct",
+    "raw_column_shift": -2,
+    "selected": 51580,
+    "matched": 51580,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.11450591270319833,
+    "xyz_tilt_rms_m": 0.11461012202156416,
+    "xyz_tilt_max_m": 8.801161756169218
+  },
+  {
+    "hemisphere": 0,
+    "row_order": "direct",
+    "raw_column_shift": -1,
+    "selected": 51580,
+    "matched": 51580,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.09090670607615679,
+    "xyz_tilt_rms_m": 0.09102353358109767,
+    "xyz_tilt_max_m": 8.62034627959032
+  },
+  {
+    "hemisphere": 0,
+    "row_order": "direct",
+    "raw_column_shift": 0,
+    "selected": 51580,
+    "matched": 51580,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.0007766213273764434,
+    "xyz_tilt_rms_m": 0.0046988992979917505,
+    "xyz_tilt_max_m": 0.038292175336461794
+  },
+  {
+    "hemisphere": 0,
+    "row_order": "direct",
+    "raw_column_shift": 1,
+    "selected": 51580,
+    "matched": 51580,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.08621243265649496,
+    "xyz_tilt_rms_m": 0.0863546745579382,
+    "xyz_tilt_max_m": 9.302374392667279
+  },
+  {
+    "hemisphere": 0,
+    "row_order": "direct",
+    "raw_column_shift": 2,
+    "selected": 51580,
+    "matched": 51580,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.15222452444431425,
+    "xyz_tilt_rms_m": 0.15232449798134945,
+    "xyz_tilt_max_m": 9.346321833777827
+  },
+  {
+    "hemisphere": 1,
+    "row_order": "direct",
+    "raw_column_shift": -2,
+    "selected": 51795,
+    "matched": 51795,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.01931496847437456,
+    "xyz_tilt_rms_m": 0.019849477299825835,
+    "xyz_tilt_max_m": 1.334541791057742
+  },
+  {
+    "hemisphere": 1,
+    "row_order": "direct",
+    "raw_column_shift": -1,
+    "selected": 51795,
+    "matched": 51795,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.0017637476102515919,
+    "xyz_tilt_rms_m": 0.0045163140168126255,
+    "xyz_tilt_max_m": 0.11035060757015376
+  },
+  {
+    "hemisphere": 1,
+    "row_order": "direct",
+    "raw_column_shift": 0,
+    "selected": 51795,
+    "matched": 51795,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.0005811717531647227,
+    "xyz_tilt_rms_m": 0.0039526399522372725,
+    "xyz_tilt_max_m": 0.021049122745536185
+  },
+  {
+    "hemisphere": 1,
+    "row_order": "direct",
+    "raw_column_shift": 1,
+    "selected": 51795,
+    "matched": 51795,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.0016745775437310485,
+    "xyz_tilt_rms_m": 0.004211396263052054,
+    "xyz_tilt_max_m": 0.10020124620915853
+  },
+  {
+    "hemisphere": 1,
+    "row_order": "direct",
+    "raw_column_shift": 2,
+    "selected": 51795,
+    "matched": 51795,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.024532957873347347,
+    "xyz_tilt_rms_m": 0.024861409550555182,
+    "xyz_tilt_max_m": 1.5105743429470855
+  },
+  {
+    "hemisphere": 1,
+    "row_order": "reversed",
+    "raw_column_shift": -2,
+    "selected": 51795,
+    "matched": 51795,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.7148238556563867,
+    "xyz_tilt_rms_m": 3.878706994649017,
+    "xyz_tilt_max_m": 21.79152826019541
+  },
+  {
+    "hemisphere": 1,
+    "row_order": "reversed",
+    "raw_column_shift": -1,
+    "selected": 51795,
+    "matched": 51795,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.7146852517824962,
+    "xyz_tilt_rms_m": 3.878562574558919,
+    "xyz_tilt_max_m": 11.737559689789435
+  },
+  {
+    "hemisphere": 1,
+    "row_order": "reversed",
+    "raw_column_shift": 0,
+    "selected": 51795,
+    "matched": 51795,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.7120608261002603,
+    "xyz_tilt_rms_m": 3.8781213877750362,
+    "xyz_tilt_max_m": 10.443883217683553
+  },
+  {
+    "hemisphere": 1,
+    "row_order": "reversed",
+    "raw_column_shift": 1,
+    "selected": 51795,
+    "matched": 51795,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.7146586333923689,
+    "xyz_tilt_rms_m": 3.8789189324268345,
+    "xyz_tilt_max_m": 12.649961596978706
+  },
+  {
+    "hemisphere": 1,
+    "row_order": "reversed",
+    "raw_column_shift": 2,
+    "selected": 51795,
+    "matched": 51795,
+    "slices_with_matches": 21,
+    "range_rms_m": 0.7147369718905058,
+    "xyz_tilt_rms_m": 3.8788742642144936,
+    "xyz_tilt_max_m": 12.699261329429717
+  }
+]

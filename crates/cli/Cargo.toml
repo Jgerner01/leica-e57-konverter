@@ -1,0 +1,9 @@
+# Zweck: Kommandozeilenprüfung. Hardware: Windows-PC. Autor: Codex für Johann Gerner.
+[package]
+name = "rtc360-cli"
+version.workspace = true
+edition.workspace = true
+[dependencies]
+rtc360-core.workspace = true
+serde_json.workspace = true
+

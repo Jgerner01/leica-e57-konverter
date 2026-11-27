@@ -1,0 +1,2369 @@
+[
+  {
+    "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv",
+    "attributes": {
+      "Id": "05e6608c-dcee-4d39-b8f1-5a672aa7d4f1",
+      "Name": "Setup 001",
+      "CreatorDevice": "RTC360-2985738",
+      "Creation": "03/07/2026 14:07:11.096000",
+      "Temperature": "32.75C",
+      "WarmUpState": "0.22715",
+      "ApiVersion": "5.10.228"
+    },
+    "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+    "kinematic_parameters": {
+      "Lambda1": {
+        "Base": [
+          "Angle",
+          "-3.27091arcmin"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Lambda2": {
+        "Base": [
+          "Angle",
+          "42.8802arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Mu": {
+        "Base": [
+          "Angle",
+          "89.9291deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.947993arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-4.00009arcsec"
+        ]
+      },
+      "Epsilon": {
+        "Base": [
+          "Angle",
+          "89.9879deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.37699arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Soy": {
+        "Base": [
+          "Distance",
+          "-6.21836um"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "DeltaElevation": {
+        "Base": [
+          "Angle",
+          "0arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "-0.198arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-1.5arcsec"
+        ]
+      },
+      "ParaboloidRadius": {
+        "Base": [
+          "Distance",
+          "90mm"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "RangeScale": {
+        "Base": [
+          "float",
+          "1"
+        ],
+        "TemperatureGradient": [
+          "float",
+          "0"
+        ],
+        "WarmupExpScaleFactor": [
+          "float",
+          "0"
+        ]
+      },
+      "RangeOffset": {
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ],
+        "Base": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "Vertex": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90.1142mm"
+          ],
+          "y": [
+            "Distance",
+            "-45mm"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        }
+      },
+      "Laser": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90mm"
+          ],
+          "y": [
+            "Distance",
+            "3.89195um"
+          ],
+          "z": [
+            "Distance",
+            "11.0741um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0.055851um"
+          ],
+          "z": [
+            "Distance",
+            "-0.29627um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "-4.8um"
+          ]
+        }
+      },
+      "IntensityNormalization": {
+        "0": {
+          "x": [
+            "float",
+            "0"
+          ],
+          "y": [
+            "float",
+            "0"
+          ]
+        },
+        "1": {
+          "x": [
+            "float",
+            "1"
+          ],
+          "y": [
+            "float",
+            "1"
+          ]
+        }
+      },
+      "CalibrationTemperature": [
+        "Warming",
+        "37.5C"
+      ],
+      "CooldownExpStretchFactor": [
+        "float",
+        "67"
+      ],
+      "WarmupExpStretchFactor": [
+        "float",
+        "32"
+      ]
+    }
+  },
+  {
+    "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 002-HEPG",
+    "attributes": {
+      "Id": "3eac8050-e3d0-4048-86d9-eb24d2eebdd0",
+      "Name": "Setup 002",
+      "CreatorDevice": "RTC360-2985738",
+      "Creation": "03/07/2026 14:12:28.153000",
+      "Temperature": "33.75C",
+      "WarmUpState": "0.343881",
+      "ApiVersion": "5.10.228"
+    },
+    "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+    "kinematic_parameters": {
+      "Lambda1": {
+        "Base": [
+          "Angle",
+          "-3.27091arcmin"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Lambda2": {
+        "Base": [
+          "Angle",
+          "42.8802arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Mu": {
+        "Base": [
+          "Angle",
+          "89.9291deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.947993arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-4.00009arcsec"
+        ]
+      },
+      "Epsilon": {
+        "Base": [
+          "Angle",
+          "89.9879deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.37699arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Soy": {
+        "Base": [
+          "Distance",
+          "-6.21836um"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "DeltaElevation": {
+        "Base": [
+          "Angle",
+          "0arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "-0.198arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-1.5arcsec"
+        ]
+      },
+      "ParaboloidRadius": {
+        "Base": [
+          "Distance",
+          "90mm"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "RangeScale": {
+        "Base": [
+          "float",
+          "1"
+        ],
+        "TemperatureGradient": [
+          "float",
+          "0"
+        ],
+        "WarmupExpScaleFactor": [
+          "float",
+          "0"
+        ]
+      },
+      "RangeOffset": {
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ],
+        "Base": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "Vertex": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90.1142mm"
+          ],
+          "y": [
+            "Distance",
+            "-45mm"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        }
+      },
+      "Laser": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90mm"
+          ],
+          "y": [
+            "Distance",
+            "3.89195um"
+          ],
+          "z": [
+            "Distance",
+            "11.0741um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0.055851um"
+          ],
+          "z": [
+            "Distance",
+            "-0.29627um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "-4.8um"
+          ]
+        }
+      },
+      "IntensityNormalization": {
+        "0": {
+          "x": [
+            "float",
+            "0"
+          ],
+          "y": [
+            "float",
+            "0"
+          ]
+        },
+        "1": {
+          "x": [
+            "float",
+            "1"
+          ],
+          "y": [
+            "float",
+            "1"
+          ]
+        }
+      },
+      "CalibrationTemperature": [
+        "Warming",
+        "37.5C"
+      ],
+      "CooldownExpStretchFactor": [
+        "float",
+        "67"
+      ],
+      "WarmupExpStretchFactor": [
+        "float",
+        "32"
+      ]
+    }
+  },
+  {
+    "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 003-ViIn",
+    "attributes": {
+      "Id": "bb6d654c-c9da-459c-8fc7-47d8e00b8865",
+      "Name": "Setup 003",
+      "CreatorDevice": "RTC360-2985738",
+      "Creation": "03/07/2026 14:17:03.471000",
+      "Temperature": "35C",
+      "WarmUpState": "0.429954",
+      "ApiVersion": "5.10.228"
+    },
+    "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+    "kinematic_parameters": {
+      "Lambda1": {
+        "Base": [
+          "Angle",
+          "-3.27091arcmin"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Lambda2": {
+        "Base": [
+          "Angle",
+          "42.8802arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Mu": {
+        "Base": [
+          "Angle",
+          "89.9291deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.947993arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-4.00009arcsec"
+        ]
+      },
+      "Epsilon": {
+        "Base": [
+          "Angle",
+          "89.9879deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.37699arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Soy": {
+        "Base": [
+          "Distance",
+          "-6.21836um"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "DeltaElevation": {
+        "Base": [
+          "Angle",
+          "0arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "-0.198arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-1.5arcsec"
+        ]
+      },
+      "ParaboloidRadius": {
+        "Base": [
+          "Distance",
+          "90mm"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "RangeScale": {
+        "Base": [
+          "float",
+          "1"
+        ],
+        "TemperatureGradient": [
+          "float",
+          "0"
+        ],
+        "WarmupExpScaleFactor": [
+          "float",
+          "0"
+        ]
+      },
+      "RangeOffset": {
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ],
+        "Base": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "Vertex": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90.1142mm"
+          ],
+          "y": [
+            "Distance",
+            "-45mm"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        }
+      },
+      "Laser": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90mm"
+          ],
+          "y": [
+            "Distance",
+            "3.89195um"
+          ],
+          "z": [
+            "Distance",
+            "11.0741um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0.055851um"
+          ],
+          "z": [
+            "Distance",
+            "-0.29627um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "-4.8um"
+          ]
+        }
+      },
+      "IntensityNormalization": {
+        "0": {
+          "x": [
+            "float",
+            "0"
+          ],
+          "y": [
+            "float",
+            "0"
+          ]
+        },
+        "1": {
+          "x": [
+            "float",
+            "1"
+          ],
+          "y": [
+            "float",
+            "1"
+          ]
+        }
+      },
+      "CalibrationTemperature": [
+        "Warming",
+        "37.5C"
+      ],
+      "CooldownExpStretchFactor": [
+        "float",
+        "67"
+      ],
+      "WarmupExpStretchFactor": [
+        "float",
+        "32"
+      ]
+    }
+  },
+  {
+    "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 004-m4Tk",
+    "attributes": {
+      "Id": "e06b7553-31b7-4eab-a3b6-a70fd91cb27a",
+      "Name": "Setup 004",
+      "CreatorDevice": "RTC360-2985738",
+      "Creation": "03/07/2026 14:22:26.899000",
+      "Temperature": "36C",
+      "WarmUpState": "0.519973",
+      "ApiVersion": "5.10.228"
+    },
+    "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+    "kinematic_parameters": {
+      "Lambda1": {
+        "Base": [
+          "Angle",
+          "-3.27091arcmin"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Lambda2": {
+        "Base": [
+          "Angle",
+          "42.8802arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Mu": {
+        "Base": [
+          "Angle",
+          "89.9291deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.947993arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-4.00009arcsec"
+        ]
+      },
+      "Epsilon": {
+        "Base": [
+          "Angle",
+          "89.9879deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.37699arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Soy": {
+        "Base": [
+          "Distance",
+          "-6.21836um"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "DeltaElevation": {
+        "Base": [
+          "Angle",
+          "0arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "-0.198arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-1.5arcsec"
+        ]
+      },
+      "ParaboloidRadius": {
+        "Base": [
+          "Distance",
+          "90mm"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "RangeScale": {
+        "Base": [
+          "float",
+          "1"
+        ],
+        "TemperatureGradient": [
+          "float",
+          "0"
+        ],
+        "WarmupExpScaleFactor": [
+          "float",
+          "0"
+        ]
+      },
+      "RangeOffset": {
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ],
+        "Base": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "Vertex": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90.1142mm"
+          ],
+          "y": [
+            "Distance",
+            "-45mm"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        }
+      },
+      "Laser": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90mm"
+          ],
+          "y": [
+            "Distance",
+            "3.89195um"
+          ],
+          "z": [
+            "Distance",
+            "11.0741um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0.055851um"
+          ],
+          "z": [
+            "Distance",
+            "-0.29627um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "-4.8um"
+          ]
+        }
+      },
+      "IntensityNormalization": {
+        "0": {
+          "x": [
+            "float",
+            "0"
+          ],
+          "y": [
+            "float",
+            "0"
+          ]
+        },
+        "1": {
+          "x": [
+            "float",
+            "1"
+          ],
+          "y": [
+            "float",
+            "1"
+          ]
+        }
+      },
+      "CalibrationTemperature": [
+        "Warming",
+        "37.5C"
+      ],
+      "CooldownExpStretchFactor": [
+        "float",
+        "67"
+      ],
+      "WarmupExpStretchFactor": [
+        "float",
+        "32"
+      ]
+    }
+  },
+  {
+    "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd",
+    "attributes": {
+      "Id": "fe3ccf75-2040-43d9-a748-3acdb9e48eeb",
+      "Name": "Setup 005",
+      "CreatorDevice": "RTC360-2985738",
+      "Creation": "03/07/2026 14:27:46.178000",
+      "Temperature": "35.75C",
+      "WarmUpState": "0.593569",
+      "ApiVersion": "5.10.228"
+    },
+    "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+    "kinematic_parameters": {
+      "Lambda1": {
+        "Base": [
+          "Angle",
+          "-3.27091arcmin"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Lambda2": {
+        "Base": [
+          "Angle",
+          "42.8802arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Mu": {
+        "Base": [
+          "Angle",
+          "89.9291deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.947993arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-4.00009arcsec"
+        ]
+      },
+      "Epsilon": {
+        "Base": [
+          "Angle",
+          "89.9879deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.37699arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Soy": {
+        "Base": [
+          "Distance",
+          "-6.21836um"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "DeltaElevation": {
+        "Base": [
+          "Angle",
+          "0arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "-0.198arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-1.5arcsec"
+        ]
+      },
+      "ParaboloidRadius": {
+        "Base": [
+          "Distance",
+          "90mm"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "RangeScale": {
+        "Base": [
+          "float",
+          "1"
+        ],
+        "TemperatureGradient": [
+          "float",
+          "0"
+        ],
+        "WarmupExpScaleFactor": [
+          "float",
+          "0"
+        ]
+      },
+      "RangeOffset": {
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ],
+        "Base": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "Vertex": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90.1142mm"
+          ],
+          "y": [
+            "Distance",
+            "-45mm"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        }
+      },
+      "Laser": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90mm"
+          ],
+          "y": [
+            "Distance",
+            "3.89195um"
+          ],
+          "z": [
+            "Distance",
+            "11.0741um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0.055851um"
+          ],
+          "z": [
+            "Distance",
+            "-0.29627um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "-4.8um"
+          ]
+        }
+      },
+      "IntensityNormalization": {
+        "0": {
+          "x": [
+            "float",
+            "0"
+          ],
+          "y": [
+            "float",
+            "0"
+          ]
+        },
+        "1": {
+          "x": [
+            "float",
+            "1"
+          ],
+          "y": [
+            "float",
+            "1"
+          ]
+        }
+      },
+      "CalibrationTemperature": [
+        "Warming",
+        "37.5C"
+      ],
+      "CooldownExpStretchFactor": [
+        "float",
+        "67"
+      ],
+      "WarmupExpStretchFactor": [
+        "float",
+        "32"
+      ]
+    }
+  },
+  {
+    "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 006-eV38",
+    "attributes": {
+      "Id": "4b327e30-c34e-4db7-a370-3cef4115aa89",
+      "Name": "Setup 006",
+      "CreatorDevice": "RTC360-2985738",
+      "Creation": "03/07/2026 14:43:39.766000",
+      "Temperature": "37C",
+      "WarmUpState": "0.609785",
+      "ApiVersion": "5.10.228"
+    },
+    "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+    "kinematic_parameters": {
+      "Lambda1": {
+        "Base": [
+          "Angle",
+          "-3.27091arcmin"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Lambda2": {
+        "Base": [
+          "Angle",
+          "42.8802arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Mu": {
+        "Base": [
+          "Angle",
+          "89.9291deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.947993arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-4.00009arcsec"
+        ]
+      },
+      "Epsilon": {
+        "Base": [
+          "Angle",
+          "89.9879deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.37699arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Soy": {
+        "Base": [
+          "Distance",
+          "-6.21836um"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "DeltaElevation": {
+        "Base": [
+          "Angle",
+          "0arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "-0.198arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-1.5arcsec"
+        ]
+      },
+      "ParaboloidRadius": {
+        "Base": [
+          "Distance",
+          "90mm"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "RangeScale": {
+        "Base": [
+          "float",
+          "1"
+        ],
+        "TemperatureGradient": [
+          "float",
+          "0"
+        ],
+        "WarmupExpScaleFactor": [
+          "float",
+          "0"
+        ]
+      },
+      "RangeOffset": {
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ],
+        "Base": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "Vertex": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90.1142mm"
+          ],
+          "y": [
+            "Distance",
+            "-45mm"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        }
+      },
+      "Laser": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90mm"
+          ],
+          "y": [
+            "Distance",
+            "3.89195um"
+          ],
+          "z": [
+            "Distance",
+            "11.0741um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0.055851um"
+          ],
+          "z": [
+            "Distance",
+            "-0.29627um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "-4.8um"
+          ]
+        }
+      },
+      "IntensityNormalization": {
+        "0": {
+          "x": [
+            "float",
+            "0"
+          ],
+          "y": [
+            "float",
+            "0"
+          ]
+        },
+        "1": {
+          "x": [
+            "float",
+            "1"
+          ],
+          "y": [
+            "float",
+            "1"
+          ]
+        }
+      },
+      "CalibrationTemperature": [
+        "Warming",
+        "37.5C"
+      ],
+      "CooldownExpStretchFactor": [
+        "float",
+        "67"
+      ],
+      "WarmupExpStretchFactor": [
+        "float",
+        "32"
+      ]
+    }
+  },
+  {
+    "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 007-ESVy",
+    "attributes": {
+      "Id": "4323c9af-f18f-43e9-98e2-3098ecd27961",
+      "Name": "Setup 007",
+      "CreatorDevice": "RTC360-2985738",
+      "Creation": "03/07/2026 14:48:50.149000",
+      "Temperature": "37.25C",
+      "WarmUpState": "0.668099",
+      "ApiVersion": "5.10.228"
+    },
+    "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+    "kinematic_parameters": {
+      "Lambda1": {
+        "Base": [
+          "Angle",
+          "-3.27091arcmin"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Lambda2": {
+        "Base": [
+          "Angle",
+          "42.8802arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Mu": {
+        "Base": [
+          "Angle",
+          "89.9291deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.947993arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-4.00009arcsec"
+        ]
+      },
+      "Epsilon": {
+        "Base": [
+          "Angle",
+          "89.9879deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.37699arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Soy": {
+        "Base": [
+          "Distance",
+          "-6.21836um"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "DeltaElevation": {
+        "Base": [
+          "Angle",
+          "0arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "-0.198arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-1.5arcsec"
+        ]
+      },
+      "ParaboloidRadius": {
+        "Base": [
+          "Distance",
+          "90mm"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "RangeScale": {
+        "Base": [
+          "float",
+          "1"
+        ],
+        "TemperatureGradient": [
+          "float",
+          "0"
+        ],
+        "WarmupExpScaleFactor": [
+          "float",
+          "0"
+        ]
+      },
+      "RangeOffset": {
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ],
+        "Base": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "Vertex": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90.1142mm"
+          ],
+          "y": [
+            "Distance",
+            "-45mm"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        }
+      },
+      "Laser": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90mm"
+          ],
+          "y": [
+            "Distance",
+            "3.89195um"
+          ],
+          "z": [
+            "Distance",
+            "11.0741um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0.055851um"
+          ],
+          "z": [
+            "Distance",
+            "-0.29627um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "-4.8um"
+          ]
+        }
+      },
+      "IntensityNormalization": {
+        "0": {
+          "x": [
+            "float",
+            "0"
+          ],
+          "y": [
+            "float",
+            "0"
+          ]
+        },
+        "1": {
+          "x": [
+            "float",
+            "1"
+          ],
+          "y": [
+            "float",
+            "1"
+          ]
+        }
+      },
+      "CalibrationTemperature": [
+        "Warming",
+        "37.5C"
+      ],
+      "CooldownExpStretchFactor": [
+        "float",
+        "67"
+      ],
+      "WarmupExpStretchFactor": [
+        "float",
+        "32"
+      ]
+    }
+  },
+  {
+    "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 008-FzOo",
+    "attributes": {
+      "Id": "ebaccdf8-184d-4460-ae67-f96c3f13e020",
+      "Name": "Setup 008",
+      "CreatorDevice": "RTC360-2985738",
+      "Creation": "03/07/2026 14:54:10.438000",
+      "Temperature": "37.5C",
+      "WarmUpState": "0.71893",
+      "ApiVersion": "5.10.228"
+    },
+    "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+    "kinematic_parameters": {
+      "Lambda1": {
+        "Base": [
+          "Angle",
+          "-3.27091arcmin"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Lambda2": {
+        "Base": [
+          "Angle",
+          "42.8802arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Mu": {
+        "Base": [
+          "Angle",
+          "89.9291deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.947993arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-4.00009arcsec"
+        ]
+      },
+      "Epsilon": {
+        "Base": [
+          "Angle",
+          "89.9879deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.37699arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Soy": {
+        "Base": [
+          "Distance",
+          "-6.21836um"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "DeltaElevation": {
+        "Base": [
+          "Angle",
+          "0arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "-0.198arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-1.5arcsec"
+        ]
+      },
+      "ParaboloidRadius": {
+        "Base": [
+          "Distance",
+          "90mm"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "RangeScale": {
+        "Base": [
+          "float",
+          "1"
+        ],
+        "TemperatureGradient": [
+          "float",
+          "0"
+        ],
+        "WarmupExpScaleFactor": [
+          "float",
+          "0"
+        ]
+      },
+      "RangeOffset": {
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ],
+        "Base": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "Vertex": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90.1142mm"
+          ],
+          "y": [
+            "Distance",
+            "-45mm"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        }
+      },
+      "Laser": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90mm"
+          ],
+          "y": [
+            "Distance",
+            "3.89195um"
+          ],
+          "z": [
+            "Distance",
+            "11.0741um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0.055851um"
+          ],
+          "z": [
+            "Distance",
+            "-0.29627um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "-4.8um"
+          ]
+        }
+      },
+      "IntensityNormalization": {
+        "0": {
+          "x": [
+            "float",
+            "0"
+          ],
+          "y": [
+            "float",
+            "0"
+          ]
+        },
+        "1": {
+          "x": [
+            "float",
+            "1"
+          ],
+          "y": [
+            "float",
+            "1"
+          ]
+        }
+      },
+      "CalibrationTemperature": [
+        "Warming",
+        "37.5C"
+      ],
+      "CooldownExpStretchFactor": [
+        "float",
+        "67"
+      ],
+      "WarmupExpStretchFactor": [
+        "float",
+        "32"
+      ]
+    }
+  },
+  {
+    "setup": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN",
+    "attributes": {
+      "Id": "96c8ffda-14ad-4d8a-94a6-8acffe67ebf0",
+      "Name": "Setup 009",
+      "CreatorDevice": "RTC360-2985738",
+      "Creation": "03/07/2026 14:59:21.430000",
+      "Temperature": "37C",
+      "WarmUpState": "0.760962",
+      "ApiVersion": "5.10.228"
+    },
+    "kinematic_sha256": "747baa8353fe75de1d9eb3c28545b31249ca0cfc83f3d0f7fbd3900aed4ad870",
+    "kinematic_parameters": {
+      "Lambda1": {
+        "Base": [
+          "Angle",
+          "-3.27091arcmin"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Lambda2": {
+        "Base": [
+          "Angle",
+          "42.8802arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Mu": {
+        "Base": [
+          "Angle",
+          "89.9291deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.947993arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-4.00009arcsec"
+        ]
+      },
+      "Epsilon": {
+        "Base": [
+          "Angle",
+          "89.9879deg"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "0.37699arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "0arcsec"
+        ]
+      },
+      "Soy": {
+        "Base": [
+          "Distance",
+          "-6.21836um"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "DeltaElevation": {
+        "Base": [
+          "Angle",
+          "0arcsec"
+        ],
+        "TemperatureGradient": [
+          "Angle",
+          "-0.198arcsec"
+        ],
+        "WarmupExpScaleFactor": [
+          "Angle",
+          "-1.5arcsec"
+        ]
+      },
+      "ParaboloidRadius": {
+        "Base": [
+          "Distance",
+          "90mm"
+        ],
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "RangeScale": {
+        "Base": [
+          "float",
+          "1"
+        ],
+        "TemperatureGradient": [
+          "float",
+          "0"
+        ],
+        "WarmupExpScaleFactor": [
+          "float",
+          "0"
+        ]
+      },
+      "RangeOffset": {
+        "TemperatureGradient": [
+          "Distance",
+          "0um"
+        ],
+        "WarmupExpScaleFactor": [
+          "Distance",
+          "0um"
+        ],
+        "Base": [
+          "Distance",
+          "0um"
+        ]
+      },
+      "Vertex": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90.1142mm"
+          ],
+          "y": [
+            "Distance",
+            "-45mm"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "0um"
+          ]
+        }
+      },
+      "Laser": {
+        "Base": {
+          "x": [
+            "Distance",
+            "-90mm"
+          ],
+          "y": [
+            "Distance",
+            "3.89195um"
+          ],
+          "z": [
+            "Distance",
+            "11.0741um"
+          ]
+        },
+        "TemperatureGradient": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0.055851um"
+          ],
+          "z": [
+            "Distance",
+            "-0.29627um"
+          ]
+        },
+        "WarmupExpScaleFactor": {
+          "x": [
+            "Distance",
+            "0um"
+          ],
+          "y": [
+            "Distance",
+            "0um"
+          ],
+          "z": [
+            "Distance",
+            "-4.8um"
+          ]
+        }
+      },
+      "IntensityNormalization": {
+        "0": {
+          "x": [
+            "float",
+            "0"
+          ],
+          "y": [
+            "float",
+            "0"
+          ]
+        },
+        "1": {
+          "x": [
+            "float",
+            "1"
+          ],
+          "y": [
+            "float",
+            "1"
+          ]
+        }
+      },
+      "CalibrationTemperature": [
+        "Warming",
+        "37.5C"
+      ],
+      "CooldownExpStretchFactor": [
+        "float",
+        "67"
+      ],
+      "WarmupExpStretchFactor": [
+        "float",
+        "32"
+      ]
+    }
+  }
+]

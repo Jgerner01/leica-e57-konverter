@@ -1,0 +1,4 @@
+# Zweck: Build-Artefakte außerhalb des synchronisierten Projektordners ablegen.
+# Hardware: Windows-PC. Autor: Codex für Johann Gerner.
+[build]
+target-dir = "C:/rust-target/leica-e57-konverter"

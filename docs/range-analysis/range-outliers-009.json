@@ -1,0 +1,1468 @@
+{
+  "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN",
+  "comparison_report": "docs\\range-analysis\\transfer-setup-009.json",
+  "method": "5x5-Rohdatenfenster um die 20 größten Stichprobenfehler. Null = außerhalb des Slices/Rasters oder nicht endlich; negative Werte bleiben erhalten. Min/Max nur aus positiven Werten. Keine Neuzuordnung oder Filterung; zentrale Zusatzwerte ohne physikalische Interpretation.",
+  "selection": "largest_range_errors",
+  "neighborhoods": [
+    {
+      "original_error": {
+        "hemisphere": 0,
+        "slice_index": 1,
+        "raw_global_row": 500,
+        "raw_column": 3463,
+        "reference_xyz_m": [
+          21.33558,
+          -5.19704,
+          0.95493
+        ],
+        "predicted_xyz_m": [
+          21.544719794410472,
+          -5.221235416261989,
+          0.9672536869310804
+        ],
+        "signed_range_error_m": 0.20927819387400604,
+        "xyz_error_m": 0.21089510433796396
+      },
+      "source_slice": "1-38361099-0d74-49d4-9764-f144574b27f7.scan",
+      "center_range_m": 22.189453125,
+      "reference_range_m": 21.980174931126005,
+      "signed_center_error_m": 0.20927819387399538,
+      "ranges_m": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          23.261719,
+          22.052734,
+          22.189453,
+          15.607422,
+          19.892578
+        ],
+        [
+          22.40039,
+          17.015625,
+          27.482422,
+          20.861328,
+          19.800781
+        ],
+        [
+          19.070312,
+          16.677734,
+          25.652344,
+          22.060547,
+          21.492188
+        ]
+      ],
+      "positive_window_samples": 15,
+      "window_min_m": 15.607421875,
+      "window_max_m": 27.482421875,
+      "window_span_m": 11.875,
+      "reference_inside_window_range": true,
+      "center_intensity": 1,
+      "center_sparse_raw": 84,
+      "center_run_raw": 0,
+      "center_nibble_raw": 6,
+      "neighbor_median_m": 21.1767578125,
+      "neighbor_mad_m": 1.73046875,
+      "center_minus_neighbor_median_m": 1.0126953125
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 10,
+        "raw_global_row": 5017,
+        "raw_column": 13447,
+        "reference_xyz_m": [
+          -13.343420000000002,
+          -32.519040000000004,
+          -0.10007
+        ],
+        "predicted_xyz_m": [
+          -13.44291139969725,
+          -32.640830948376745,
+          -0.09718518267735798
+        ],
+        "signed_range_error_m": 0.1504635583645424,
+        "xyz_error_m": 0.1572892109815823
+      },
+      "source_slice": "10-007af04b-3fcb-495d-ab57-f922056c70e1.scan",
+      "center_range_m": 35.30078125,
+      "reference_range_m": 35.15031769163546,
+      "signed_center_error_m": 0.1504635583645424,
+      "ranges_m": [
+        [
+          33.003906,
+          33.0,
+          33.0,
+          32.992188,
+          32.34375
+        ],
+        [
+          33.0,
+          32.992188,
+          32.992188,
+          35.296875,
+          40.660156
+        ],
+        [
+          34.527344,
+          34.523438,
+          35.30078,
+          35.29297,
+          40.660156
+        ],
+        [
+          33.164062,
+          34.515625,
+          34.660156,
+          35.203125,
+          40.660156
+        ],
+        [
+          33.160156,
+          33.152344,
+          33.148438,
+          33.148438,
+          34.597656
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 32.34375,
+      "window_max_m": 40.66015625,
+      "window_span_m": 8.31640625,
+      "reference_inside_window_range": true,
+      "center_intensity": 5,
+      "center_sparse_raw": 95,
+      "center_run_raw": 0,
+      "center_nibble_raw": 6,
+      "neighbor_median_m": 33.162109375,
+      "neighbor_mad_m": 0.494140625,
+      "center_minus_neighbor_median_m": 2.138671875
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 10,
+        "raw_global_row": 5295,
+        "raw_column": 13411,
+        "reference_xyz_m": [
+          -11.72142,
+          -37.60604,
+          0.35493
+        ],
+        "predicted_xyz_m": [
+          -11.814031660371285,
+          -37.731105580081845,
+          0.36026519588840866
+        ],
+        "signed_range_error_m": 0.14703403480288557,
+        "xyz_error_m": 0.15571378639382544
+      },
+      "source_slice": "10-007af04b-3fcb-495d-ab57-f922056c70e1.scan",
+      "center_range_m": 39.5390625,
+      "reference_range_m": 39.39202846519712,
+      "signed_center_error_m": 0.14703403480287847,
+      "ranges_m": [
+        [
+          35.3125,
+          35.32422,
+          37.898438,
+          33.875,
+          33.875
+        ],
+        [
+          33.84375,
+          33.847656,
+          33.86328,
+          33.871094,
+          33.882812
+        ],
+        [
+          35.32422,
+          35.33203,
+          39.539062,
+          33.890625,
+          33.890625
+        ],
+        [
+          35.320312,
+          35.347656,
+          38.585938,
+          33.898438,
+          33.89453
+        ],
+        [
+          34.515625,
+          34.507812,
+          34.503906,
+          33.902344,
+          33.898438
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 33.84375,
+      "window_max_m": 39.5390625,
+      "window_span_m": 5.6953125,
+      "reference_inside_window_range": true,
+      "center_intensity": 4,
+      "center_sparse_raw": 85,
+      "center_run_raw": 0,
+      "center_nibble_raw": 6,
+      "neighbor_median_m": 33.900390625,
+      "neighbor_mad_m": 0.0546875,
+      "center_minus_neighbor_median_m": 5.638671875
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 0,
+        "raw_global_row": 141,
+        "raw_column": 12420,
+        "reference_xyz_m": [
+          -25.29742,
+          9.53096,
+          7.773930000000001
+        ],
+        "predicted_xyz_m": [
+          -25.416792216872615,
+          9.611373131323294,
+          7.817025964594123
+        ],
+        "signed_range_error_m": 0.14653275940404242,
+        "xyz_error_m": 0.1502440015927329
+      },
+      "source_slice": "0-b7f247e2-e51f-481f-8df4-7d0118f11b91.scan",
+      "center_range_m": 28.275390625,
+      "reference_range_m": 28.128857865595965,
+      "signed_center_error_m": 0.14653275940403532,
+      "ranges_m": [
+        [
+          25.94336,
+          25.986328,
+          25.955078,
+          25.966797,
+          25.960938
+        ],
+        [
+          25.953125,
+          25.933594,
+          28.208984,
+          25.99414,
+          25.957031
+        ],
+        [
+          25.966797,
+          22.552734,
+          28.27539,
+          25.980469,
+          25.972656
+        ],
+        [
+          25.949219,
+          24.332031,
+          25.988281,
+          25.998047,
+          25.982422
+        ],
+        [
+          25.96875,
+          25.97461,
+          25.982422,
+          25.955078,
+          25.976562
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 22.552734375,
+      "window_max_m": 28.275390625,
+      "window_span_m": 5.72265625,
+      "reference_inside_window_range": true,
+      "center_intensity": 3,
+      "center_sparse_raw": 115,
+      "center_run_raw": 0,
+      "center_nibble_raw": 6,
+      "neighbor_median_m": 25.9677734375,
+      "neighbor_mad_m": 0.0146484375,
+      "center_minus_neighbor_median_m": 2.3076171875
+    },
+    {
+      "original_error": {
+        "hemisphere": 0,
+        "slice_index": 19,
+        "raw_global_row": 9784,
+        "raw_column": 5373,
+        "reference_xyz_m": [
+          -34.47842,
+          18.35295,
+          28.48093
+        ],
+        "predicted_xyz_m": [
+          -34.3945216038052,
+          18.25383504175804,
+          28.40074887897008
+        ],
+        "signed_range_error_m": -0.14468742825609837,
+        "xyz_error_m": 0.1526162769857105
+      },
+      "source_slice": "19-26e7c61b-1c16-4a87-af78-b3ea42fb02df.scan",
+      "center_range_m": 48.1953125,
+      "reference_range_m": 48.339999928256105,
+      "signed_center_error_m": -0.14468742825610548,
+      "ranges_m": [
+        [
+          48.382812,
+          48.59375,
+          48.734375,
+          48.75,
+          48.757812
+        ],
+        [
+          48.359375,
+          48.36328,
+          48.38672,
+          48.390625,
+          48.421875
+        ],
+        [
+          48.140625,
+          48.19922,
+          48.195312,
+          48.195312,
+          48.21875
+        ],
+        [
+          48.820312,
+          48.796875,
+          48.785156,
+          48.76953,
+          48.714844
+        ],
+        [
+          48.82422,
+          48.804688,
+          48.79297,
+          48.773438,
+          48.765625
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 48.140625,
+      "window_max_m": 48.82421875,
+      "window_span_m": 0.68359375,
+      "reference_inside_window_range": true,
+      "center_intensity": 7,
+      "center_sparse_raw": 115,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 48.724609375,
+      "neighbor_mad_m": 0.09765625,
+      "center_minus_neighbor_median_m": -0.529296875
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 11,
+        "raw_global_row": 5614,
+        "raw_column": 13457,
+        "reference_xyz_m": [
+          -7.29642,
+          -35.639050000000005,
+          -0.18507
+        ],
+        "predicted_xyz_m": [
+          -7.370268949725892,
+          -35.76362168966171,
+          -0.18267016201317232
+        ],
+        "signed_range_error_m": 0.1368691028585971,
+        "xyz_error_m": 0.14483622634946303
+      },
+      "source_slice": "11-3f14a533-39b2-4080-9405-28a7e3eaf059.scan",
+      "center_range_m": 36.515625,
+      "reference_range_m": 36.3787558971414,
+      "signed_center_error_m": 0.1368691028585971,
+      "ranges_m": [
+        [
+          35.11328,
+          35.11328,
+          35.9375,
+          39.339844,
+          35.652344
+        ],
+        [
+          35.117188,
+          35.121094,
+          39.339844,
+          39.304688,
+          38.89453
+        ],
+        [
+          35.125,
+          35.125,
+          36.515625,
+          36.507812,
+          38.871094
+        ],
+        [
+          35.140625,
+          35.13672,
+          38.98047,
+          38.9375,
+          36.484375
+        ],
+        [
+          35.13672,
+          35.140625,
+          38.964844,
+          38.90625,
+          38.867188
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 35.11328125,
+      "window_max_m": 39.33984375,
+      "window_span_m": 4.2265625,
+      "reference_inside_window_range": true,
+      "center_intensity": 7,
+      "center_sparse_raw": 85,
+      "center_run_raw": 0,
+      "center_nibble_raw": 6,
+      "neighbor_median_m": 36.2109375,
+      "neighbor_mad_m": 1.095703125,
+      "center_minus_neighbor_median_m": 0.3046875
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 0,
+        "raw_global_row": 266,
+        "raw_column": 12212,
+        "reference_xyz_m": [
+          -22.67942,
+          7.604960000000001,
+          8.639930000000001
+        ],
+        "predicted_xyz_m": [
+          -22.787884796152134,
+          7.6729737988554385,
+          8.68785981352228
+        ],
+        "signed_range_error_m": 0.13335887964148796,
+        "xyz_error_m": 0.13670316698362586
+      },
+      "source_slice": "0-b7f247e2-e51f-481f-8df4-7d0118f11b91.scan",
+      "center_range_m": 25.56640625,
+      "reference_range_m": 25.433047370358516,
+      "signed_center_error_m": 0.1333588796414844,
+      "ranges_m": [
+        [
+          25.240234,
+          25.234375,
+          25.22461,
+          25.236328,
+          25.234375
+        ],
+        [
+          25.240234,
+          25.259766,
+          25.316406,
+          25.460938,
+          25.246094
+        ],
+        [
+          25.273438,
+          25.664062,
+          25.566406,
+          25.578125,
+          25.261719
+        ],
+        [
+          25.248047,
+          25.66211,
+          25.52539,
+          25.322266,
+          25.269531
+        ],
+        [
+          25.242188,
+          25.269531,
+          25.238281,
+          25.271484,
+          25.257812
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 25.224609375,
+      "window_max_m": 25.6640625,
+      "window_span_m": 0.439453125,
+      "reference_inside_window_range": true,
+      "center_intensity": 1,
+      "center_sparse_raw": 114,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 25.2607421875,
+      "neighbor_mad_m": 0.021484375,
+      "center_minus_neighbor_median_m": 0.3056640625
+    },
+    {
+      "original_error": {
+        "hemisphere": 0,
+        "slice_index": 3,
+        "raw_global_row": 1776,
+        "raw_column": 3491,
+        "reference_xyz_m": [
+          29.88058,
+          4.8799600000000005,
+          1.17693
+        ],
+        "predicted_xyz_m": [
+          30.00127985465444,
+          4.936009057807445,
+          1.185765937909013
+        ],
+        "signed_range_error_m": 0.12842357486957923,
+        "xyz_error_m": 0.1333717571056073
+      },
+      "source_slice": "3-027f17af-9472-4a38-b673-c0afd7463a81.scan",
+      "center_range_m": 30.427734375,
+      "reference_range_m": 30.29931080013042,
+      "signed_center_error_m": 0.12842357486957923,
+      "ranges_m": [
+        [
+          28.75,
+          28.13086,
+          29.308594,
+          26.22461,
+          29.808594
+        ],
+        [
+          31.603516,
+          25.585938,
+          29.824219,
+          26.794922,
+          29.234375
+        ],
+        [
+          29.716797,
+          25.607422,
+          30.427734,
+          27.355469,
+          30.966797
+        ],
+        [
+          29.789062,
+          25.572266,
+          29.21875,
+          27.414062,
+          30.980469
+        ],
+        [
+          29.175781,
+          24.960938,
+          31.052734,
+          27.339844,
+          28.072266
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 24.9609375,
+      "window_max_m": 31.603515625,
+      "window_span_m": 6.642578125,
+      "reference_inside_window_range": true,
+      "center_intensity": 2,
+      "center_sparse_raw": 84,
+      "center_run_raw": 0,
+      "center_nibble_raw": 6,
+      "neighbor_median_m": 28.962890625,
+      "neighbor_mad_m": 1.578125,
+      "center_minus_neighbor_median_m": 1.46484375
+    },
+    {
+      "original_error": {
+        "hemisphere": 0,
+        "slice_index": 9,
+        "raw_global_row": 4837,
+        "raw_column": 3402,
+        "reference_xyz_m": [
+          20.355580000000003,
+          42.28395,
+          -0.51707
+        ],
+        "predicted_xyz_m": [
+          20.26068206182233,
+          42.215147463701214,
+          -0.5092916878738276
+        ],
+        "signed_range_error_m": -0.10320170321392652,
+        "xyz_error_m": 0.1174730173744284
+      },
+      "source_slice": "9-4ca442d2-479d-4e86-aafa-09d63e8a58c2.scan",
+      "center_range_m": 46.828125,
+      "reference_range_m": 46.93132670321392,
+      "signed_center_error_m": -0.10320170321391942,
+      "ranges_m": [
+        [
+          62.785156,
+          46.86328,
+          46.84375,
+          46.945312,
+          47.23047
+        ],
+        [
+          62.82422,
+          62.82422,
+          46.820312,
+          46.996094,
+          47.179688
+        ],
+        [
+          62.878906,
+          62.89453,
+          46.828125,
+          46.94922,
+          47.117188
+        ],
+        [
+          62.929688,
+          62.9375,
+          62.933594,
+          47.01172,
+          47.16797
+        ],
+        [
+          62.964844,
+          62.976562,
+          62.98828,
+          47.226562,
+          47.234375
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 46.8203125,
+      "window_max_m": 62.98828125,
+      "window_span_m": 16.16796875,
+      "reference_inside_window_range": true,
+      "center_intensity": 6,
+      "center_sparse_raw": 105,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 47.232421875,
+      "neighbor_mad_m": 0.400390625,
+      "center_minus_neighbor_median_m": -0.404296875
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 14,
+        "raw_global_row": 7221,
+        "raw_column": 12903,
+        "reference_xyz_m": [
+          16.58358,
+          -52.643040000000006,
+          9.21493
+        ],
+        "predicted_xyz_m": [
+          16.546629046565982,
+          -52.758145356057184,
+          9.238674093830772
+        ],
+        "signed_range_error_m": 0.1012910901782007,
+        "xyz_error_m": 0.12320064100716878
+      },
+      "source_slice": "14-9291d467-ad80-4b15-ad53-5a441a28b6b9.scan",
+      "center_range_m": 56.05859375,
+      "reference_range_m": 55.957302659821806,
+      "signed_center_error_m": 0.1012910901781936,
+      "ranges_m": [
+        [
+          55.9375,
+          55.964844,
+          56.10547,
+          56.164062,
+          55.67578
+        ],
+        [
+          55.929688,
+          55.933594,
+          56.183594,
+          56.1875,
+          55.664062
+        ],
+        [
+          55.933594,
+          55.914062,
+          56.058594,
+          56.015625,
+          55.671875
+        ],
+        [
+          55.929688,
+          55.79297,
+          55.78125,
+          55.777344,
+          55.67578
+        ],
+        [
+          55.859375,
+          55.76953,
+          55.765625,
+          55.757812,
+          55.652344
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 55.65234375,
+      "window_max_m": 56.1875,
+      "window_span_m": 0.53515625,
+      "reference_inside_window_range": true,
+      "center_intensity": 10,
+      "center_sparse_raw": 94,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 55.88671875,
+      "neighbor_mad_m": 0.119140625,
+      "center_minus_neighbor_median_m": 0.171875
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 14,
+        "raw_global_row": 7077,
+        "raw_column": 13056,
+        "reference_xyz_m": [
+          14.374580000000002,
+          -54.23505,
+          6.6529300000000005
+        ],
+        "predicted_xyz_m": [
+          14.33060320193464,
+          -54.34537506806175,
+          6.671485110045364
+        ],
+        "signed_range_error_m": 0.09694230527359338,
+        "xyz_error_m": 0.120207618392955
+      },
+      "source_slice": "14-9291d467-ad80-4b15-ad53-5a441a28b6b9.scan",
+      "center_range_m": 56.59765625,
+      "reference_range_m": 56.5007139447264,
+      "signed_center_error_m": 0.09694230527360048,
+      "ranges_m": [
+        [
+          45.23047,
+          9.459961,
+          1.21521,
+          0.9755249,
+          17.94336
+        ],
+        [
+          39.03125,
+          7.5307617,
+          23.03711,
+          37.242188,
+          43.183594
+        ],
+        [
+          56.472656,
+          56.535156,
+          56.597656,
+          53.53125,
+          10.631836
+        ],
+        [
+          56.460938,
+          56.464844,
+          56.51172,
+          56.58203,
+          48.140625
+        ],
+        [
+          56.414062,
+          56.42578,
+          56.472656,
+          56.484375,
+          56.48047
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 0.97552490234375,
+      "window_max_m": 56.59765625,
+      "window_span_m": 55.62213134765625,
+      "reference_inside_window_range": true,
+      "center_intensity": 8,
+      "center_sparse_raw": 94,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 50.8359375,
+      "neighbor_mad_m": 5.6875,
+      "center_minus_neighbor_median_m": 5.76171875
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 14,
+        "raw_global_row": 7169,
+        "raw_column": 12872,
+        "reference_xyz_m": [
+          16.24258,
+          -54.660050000000005,
+          10.10593
+        ],
+        "predicted_xyz_m": [
+          16.200068879685322,
+          -54.76682335524771,
+          10.129460406523854
+        ],
+        "signed_range_error_m": 0.09300665222306748,
+        "xyz_error_m": 0.11730909927384464
+      },
+      "source_slice": "14-9291d467-ad80-4b15-ad53-5a441a28b6b9.scan",
+      "center_range_m": 58.00390625,
+      "reference_range_m": 57.91089959777694,
+      "signed_center_error_m": 0.09300665222306037,
+      "ranges_m": [
+        [
+          56.61328,
+          56.585938,
+          56.609375,
+          56.625,
+          56.625
+        ],
+        [
+          56.597656,
+          56.55078,
+          56.589844,
+          56.58203,
+          56.64453
+        ],
+        [
+          58.039062,
+          58.035156,
+          58.003906,
+          58.03125,
+          58.023438
+        ],
+        [
+          57.16797,
+          57.19922,
+          57.195312,
+          57.097656,
+          57.179688
+        ],
+        [
+          57.15625,
+          57.195312,
+          57.035156,
+          39.15625,
+          57.066406
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 39.15625,
+      "window_max_m": 58.0390625,
+      "window_span_m": 18.8828125,
+      "reference_inside_window_range": true,
+      "center_intensity": 16,
+      "center_sparse_raw": 84,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 57.05078125,
+      "neighbor_mad_m": 0.431640625,
+      "center_minus_neighbor_median_m": 0.953125
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 10,
+        "raw_global_row": 5027,
+        "raw_column": 9355,
+        "reference_xyz_m": [
+          -5.32742,
+          -12.23304,
+          45.01993
+        ],
+        "predicted_xyz_m": [
+          -5.375692492746804,
+          -12.237092408399938,
+          45.10428370371469
+        ],
+        "signed_range_error_m": 0.08742840913181027,
+        "xyz_error_m": 0.09727385517299024
+      },
+      "source_slice": "10-007af04b-3fcb-495d-ab57-f922056c70e1.scan",
+      "center_range_m": 47.04296875,
+      "reference_range_m": 46.95554034086819,
+      "signed_center_error_m": 0.08742840913181027,
+      "ranges_m": [
+        [
+          46.765625,
+          46.882812,
+          47.109375,
+          47.04297,
+          46.98047
+        ],
+        [
+          46.765625,
+          46.808594,
+          47.03125,
+          46.98828,
+          46.95703
+        ],
+        [
+          46.765625,
+          46.789062,
+          47.04297,
+          46.972656,
+          46.941406
+        ],
+        [
+          46.765625,
+          46.785156,
+          47.003906,
+          46.96875,
+          46.945312
+        ],
+        [
+          46.773438,
+          46.78125,
+          46.929688,
+          46.972656,
+          46.945312
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 46.765625,
+      "window_max_m": 47.109375,
+      "window_span_m": 0.34375,
+      "reference_inside_window_range": true,
+      "center_intensity": 11,
+      "center_sparse_raw": 96,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 46.943359375,
+      "neighbor_mad_m": 0.07421875,
+      "center_minus_neighbor_median_m": 0.099609375
+    },
+    {
+      "original_error": {
+        "hemisphere": 0,
+        "slice_index": 19,
+        "raw_global_row": 9991,
+        "raw_column": 3772,
+        "reference_xyz_m": [
+          -27.914420000000003,
+          11.95695,
+          3.95393
+        ],
+        "predicted_xyz_m": [
+          -28.007038312232854,
+          11.958230782467988,
+          3.970919749788788
+        ],
+        "signed_range_error_m": 0.08713858993987245,
+        "xyz_error_m": 0.09417241508253778
+      },
+      "source_slice": "19-26e7c61b-1c16-4a87-af78-b3ea42fb02df.scan",
+      "center_range_m": 30.7109375,
+      "reference_range_m": 30.62379891006013,
+      "signed_center_error_m": 0.0871385899398689,
+      "ranges_m": [
+        [
+          29.091797,
+          29.103516,
+          29.095703,
+          29.080078,
+          30.658203
+        ],
+        [
+          29.089844,
+          29.105469,
+          29.08789,
+          29.09375,
+          29.11914
+        ],
+        [
+          29.095703,
+          29.117188,
+          30.710938,
+          30.707031,
+          29.074219
+        ],
+        [
+          29.103516,
+          29.121094,
+          30.667969,
+          30.669922,
+          30.677734
+        ],
+        [
+          29.115234,
+          29.121094,
+          29.15625,
+          30.68164,
+          29.109375
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 29.07421875,
+      "window_max_m": 30.7109375,
+      "window_span_m": 1.63671875,
+      "reference_inside_window_range": true,
+      "center_intensity": 6,
+      "center_sparse_raw": 95,
+      "center_run_raw": 0,
+      "center_nibble_raw": 6,
+      "neighbor_median_m": 29.1123046875,
+      "neighbor_mad_m": 0.01953125,
+      "center_minus_neighbor_median_m": 1.5986328125
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 0,
+        "raw_global_row": 332,
+        "raw_column": 12250,
+        "reference_xyz_m": [
+          -25.52942,
+          7.96496,
+          9.32193
+        ],
+        "predicted_xyz_m": [
+          -25.5974307858696,
+          8.0206278196001,
+          9.352383190039433
+        ],
+        "signed_range_error_m": 0.08700519371715032,
+        "xyz_error_m": 0.09301489083586124
+      },
+      "source_slice": "0-b7f247e2-e51f-481f-8df4-7d0118f11b91.scan",
+      "center_range_m": 28.408203125,
+      "reference_range_m": 28.32119793128285,
+      "signed_center_error_m": 0.08700519371715032,
+      "ranges_m": [
+        [
+          26.076172,
+          26.029297,
+          26.042969,
+          26.054688,
+          26.058594
+        ],
+        [
+          26.054688,
+          26.054688,
+          26.060547,
+          26.078125,
+          26.0625
+        ],
+        [
+          26.05664,
+          28.419922,
+          28.408203,
+          26.107422,
+          26.078125
+        ],
+        [
+          26.080078,
+          28.416016,
+          26.15039,
+          26.074219,
+          26.076172
+        ],
+        [
+          26.058594,
+          26.09375,
+          26.0625,
+          26.109375,
+          26.072266
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 26.029296875,
+      "window_max_m": 28.419921875,
+      "window_span_m": 2.390625,
+      "reference_inside_window_range": true,
+      "center_intensity": 2,
+      "center_sparse_raw": 95,
+      "center_run_raw": 0,
+      "center_nibble_raw": 6,
+      "neighbor_median_m": 26.0732421875,
+      "neighbor_mad_m": 0.015625,
+      "center_minus_neighbor_median_m": 2.3349609375
+    },
+    {
+      "original_error": {
+        "hemisphere": 0,
+        "slice_index": 19,
+        "raw_global_row": 9616,
+        "raw_column": 3800,
+        "reference_xyz_m": [
+          -33.71242,
+          19.416960000000003,
+          5.262930000000001
+        ],
+        "predicted_xyz_m": [
+          -33.80672090571576,
+          19.420165661744853,
+          5.2814251235748815
+        ],
+        "signed_range_error_m": 0.08506904810224825,
+        "xyz_error_m": 0.0961509577803793
+      },
+      "source_slice": "19-26e7c61b-1c16-4a87-af78-b3ea42fb02df.scan",
+      "center_range_m": 39.34375,
+      "reference_range_m": 39.25868095189776,
+      "signed_center_error_m": 0.08506904810224114,
+      "ranges_m": [
+        [
+          10.060547,
+          30.394531,
+          2.4975586,
+          5.449707,
+          28.75
+        ],
+        [
+          34.85547,
+          62.45703,
+          23.486328,
+          45.945312,
+          60.625
+        ],
+        [
+          39.339844,
+          39.33203,
+          39.34375,
+          39.34375,
+          39.335938
+        ],
+        [
+          38.601562,
+          38.617188,
+          38.61328,
+          38.609375,
+          38.617188
+        ],
+        [
+          38.597656,
+          38.609375,
+          38.601562,
+          38.61328,
+          38.625
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 2.49755859375,
+      "window_max_m": 62.45703125,
+      "window_span_m": 59.95947265625,
+      "reference_inside_window_range": true,
+      "center_intensity": 8,
+      "center_sparse_raw": 94,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 38.611328125,
+      "neighbor_mad_m": 0.7265625,
+      "center_minus_neighbor_median_m": 0.732421875
+    },
+    {
+      "original_error": {
+        "hemisphere": 0,
+        "slice_index": 19,
+        "raw_global_row": 9741,
+        "raw_column": 3601,
+        "reference_xyz_m": [
+          -23.39542,
+          12.22095,
+          1.93593
+        ],
+        "predicted_xyz_m": [
+          -23.335656273628015,
+          12.155499607693836,
+          1.934882677734421
+        ],
+        "signed_range_error_m": -0.08311126705940808,
+        "xyz_error_m": 0.08863720283731952
+      },
+      "source_slice": "19-26e7c61b-1c16-4a87-af78-b3ea42fb02df.scan",
+      "center_range_m": 26.3828125,
+      "reference_range_m": 26.46592376705941,
+      "signed_center_error_m": -0.08311126705941163,
+      "ranges_m": [
+        [
+          27.988281,
+          27.996094,
+          28.0,
+          28.003906,
+          26.408203
+        ],
+        [
+          27.99414,
+          27.99414,
+          26.388672,
+          26.388672,
+          28.001953
+        ],
+        [
+          27.99414,
+          26.404297,
+          26.382812,
+          28.011719,
+          27.996094
+        ],
+        [
+          26.378906,
+          26.414062,
+          28.023438,
+          28.001953,
+          28.007812
+        ],
+        [
+          26.388672,
+          27.996094,
+          28.00586,
+          28.001953,
+          28.015625
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 26.37890625,
+      "window_max_m": 28.0234375,
+      "window_span_m": 1.64453125,
+      "reference_inside_window_range": true,
+      "center_intensity": 5,
+      "center_sparse_raw": 95,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 27.99609375,
+      "neighbor_mad_m": 0.0087890625,
+      "center_minus_neighbor_median_m": -1.61328125
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 0,
+        "raw_global_row": 246,
+        "raw_column": 13349,
+        "reference_xyz_m": [
+          -28.34042,
+          9.30795,
+          -0.31507
+        ],
+        "predicted_xyz_m": [
+          -28.40499700129081,
+          9.369739962943395,
+          -0.31369674120797886
+        ],
+        "signed_range_error_m": 0.08063927907948099,
+        "xyz_error_m": 0.08938721640127836
+      },
+      "source_slice": "0-b7f247e2-e51f-481f-8df4-7d0118f11b91.scan",
+      "center_range_m": 29.912109375,
+      "reference_range_m": 29.83147009592052,
+      "signed_center_error_m": 0.08063927907948099,
+      "ranges_m": [
+        [
+          29.800781,
+          29.816406,
+          29.826172,
+          29.826172,
+          29.876953
+        ],
+        [
+          29.81836,
+          29.81836,
+          29.873047,
+          29.847656,
+          29.84961
+        ],
+        [
+          29.822266,
+          29.8125,
+          29.91211,
+          29.859375,
+          29.814453
+        ],
+        [
+          29.824219,
+          29.828125,
+          29.796875,
+          29.810547,
+          29.810547
+        ],
+        [
+          29.835938,
+          29.830078,
+          29.830078,
+          29.773438,
+          29.783203
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 29.7734375,
+      "window_max_m": 29.912109375,
+      "window_span_m": 0.138671875,
+      "reference_inside_window_range": true,
+      "center_intensity": 1,
+      "center_sparse_raw": 95,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 29.8232421875,
+      "neighbor_mad_m": 0.01171875,
+      "center_minus_neighbor_median_m": 0.0888671875
+    },
+    {
+      "original_error": {
+        "hemisphere": 0,
+        "slice_index": 19,
+        "raw_global_row": 9997,
+        "raw_column": 3657,
+        "reference_xyz_m": [
+          -26.47742,
+          11.24296,
+          2.6949300000000003
+        ],
+        "predicted_xyz_m": [
+          -26.417246191148173,
+          11.181895451369256,
+          2.6934130839726804
+        ],
+        "signed_range_error_m": -0.07903106228362589,
+        "xyz_error_m": 0.08574419750307846
+      },
+      "source_slice": "19-26e7c61b-1c16-4a87-af78-b3ea42fb02df.scan",
+      "center_range_m": 28.8125,
+      "reference_range_m": 28.891531062283633,
+      "signed_center_error_m": -0.07903106228363299,
+      "ranges_m": [
+        [
+          28.878906,
+          28.882812,
+          28.916016,
+          28.923828,
+          28.894531
+        ],
+        [
+          29.902344,
+          29.498047,
+          28.876953,
+          28.867188,
+          29.90625
+        ],
+        [
+          29.511719,
+          29.50586,
+          28.8125,
+          29.91211,
+          29.890625
+        ],
+        [
+          28.8125,
+          28.81836,
+          28.816406,
+          28.816406,
+          28.816406
+        ],
+        [
+          29.638672,
+          29.511719,
+          29.574219,
+          29.529297,
+          29.49414
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 28.8125,
+      "window_max_m": 29.912109375,
+      "window_span_m": 1.099609375,
+      "reference_inside_window_range": true,
+      "center_intensity": 3,
+      "center_sparse_raw": 94,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 29.208984375,
+      "neighbor_mad_m": 0.3369140625,
+      "center_minus_neighbor_median_m": -0.396484375
+    },
+    {
+      "original_error": {
+        "hemisphere": 1,
+        "slice_index": 5,
+        "raw_global_row": 2567,
+        "raw_column": 12966,
+        "reference_xyz_m": [
+          -12.904420000000002,
+          -5.5780400000000006,
+          1.88693
+        ],
+        "predicted_xyz_m": [
+          -12.981583495832952,
+          -5.5921188872594305,
+          1.8982407633320608
+        ],
+        "signed_range_error_m": 0.07725222485708194,
+        "xyz_error_m": 0.07924868152076328
+      },
+      "source_slice": "5-1bcfb7c1-8a21-4b35-828c-202094f6e9cb.scan",
+      "center_range_m": 14.26171875,
+      "reference_range_m": 14.18446652514292,
+      "signed_center_error_m": 0.07725222485708017,
+      "ranges_m": [
+        [
+          11.8515625,
+          18.302734,
+          12.125977,
+          14.416016,
+          13.264648
+        ],
+        [
+          13.483398,
+          13.948242,
+          12.705078,
+          17.947266,
+          13.15332
+        ],
+        [
+          11.71875,
+          14.15918,
+          14.261719,
+          14.399414,
+          13.198242
+        ],
+        [
+          11.980469,
+          17.154297,
+          14.130859,
+          16.15625,
+          18.03125
+        ],
+        [
+          11.189453,
+          15.003906,
+          13.542969,
+          16.84375,
+          12.572266
+        ]
+      ],
+      "positive_window_samples": 25,
+      "window_min_m": 11.189453125,
+      "window_max_m": 18.302734375,
+      "window_span_m": 7.11328125,
+      "reference_inside_window_range": true,
+      "center_intensity": 1,
+      "center_sparse_raw": 84,
+      "center_run_raw": 0,
+      "center_nibble_raw": 4,
+      "neighbor_median_m": 13.74560546875,
+      "neighbor_mad_m": 1.2158203125,
+      "center_minus_neighbor_median_m": 0.51611328125
+    }
+  ]
+}

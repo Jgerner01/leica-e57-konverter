@@ -1,0 +1,1125 @@
+{
+  "method": "Unveränderte feste räumliche Stichprobe; Originalfelder vollständig verglichen, Float32-Bitmuster geprüft. E57-Anwesenheit übernommen. Keine Filterung und keine Gleichsetzung positiver Rohdistanz mit gültigem Echo.",
+  "sample_count": 10080,
+  "setups": [
+    {
+      "setup": "001",
+      "original_sha256": "db71f45425f3f79b36aff2529a9433c87489da52c68c2b1e290021307b3f04b2",
+      "enriched_sha256": "3d8e11e65324d701ecc2275dcae4f2b466203e9b3e09c301ab69d9cc52696181",
+      "decoded_raw_samples": 169443222,
+      "classes": {
+        "positive": {
+          "samples": 3325,
+          "range_distributions": [
+            {
+              "nibble": 2,
+              "status": "missing",
+              "finite_count": 1908,
+              "minimum_m": 0.6094970703125,
+              "median_m": 30.275390625,
+              "maximum_m": 66.0625,
+              "distinct_values": 1836
+            },
+            {
+              "nibble": 4,
+              "status": "missing",
+              "finite_count": 274,
+              "minimum_m": 1.8721923828125,
+              "median_m": 2.1800537109375,
+              "maximum_m": 50.75,
+              "distinct_values": 260
+            },
+            {
+              "nibble": 4,
+              "status": "valid",
+              "finite_count": 1073,
+              "minimum_m": 1.632568359375,
+              "median_m": 8.08203125,
+              "maximum_m": 58.28125,
+              "distinct_values": 1047
+            },
+            {
+              "nibble": 6,
+              "status": "missing",
+              "finite_count": 67,
+              "minimum_m": 0.255401611328125,
+              "median_m": 7.3310546875,
+              "maximum_m": 65.7265625,
+              "distinct_values": 67
+            },
+            {
+              "nibble": 6,
+              "status": "valid",
+              "finite_count": 2,
+              "minimum_m": 38.0390625,
+              "median_m": 43.07421875,
+              "maximum_m": 48.109375,
+              "distinct_values": 2
+            },
+            {
+              "nibble": 12,
+              "status": "missing",
+              "finite_count": 1,
+              "minimum_m": 7.62158203125,
+              "median_m": 7.62158203125,
+              "maximum_m": 7.62158203125,
+              "distinct_values": 1
+            }
+          ],
+          "status": {
+            "missing": 2250,
+            "valid": 1075
+          },
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 1908,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "valid": 1073,
+              "missing": 274,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "valid": 2,
+              "missing": 67,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 1899,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 1,
+              "valid": 0,
+              "missing": 9,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 0,
+              "valid": 212,
+              "missing": 47,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 5,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 0,
+              "valid": 860,
+              "missing": 223,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 1,
+              "valid": 1,
+              "missing": 0,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 2,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 3,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 6,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 14,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": true,
+              "run": 0,
+              "valid": 1,
+              "missing": 53,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": true,
+              "run": 1,
+              "valid": 1,
+              "missing": 0,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "mask": true,
+              "run": 8,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ]
+        },
+        "negative": {
+          "samples": 35,
+          "range_distributions": [
+            {
+              "nibble": 2,
+              "status": "missing",
+              "finite_count": 35,
+              "minimum_m": -0.61151123046875,
+              "median_m": -0.2040252685546875,
+              "maximum_m": -0.0754852294921875,
+              "distinct_values": 35
+            }
+          ],
+          "status": {
+            "missing": 35
+          },
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 35,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 35,
+              "invalid": 0
+            }
+          ]
+        },
+        "zero": {
+          "samples": 0,
+          "range_distributions": [],
+          "status": {},
+          "nibbles": [],
+          "joint": []
+        },
+        "nonfinite": {
+          "samples": 0,
+          "range_distributions": [],
+          "status": {},
+          "nibbles": [],
+          "joint": []
+        }
+      }
+    },
+    {
+      "setup": "005",
+      "original_sha256": "fff9349c4a1a27d2060b14db395b5e37ab4a2cd0a6df5f81afc96ea4249868b3",
+      "enriched_sha256": "595c5d37742779982608fd493cede94bb750ed1735217894ba9ddd818829ca61",
+      "decoded_raw_samples": 169443222,
+      "classes": {
+        "positive": {
+          "samples": 3315,
+          "range_distributions": [
+            {
+              "nibble": 2,
+              "status": "missing",
+              "finite_count": 1840,
+              "minimum_m": 0.0524139404296875,
+              "median_m": 29.9794921875,
+              "maximum_m": 66.0625,
+              "distinct_values": 1775
+            },
+            {
+              "nibble": 4,
+              "status": "missing",
+              "finite_count": 249,
+              "minimum_m": 1.9437255859375,
+              "median_m": 2.592041015625,
+              "maximum_m": 55.6796875,
+              "distinct_values": 237
+            },
+            {
+              "nibble": 4,
+              "status": "valid",
+              "finite_count": 1183,
+              "minimum_m": 1.9437255859375,
+              "median_m": 3.95947265625,
+              "maximum_m": 60.01953125,
+              "distinct_values": 1122
+            },
+            {
+              "nibble": 6,
+              "status": "missing",
+              "finite_count": 42,
+              "minimum_m": 2.583740234375,
+              "median_m": 27.2099609375,
+              "maximum_m": 61.9453125,
+              "distinct_values": 42
+            },
+            {
+              "nibble": 12,
+              "status": "missing",
+              "finite_count": 1,
+              "minimum_m": 4.90625,
+              "median_m": 4.90625,
+              "maximum_m": 4.90625,
+              "distinct_values": 1
+            }
+          ],
+          "status": {
+            "missing": 2132,
+            "valid": 1183
+          },
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 1840,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "valid": 1183,
+              "missing": 249,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "valid": 0,
+              "missing": 42,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 1832,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 1,
+              "valid": 0,
+              "missing": 7,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 2,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 0,
+              "valid": 240,
+              "missing": 54,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 2,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 4,
+              "valid": 0,
+              "missing": 2,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 5,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 6,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 0,
+              "valid": 943,
+              "missing": 180,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 2,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 3,
+              "valid": 0,
+              "missing": 2,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 4,
+              "valid": 0,
+              "missing": 2,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 5,
+              "valid": 0,
+              "missing": 2,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 6,
+              "valid": 0,
+              "missing": 2,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 7,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 15,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": true,
+              "run": 0,
+              "valid": 0,
+              "missing": 27,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "mask": false,
+              "run": 10,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ]
+        },
+        "negative": {
+          "samples": 45,
+          "range_distributions": [
+            {
+              "nibble": 2,
+              "status": "missing",
+              "finite_count": 45,
+              "minimum_m": -0.629150390625,
+              "median_m": -0.2193450927734375,
+              "maximum_m": -0.07135009765625,
+              "distinct_values": 45
+            }
+          ],
+          "status": {
+            "missing": 45
+          },
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 45,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 45,
+              "invalid": 0
+            }
+          ]
+        },
+        "zero": {
+          "samples": 0,
+          "range_distributions": [],
+          "status": {},
+          "nibbles": [],
+          "joint": []
+        },
+        "nonfinite": {
+          "samples": 0,
+          "range_distributions": [],
+          "status": {},
+          "nibbles": [],
+          "joint": []
+        }
+      }
+    },
+    {
+      "setup": "009",
+      "original_sha256": "5554dc5f3fd934ceafabcb00ee014717b31e1be35e93a54295ecb9673f310466",
+      "enriched_sha256": "22c5ddd0b762fd7b2955946f02c115c7f5c650adb0d283aef7482edd8e95f0db",
+      "decoded_raw_samples": 169443222,
+      "classes": {
+        "positive": {
+          "samples": 3314,
+          "range_distributions": [
+            {
+              "nibble": 2,
+              "status": "missing",
+              "finite_count": 1806,
+              "minimum_m": 0.864501953125,
+              "median_m": 30.763671875,
+              "maximum_m": 65.984375,
+              "distinct_values": 1734
+            },
+            {
+              "nibble": 4,
+              "status": "missing",
+              "finite_count": 287,
+              "minimum_m": 1.7432861328125,
+              "median_m": 2.0830078125,
+              "maximum_m": 57.05078125,
+              "distinct_values": 272
+            },
+            {
+              "nibble": 4,
+              "status": "valid",
+              "finite_count": 1198,
+              "minimum_m": 1.766845703125,
+              "median_m": 4.568359375,
+              "maximum_m": 64.71875,
+              "distinct_values": 1151
+            },
+            {
+              "nibble": 6,
+              "status": "missing",
+              "finite_count": 21,
+              "minimum_m": 9.5029296875,
+              "median_m": 30.56640625,
+              "maximum_m": 61.65625,
+              "distinct_values": 21
+            },
+            {
+              "nibble": 12,
+              "status": "missing",
+              "finite_count": 1,
+              "minimum_m": 8.2998046875,
+              "median_m": 8.2998046875,
+              "maximum_m": 8.2998046875,
+              "distinct_values": 1
+            },
+            {
+              "nibble": 13,
+              "status": "missing",
+              "finite_count": 1,
+              "minimum_m": 40.00390625,
+              "median_m": 40.00390625,
+              "maximum_m": 40.00390625,
+              "distinct_values": 1
+            }
+          ],
+          "status": {
+            "missing": 2116,
+            "valid": 1198
+          },
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 1806,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "valid": 1198,
+              "missing": 287,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "valid": 0,
+              "missing": 21,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 13,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 1790,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 1,
+              "valid": 0,
+              "missing": 15,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 2,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 0,
+              "valid": 239,
+              "missing": 61,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 0,
+              "valid": 959,
+              "missing": 224,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 1,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 3,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": true,
+              "run": 0,
+              "valid": 0,
+              "missing": 20,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "mask": false,
+              "run": 8,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 13,
+              "mask": true,
+              "run": 12,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ]
+        },
+        "negative": {
+          "samples": 46,
+          "range_distributions": [
+            {
+              "nibble": 2,
+              "status": "missing",
+              "finite_count": 46,
+              "minimum_m": -0.67071533203125,
+              "median_m": -0.1819000244140625,
+              "maximum_m": -0.0777130126953125,
+              "distinct_values": 46
+            }
+          ],
+          "status": {
+            "missing": 46
+          },
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 46,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 46,
+              "invalid": 0
+            }
+          ]
+        },
+        "zero": {
+          "samples": 0,
+          "range_distributions": [],
+          "status": {},
+          "nibbles": [],
+          "joint": []
+        },
+        "nonfinite": {
+          "samples": 0,
+          "range_distributions": [],
+          "status": {},
+          "nibbles": [],
+          "joint": []
+        }
+      }
+    }
+  ],
+  "decoded_raw_samples": 508329666,
+  "classes": {
+    "positive": {
+      "samples": 9954,
+      "range_distributions": [
+        {
+          "nibble": 2,
+          "status": "missing",
+          "finite_count": 5554,
+          "minimum_m": 0.0524139404296875,
+          "median_m": 30.3388671875,
+          "maximum_m": 66.0625,
+          "distinct_values": 4956
+        },
+        {
+          "nibble": 4,
+          "status": "missing",
+          "finite_count": 810,
+          "minimum_m": 1.7432861328125,
+          "median_m": 2.216064453125,
+          "maximum_m": 57.05078125,
+          "distinct_values": 751
+        },
+        {
+          "nibble": 4,
+          "status": "valid",
+          "finite_count": 3454,
+          "minimum_m": 1.632568359375,
+          "median_m": 4.555419921875,
+          "maximum_m": 64.71875,
+          "distinct_values": 3192
+        },
+        {
+          "nibble": 6,
+          "status": "missing",
+          "finite_count": 130,
+          "minimum_m": 0.255401611328125,
+          "median_m": 24.376953125,
+          "maximum_m": 65.7265625,
+          "distinct_values": 129
+        },
+        {
+          "nibble": 6,
+          "status": "valid",
+          "finite_count": 2,
+          "minimum_m": 38.0390625,
+          "median_m": 43.07421875,
+          "maximum_m": 48.109375,
+          "distinct_values": 2
+        },
+        {
+          "nibble": 12,
+          "status": "missing",
+          "finite_count": 3,
+          "minimum_m": 4.90625,
+          "median_m": 7.62158203125,
+          "maximum_m": 8.2998046875,
+          "distinct_values": 3
+        },
+        {
+          "nibble": 13,
+          "status": "missing",
+          "finite_count": 1,
+          "minimum_m": 40.00390625,
+          "median_m": 40.00390625,
+          "maximum_m": 40.00390625,
+          "distinct_values": 1
+        }
+      ],
+      "status": {
+        "missing": 6498,
+        "valid": 3456
+      },
+      "nibbles": [
+        {
+          "nibble": 2,
+          "valid": 0,
+          "missing": 5554,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "valid": 3454,
+          "missing": 810,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "valid": 2,
+          "missing": 130,
+          "invalid": 0
+        },
+        {
+          "nibble": 12,
+          "valid": 0,
+          "missing": 3,
+          "invalid": 0
+        },
+        {
+          "nibble": 13,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        }
+      ],
+      "joint": [
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 0,
+          "valid": 0,
+          "missing": 5521,
+          "invalid": 0
+        },
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 1,
+          "valid": 0,
+          "missing": 31,
+          "invalid": 0
+        },
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 2,
+          "valid": 0,
+          "missing": 2,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 0,
+          "valid": 691,
+          "missing": 162,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 2,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 4,
+          "valid": 0,
+          "missing": 2,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 5,
+          "valid": 0,
+          "missing": 2,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 6,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 0,
+          "valid": 2762,
+          "missing": 627,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 1,
+          "valid": 1,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 2,
+          "valid": 0,
+          "missing": 2,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 3,
+          "valid": 0,
+          "missing": 4,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 4,
+          "valid": 0,
+          "missing": 2,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 5,
+          "valid": 0,
+          "missing": 2,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 6,
+          "valid": 0,
+          "missing": 3,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 7,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "mask": false,
+          "run": 0,
+          "valid": 0,
+          "missing": 30,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "mask": true,
+          "run": 0,
+          "valid": 1,
+          "missing": 100,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "mask": true,
+          "run": 1,
+          "valid": 1,
+          "missing": 0,
+          "invalid": 0
+        },
+        {
+          "nibble": 12,
+          "mask": false,
+          "run": 8,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 12,
+          "mask": false,
+          "run": 10,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 12,
+          "mask": true,
+          "run": 8,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 13,
+          "mask": true,
+          "run": 12,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        }
+      ]
+    },
+    "negative": {
+      "samples": 126,
+      "range_distributions": [
+        {
+          "nibble": 2,
+          "status": "missing",
+          "finite_count": 126,
+          "minimum_m": -0.67071533203125,
+          "median_m": -0.204010009765625,
+          "maximum_m": -0.07135009765625,
+          "distinct_values": 126
+        }
+      ],
+      "status": {
+        "missing": 126
+      },
+      "nibbles": [
+        {
+          "nibble": 2,
+          "valid": 0,
+          "missing": 126,
+          "invalid": 0
+        }
+      ],
+      "joint": [
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 0,
+          "valid": 0,
+          "missing": 126,
+          "invalid": 0
+        }
+      ]
+    },
+    "zero": {
+      "samples": 0,
+      "range_distributions": [],
+      "status": {},
+      "nibbles": [],
+      "joint": []
+    },
+    "nonfinite": {
+      "samples": 0,
+      "range_distributions": [],
+      "status": {},
+      "nibbles": [],
+      "joint": []
+    }
+  }
+}

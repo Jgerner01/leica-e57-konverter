@@ -1,0 +1,17 @@
+# Zweck: Native Desktopoberfläche. Hardware: Windows-PC. Autor: Codex für Johann Gerner.
+[package]
+name = "rtc360-desktop"
+version.workspace = true
+edition.workspace = true
+[dependencies]
+rtc360-core.workspace = true
+eframe = { version = "=0.37.0", default-features = false, features = ["default_fonts", "wgpu"] }
+rfd = "=0.17.2"
+anyhow = "1"
+serde_json.workspace = true
+sha2 = "0.11"
+ureq = "3"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"

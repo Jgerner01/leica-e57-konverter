@@ -1,0 +1,1341 @@
+{
+  "method": "Feste räumliche Stichprobe; keine Auswahl anhand von Zusatzwerten, E57-Anwesenheit oder Fehlern. Keine Rohdistanzprüfung, daher keine Aussage über Entfernung oder fehlende Echos. Kein Nachweis einer allgemeinen Filterregel.",
+  "setups": [
+    {
+      "setup": "001",
+      "report_sha256": "db71f45425f3f79b36aff2529a9433c87489da52c68c2b1e290021307b3f04b2",
+      "reference_records_read": 53632254,
+      "sample_count": 3360,
+      "nibbles": [
+        {
+          "nibble": 2,
+          "valid": 0,
+          "missing": 1943,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "valid": 1073,
+          "missing": 274,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "valid": 2,
+          "missing": 67,
+          "invalid": 0
+        },
+        {
+          "nibble": 12,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        }
+      ],
+      "joint": [
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 0,
+          "valid": 0,
+          "missing": 1934,
+          "invalid": 0
+        },
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 1,
+          "valid": 0,
+          "missing": 9,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 0,
+          "valid": 212,
+          "missing": 47,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 5,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 0,
+          "valid": 860,
+          "missing": 223,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 1,
+          "valid": 1,
+          "missing": 0,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 2,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 3,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 6,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "mask": false,
+          "run": 0,
+          "valid": 0,
+          "missing": 14,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "mask": true,
+          "run": 0,
+          "valid": 1,
+          "missing": 53,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "mask": true,
+          "run": 1,
+          "valid": 1,
+          "missing": 0,
+          "invalid": 0
+        },
+        {
+          "nibble": 12,
+          "mask": true,
+          "run": 8,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        }
+      ],
+      "hemispheres": {
+        "first": {
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 978,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "valid": 491,
+              "missing": 158,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "valid": 1,
+              "missing": 51,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 973,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 1,
+              "valid": 0,
+              "missing": 5,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 0,
+              "valid": 114,
+              "missing": 33,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 5,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 0,
+              "valid": 377,
+              "missing": 123,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 2,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 10,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": true,
+              "run": 0,
+              "valid": 1,
+              "missing": 41,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "mask": true,
+              "run": 8,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ]
+        },
+        "second": {
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 965,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "valid": 582,
+              "missing": 116,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "valid": 1,
+              "missing": 16,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 961,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 1,
+              "valid": 0,
+              "missing": 4,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 0,
+              "valid": 98,
+              "missing": 14,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 0,
+              "valid": 483,
+              "missing": 100,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 1,
+              "valid": 1,
+              "missing": 0,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 3,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 6,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 4,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": true,
+              "run": 0,
+              "valid": 0,
+              "missing": 12,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": true,
+              "run": 1,
+              "valid": 1,
+              "missing": 0,
+              "invalid": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "setup": "005",
+      "report_sha256": "fff9349c4a1a27d2060b14db395b5e37ab4a2cd0a6df5f81afc96ea4249868b3",
+      "reference_records_read": 60222008,
+      "sample_count": 3360,
+      "nibbles": [
+        {
+          "nibble": 2,
+          "valid": 0,
+          "missing": 1885,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "valid": 1183,
+          "missing": 249,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "valid": 0,
+          "missing": 42,
+          "invalid": 0
+        },
+        {
+          "nibble": 12,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        }
+      ],
+      "joint": [
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 0,
+          "valid": 0,
+          "missing": 1877,
+          "invalid": 0
+        },
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 1,
+          "valid": 0,
+          "missing": 7,
+          "invalid": 0
+        },
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 2,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 0,
+          "valid": 240,
+          "missing": 54,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 2,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 4,
+          "valid": 0,
+          "missing": 2,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 5,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 6,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 0,
+          "valid": 943,
+          "missing": 180,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 2,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 3,
+          "valid": 0,
+          "missing": 2,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 4,
+          "valid": 0,
+          "missing": 2,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 5,
+          "valid": 0,
+          "missing": 2,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 6,
+          "valid": 0,
+          "missing": 2,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 7,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "mask": false,
+          "run": 0,
+          "valid": 0,
+          "missing": 15,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "mask": true,
+          "run": 0,
+          "valid": 0,
+          "missing": 27,
+          "invalid": 0
+        },
+        {
+          "nibble": 12,
+          "mask": false,
+          "run": 10,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        }
+      ],
+      "hemispheres": {
+        "first": {
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 902,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "valid": 659,
+              "missing": 109,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "valid": 0,
+              "missing": 9,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 898,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 1,
+              "valid": 0,
+              "missing": 4,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 0,
+              "valid": 171,
+              "missing": 26,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 2,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 4,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 5,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 6,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 0,
+              "valid": 488,
+              "missing": 71,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 2,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 3,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 4,
+              "valid": 0,
+              "missing": 2,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 5,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 6,
+              "valid": 0,
+              "missing": 2,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 7,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 2,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": true,
+              "run": 0,
+              "valid": 0,
+              "missing": 7,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "mask": false,
+              "run": 10,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ]
+        },
+        "second": {
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 983,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "valid": 524,
+              "missing": 140,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "valid": 0,
+              "missing": 33,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 979,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 1,
+              "valid": 0,
+              "missing": 3,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 2,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 0,
+              "valid": 69,
+              "missing": 28,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 4,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 0,
+              "valid": 455,
+              "missing": 109,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 3,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 5,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 13,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": true,
+              "run": 0,
+              "valid": 0,
+              "missing": 20,
+              "invalid": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "setup": "009",
+      "report_sha256": "5554dc5f3fd934ceafabcb00ee014717b31e1be35e93a54295ecb9673f310466",
+      "reference_records_read": 58440120,
+      "sample_count": 3360,
+      "nibbles": [
+        {
+          "nibble": 2,
+          "valid": 0,
+          "missing": 1852,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "valid": 1198,
+          "missing": 287,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "valid": 0,
+          "missing": 21,
+          "invalid": 0
+        },
+        {
+          "nibble": 12,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 13,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        }
+      ],
+      "joint": [
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 0,
+          "valid": 0,
+          "missing": 1836,
+          "invalid": 0
+        },
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 1,
+          "valid": 0,
+          "missing": 15,
+          "invalid": 0
+        },
+        {
+          "nibble": 2,
+          "mask": false,
+          "run": 2,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": false,
+          "run": 0,
+          "valid": 239,
+          "missing": 61,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 0,
+          "valid": 959,
+          "missing": 224,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 1,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 4,
+          "mask": true,
+          "run": 3,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "mask": false,
+          "run": 0,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 6,
+          "mask": true,
+          "run": 0,
+          "valid": 0,
+          "missing": 20,
+          "invalid": 0
+        },
+        {
+          "nibble": 12,
+          "mask": false,
+          "run": 8,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        },
+        {
+          "nibble": 13,
+          "mask": true,
+          "run": 12,
+          "valid": 0,
+          "missing": 1,
+          "invalid": 0
+        }
+      ],
+      "hemispheres": {
+        "first": {
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 907,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "valid": 606,
+              "missing": 164,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "valid": 0,
+              "missing": 3,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 899,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 1,
+              "valid": 0,
+              "missing": 8,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 0,
+              "valid": 112,
+              "missing": 31,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 0,
+              "valid": 494,
+              "missing": 132,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 3,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": true,
+              "run": 0,
+              "valid": 0,
+              "missing": 3,
+              "invalid": 0
+            }
+          ]
+        },
+        "second": {
+          "nibbles": [
+            {
+              "nibble": 2,
+              "valid": 0,
+              "missing": 945,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "valid": 592,
+              "missing": 123,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "valid": 0,
+              "missing": 18,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 13,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ],
+          "joint": [
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 937,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 1,
+              "valid": 0,
+              "missing": 7,
+              "invalid": 0
+            },
+            {
+              "nibble": 2,
+              "mask": false,
+              "run": 2,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": false,
+              "run": 0,
+              "valid": 127,
+              "missing": 30,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 0,
+              "valid": 465,
+              "missing": 92,
+              "invalid": 0
+            },
+            {
+              "nibble": 4,
+              "mask": true,
+              "run": 1,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": false,
+              "run": 0,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 6,
+              "mask": true,
+              "run": 0,
+              "valid": 0,
+              "missing": 17,
+              "invalid": 0
+            },
+            {
+              "nibble": 12,
+              "mask": false,
+              "run": 8,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            },
+            {
+              "nibble": 13,
+              "mask": true,
+              "run": 12,
+              "valid": 0,
+              "missing": 1,
+              "invalid": 0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "sample_count": 10080,
+  "reference_records_read": 172294382,
+  "combined": {
+    "nibbles": [
+      {
+        "nibble": 2,
+        "valid": 0,
+        "missing": 5680,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "valid": 3454,
+        "missing": 810,
+        "invalid": 0
+      },
+      {
+        "nibble": 6,
+        "valid": 2,
+        "missing": 130,
+        "invalid": 0
+      },
+      {
+        "nibble": 12,
+        "valid": 0,
+        "missing": 3,
+        "invalid": 0
+      },
+      {
+        "nibble": 13,
+        "valid": 0,
+        "missing": 1,
+        "invalid": 0
+      }
+    ],
+    "joint": [
+      {
+        "nibble": 2,
+        "mask": false,
+        "run": 0,
+        "valid": 0,
+        "missing": 5647,
+        "invalid": 0
+      },
+      {
+        "nibble": 2,
+        "mask": false,
+        "run": 1,
+        "valid": 0,
+        "missing": 31,
+        "invalid": 0
+      },
+      {
+        "nibble": 2,
+        "mask": false,
+        "run": 2,
+        "valid": 0,
+        "missing": 2,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": false,
+        "run": 0,
+        "valid": 691,
+        "missing": 162,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": false,
+        "run": 2,
+        "valid": 0,
+        "missing": 1,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": false,
+        "run": 4,
+        "valid": 0,
+        "missing": 2,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": false,
+        "run": 5,
+        "valid": 0,
+        "missing": 2,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": false,
+        "run": 6,
+        "valid": 0,
+        "missing": 1,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": true,
+        "run": 0,
+        "valid": 2762,
+        "missing": 627,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": true,
+        "run": 1,
+        "valid": 1,
+        "missing": 1,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": true,
+        "run": 2,
+        "valid": 0,
+        "missing": 2,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": true,
+        "run": 3,
+        "valid": 0,
+        "missing": 4,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": true,
+        "run": 4,
+        "valid": 0,
+        "missing": 2,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": true,
+        "run": 5,
+        "valid": 0,
+        "missing": 2,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": true,
+        "run": 6,
+        "valid": 0,
+        "missing": 3,
+        "invalid": 0
+      },
+      {
+        "nibble": 4,
+        "mask": true,
+        "run": 7,
+        "valid": 0,
+        "missing": 1,
+        "invalid": 0
+      },
+      {
+        "nibble": 6,
+        "mask": false,
+        "run": 0,
+        "valid": 0,
+        "missing": 30,
+        "invalid": 0
+      },
+      {
+        "nibble": 6,
+        "mask": true,
+        "run": 0,
+        "valid": 1,
+        "missing": 100,
+        "invalid": 0
+      },
+      {
+        "nibble": 6,
+        "mask": true,
+        "run": 1,
+        "valid": 1,
+        "missing": 0,
+        "invalid": 0
+      },
+      {
+        "nibble": 12,
+        "mask": false,
+        "run": 8,
+        "valid": 0,
+        "missing": 1,
+        "invalid": 0
+      },
+      {
+        "nibble": 12,
+        "mask": false,
+        "run": 10,
+        "valid": 0,
+        "missing": 1,
+        "invalid": 0
+      },
+      {
+        "nibble": 12,
+        "mask": true,
+        "run": 8,
+        "valid": 0,
+        "missing": 1,
+        "invalid": 0
+      },
+      {
+        "nibble": 13,
+        "mask": true,
+        "run": 12,
+        "valid": 0,
+        "missing": 1,
+        "invalid": 0
+      }
+    ]
+  }
+}

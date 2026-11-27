@@ -1,0 +1,47 @@
+[
+  {
+    "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 001-1Vnv",
+    "report": "D:\\NextCloud\\johanngerner\\Rust-Programme\\LEICA-E57 Konverter\\docs\\paired-windows\\transfer-setup-001-windows.json",
+    "records_read": 53632254,
+    "windows": 20,
+    "unique_requested_reference_cells": 490,
+    "missing_reference_cells": 131,
+    "invalid_reference_cells": 0,
+    "neighbor_occurrences": 339,
+    "neighbor_occurrences_at_least_10mm": 163,
+    "large_neighbor_occurrences_same_sign": 88,
+    "windows_without_large_neighbors": 0,
+    "windows_with_lower_e57_variation": 19,
+    "median_e57_to_raw_variation_ratio": 0.9029891422370541
+  },
+  {
+    "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 005-JRHd",
+    "report": "D:\\NextCloud\\johanngerner\\Rust-Programme\\LEICA-E57 Konverter\\docs\\paired-windows\\transfer-setup-005-windows.json",
+    "records_read": 60222008,
+    "windows": 20,
+    "unique_requested_reference_cells": 500,
+    "missing_reference_cells": 169,
+    "invalid_reference_cells": 0,
+    "neighbor_occurrences": 311,
+    "neighbor_occurrences_at_least_10mm": 235,
+    "large_neighbor_occurrences_same_sign": 127,
+    "windows_without_large_neighbors": 1,
+    "windows_with_lower_e57_variation": 20,
+    "median_e57_to_raw_variation_ratio": 0.7448060785642494
+  },
+  {
+    "source": "D:\\3D-Scann Blaubeurer Tor\\03.07.2026\\Job 006-akPg\\Setup 009-d7BN",
+    "report": "D:\\NextCloud\\johanngerner\\Rust-Programme\\LEICA-E57 Konverter\\docs\\paired-windows\\transfer-setup-009-windows.json",
+    "records_read": 58440120,
+    "windows": 20,
+    "unique_requested_reference_cells": 490,
+    "missing_reference_cells": 186,
+    "invalid_reference_cells": 0,
+    "neighbor_occurrences": 284,
+    "neighbor_occurrences_at_least_10mm": 120,
+    "large_neighbor_occurrences_same_sign": 72,
+    "windows_without_large_neighbors": 2,
+    "windows_with_lower_e57_variation": 18,
+    "median_e57_to_raw_variation_ratio": 0.9326134659292793
+  }
+]

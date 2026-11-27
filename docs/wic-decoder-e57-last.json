@@ -1,0 +1,19 @@
+﻿{
+    "source":  "D:\\E57-Test\\RTC360Store\\Job 001-HgKx\\Setup 001-zBUd\\20-54b21afc-29ec-4059-853b-ed5aa60bdc0b.scan",
+    "rows":  167,
+    "columns":  16666,
+    "pixel_format":  "Gray32Float",
+    "rust_decoder":  "openreadout-jpegxr 0.4.0",
+    "reference_decoder":  "Windows WIC via WPF WmpBitmapDecoder",
+    "windows_version":  "10.0.22631.0",
+    "comparison":  {
+                       "Samples":  2783222,
+                       "DifferentBitPatterns":  0,
+                       "NonfinitePairs":  0,
+                       "FirstDifference":  -1,
+                       "MaxFiniteAbsoluteDifference":  0
+                   },
+    "rust_sha256":  "f00ce30ac7dd202e5a2982a660624ab35b3a19bcf1a855e37c84ce0026674e2a",
+    "wic_sha256":  "f00ce30ac7dd202e5a2982a660624ab35b3a19bcf1a855e37c84ce0026674e2a",
+    "geometry_verified":  false
+}

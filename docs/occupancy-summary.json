@@ -1,0 +1,3532 @@
+{
+  "method": "5x5-Fenster; Mittelpunkt bei allen Häufigkeiten, Periodenproben und Abständen ausgeschlossen. Periodenprobe ausschließlich jede zweite Zeile/Spalte oder Schachbrett, jeweils beide Phasen. Abstand nur innerhalb Fenster zwischen vorhandenen Nachbarn, daher durch Fensterrand begrenzt. Keine globale Punktdichte oder allgemeine Periodizitätsaussage.",
+  "setups": [
+    {
+      "setup": "001",
+      "selection_sha256": "95ac4f89a9dc7d0ceeb64da3a8c1f14ed8756bf7e4807af702b14c54fb8d6c28",
+      "windows_sha256": "99166457091934b1ce702a9998067f1ce78d704415119cfb2550c462a5033979",
+      "same_slice_pairs": 17,
+      "max_relative_range_difference": 0.048678563361192584,
+      "reference": {
+        "invalid_cells": 0,
+        "method": "Vollständige E57-Lesung; direkte Rohdatenorientierung, keine Verschiebung/Interpolation. Mittelpunkte gegen Auswahl bestätigt. XYZ scannerlokal ohne Pose; keine Rohdatenänderung.",
+        "missing_cells": 498,
+        "reference_records_read": 53632254,
+        "unique_requested_cells": 1000
+      },
+      "groups": {
+        "missing": {
+          "windows": 20,
+          "valid_neighbor_occurrences": 226,
+          "missing_neighbor_occurrences": 254,
+          "median_valid_neighbors": 11.0,
+          "perfect_alternating_windows": 0,
+          "median_best_alternating_mismatches": 9.0,
+          "median_of_window_nearest_neighbor_m": 0.0010000000000000009
+        },
+        "control": {
+          "windows": 20,
+          "valid_neighbor_occurrences": 256,
+          "missing_neighbor_occurrences": 224,
+          "median_valid_neighbors": 12.5,
+          "perfect_alternating_windows": 0,
+          "median_best_alternating_mismatches": 9.0,
+          "median_of_window_nearest_neighbor_m": 0.000999999999999987
+        }
+      },
+      "coordinate_grid_probe": {
+        "point_occurrences_including_centers": 502,
+        "anchor_xyz_m": [
+          -2.5188,
+          -0.05532,
+          -2.62439
+        ],
+        "step_m": 0.001,
+        "tolerance_m": 1.1e-05,
+        "within_tolerance": 502,
+        "maximum_residual_m": 8.881784197001252e-16,
+        "windows_with_duplicate_valid_xyz": 0
+      },
+      "window_metrics": [
+        {
+          "pair_index": 0,
+          "group": "missing",
+          "valid_neighbors": 15,
+          "missing_neighbors": 9,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 7
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0014142135623729393,
+          "mask": [
+            "#.###",
+            ".#.#.",
+            ".#.##",
+            ".####",
+            "..#.#"
+          ]
+        },
+        {
+          "pair_index": 0,
+          "group": "control",
+          "valid_neighbors": 19,
+          "missing_neighbors": 5,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999999731,
+          "mask": [
+            "##.#.",
+            "#####",
+            "#####",
+            "#####",
+            "#.#.."
+          ]
+        },
+        {
+          "pair_index": 1,
+          "group": "missing",
+          "valid_neighbors": 11,
+          "missing_neighbors": 13,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#####",
+            ".#...",
+            ".....",
+            "#.###",
+            ".#..."
+          ]
+        },
+        {
+          "pair_index": 1,
+          "group": "control",
+          "valid_neighbors": 11,
+          "missing_neighbors": 13,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.001000000000000112,
+          "mask": [
+            "#...#",
+            "##...",
+            ".##..",
+            "#.###",
+            "#..#."
+          ]
+        },
+        {
+          "pair_index": 2,
+          "group": "missing",
+          "valid_neighbors": 0,
+          "missing_neighbors": 24,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": null,
+          "mask": [
+            ".....",
+            ".....",
+            ".....",
+            ".....",
+            "....."
+          ]
+        },
+        {
+          "pair_index": 2,
+          "group": "control",
+          "valid_neighbors": 11,
+          "missing_neighbors": 13,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "..##.",
+            "#.#..",
+            "#.#..",
+            ".#.##",
+            "##..#"
+          ]
+        },
+        {
+          "pair_index": 3,
+          "group": "missing",
+          "valid_neighbors": 10,
+          "missing_neighbors": 14,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 6
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 8
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "....#",
+            "####.",
+            ".....",
+            "#.#.#",
+            ".#.#."
+          ]
+        },
+        {
+          "pair_index": 3,
+          "group": "control",
+          "valid_neighbors": 17,
+          "missing_neighbors": 7,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#..##",
+            "#.###",
+            "#####",
+            "#..#.",
+            "###.#"
+          ]
+        },
+        {
+          "pair_index": 4,
+          "group": "missing",
+          "valid_neighbors": 18,
+          "missing_neighbors": 6,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 6
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#.###",
+            "#####",
+            "...##",
+            "#.#.#",
+            "###.#"
+          ]
+        },
+        {
+          "pair_index": 4,
+          "group": "control",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 8
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "####.",
+            "#..##",
+            "#####",
+            "#.#..",
+            ".#.##"
+          ]
+        },
+        {
+          "pair_index": 5,
+          "group": "missing",
+          "valid_neighbors": 9,
+          "missing_neighbors": 15,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".#..#",
+            "#..##",
+            ".#...",
+            ".....",
+            "##..#"
+          ]
+        },
+        {
+          "pair_index": 5,
+          "group": "control",
+          "valid_neighbors": 20,
+          "missing_neighbors": 4,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#.###",
+            "#.###",
+            "#####",
+            "#..##",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 6,
+          "group": "missing",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "...#.",
+            ".##.#",
+            "#...#",
+            "..###",
+            "###.."
+          ]
+        },
+        {
+          "pair_index": 6,
+          "group": "control",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".#.#.",
+            ".#.##",
+            "#####",
+            ".#...",
+            "#...#"
+          ]
+        },
+        {
+          "pair_index": 7,
+          "group": "missing",
+          "valid_neighbors": 21,
+          "missing_neighbors": 3,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#.###",
+            "#####",
+            "##.#.",
+            "#####",
+            ".####"
+          ]
+        },
+        {
+          "pair_index": 7,
+          "group": "control",
+          "valid_neighbors": 19,
+          "missing_neighbors": 5,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#####",
+            ".#.##",
+            "#####",
+            "####.",
+            "##..#"
+          ]
+        },
+        {
+          "pair_index": 8,
+          "group": "missing",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".####",
+            ".....",
+            ".#.##",
+            "####.",
+            ".#..."
+          ]
+        },
+        {
+          "pair_index": 8,
+          "group": "control",
+          "valid_neighbors": 7,
+          "missing_neighbors": 17,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "....#",
+            "..#..",
+            ".##..",
+            "...#.",
+            "##.#."
+          ]
+        },
+        {
+          "pair_index": 9,
+          "group": "missing",
+          "valid_neighbors": 9,
+          "missing_neighbors": 15,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 7
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "###..",
+            "####.",
+            ".....",
+            "##...",
+            "....."
+          ]
+        },
+        {
+          "pair_index": 9,
+          "group": "control",
+          "valid_neighbors": 8,
+          "missing_neighbors": 16,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 8
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".....",
+            "#..#.",
+            "#.#.#",
+            "##.#.",
+            "....#"
+          ]
+        },
+        {
+          "pair_index": 10,
+          "group": "missing",
+          "valid_neighbors": 18,
+          "missing_neighbors": 6,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#####",
+            "#..#.",
+            ".#.##",
+            "###.#",
+            "##.##"
+          ]
+        },
+        {
+          "pair_index": 10,
+          "group": "control",
+          "valid_neighbors": 13,
+          "missing_neighbors": 11,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "####.",
+            ".##..",
+            ".####",
+            "#...#",
+            "#...#"
+          ]
+        },
+        {
+          "pair_index": 11,
+          "group": "missing",
+          "valid_neighbors": 7,
+          "missing_neighbors": 17,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 7
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".....",
+            "#.#.#",
+            ".#.#.",
+            ".....",
+            ".##.."
+          ]
+        },
+        {
+          "pair_index": 11,
+          "group": "control",
+          "valid_neighbors": 8,
+          "missing_neighbors": 16,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#...#",
+            ".#...",
+            "#.##.",
+            "#..##",
+            "....."
+          ]
+        },
+        {
+          "pair_index": 12,
+          "group": "missing",
+          "valid_neighbors": 7,
+          "missing_neighbors": 17,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".#...",
+            "##...",
+            "....#",
+            "#....",
+            ".#.#."
+          ]
+        },
+        {
+          "pair_index": 12,
+          "group": "control",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 6
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999999454,
+          "mask": [
+            "#.#.#",
+            ".###.",
+            "#.##.",
+            ".###.",
+            "..#.."
+          ]
+        },
+        {
+          "pair_index": 13,
+          "group": "missing",
+          "valid_neighbors": 14,
+          "missing_neighbors": 10,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.001000000000000112,
+          "mask": [
+            "#..##",
+            ".##.#",
+            ".#.##",
+            "..###",
+            "##..."
+          ]
+        },
+        {
+          "pair_index": 13,
+          "group": "control",
+          "valid_neighbors": 15,
+          "missing_neighbors": 9,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 7
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 7
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#.#.#",
+            "..###",
+            "#.#.#",
+            "####.",
+            ".##.#"
+          ]
+        },
+        {
+          "pair_index": 14,
+          "group": "missing",
+          "valid_neighbors": 11,
+          "missing_neighbors": 13,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".##..",
+            ".#.#.",
+            "##.##",
+            "#...#",
+            "..#.."
+          ]
+        },
+        {
+          "pair_index": 14,
+          "group": "control",
+          "valid_neighbors": 10,
+          "missing_neighbors": 14,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "..#..",
+            ".#.##",
+            ".###.",
+            "..###",
+            ".#..."
+          ]
+        },
+        {
+          "pair_index": 15,
+          "group": "missing",
+          "valid_neighbors": 8,
+          "missing_neighbors": 16,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "...#.",
+            ".#..#",
+            ".#..#",
+            "#.#..",
+            "#...."
+          ]
+        },
+        {
+          "pair_index": 15,
+          "group": "control",
+          "valid_neighbors": 8,
+          "missing_neighbors": 16,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".##..",
+            "#...#",
+            "####.",
+            ".....",
+            "#...."
+          ]
+        },
+        {
+          "pair_index": 16,
+          "group": "missing",
+          "valid_neighbors": 11,
+          "missing_neighbors": 13,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "...#.",
+            "###..",
+            "....#",
+            ".#...",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 16,
+          "group": "control",
+          "valid_neighbors": 7,
+          "missing_neighbors": 17,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 7
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".....",
+            ".#..#",
+            "..##.",
+            ".#..#",
+            ".#.#."
+          ]
+        },
+        {
+          "pair_index": 17,
+          "group": "missing",
+          "valid_neighbors": 14,
+          "missing_neighbors": 10,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 8
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "###.#",
+            ".#...",
+            "##..#",
+            ".##.#",
+            ".##.#"
+          ]
+        },
+        {
+          "pair_index": 17,
+          "group": "control",
+          "valid_neighbors": 13,
+          "missing_neighbors": 11,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 7
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "##...",
+            ".###.",
+            "..#.#",
+            "#####",
+            "#..#."
+          ]
+        },
+        {
+          "pair_index": 18,
+          "group": "missing",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "...#.",
+            "##.#.",
+            ".#...",
+            "####.",
+            "..###"
+          ]
+        },
+        {
+          "pair_index": 18,
+          "group": "control",
+          "valid_neighbors": 14,
+          "missing_neighbors": 10,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#.#..",
+            "##.##",
+            "###.#",
+            "...##",
+            ".###."
+          ]
+        },
+        {
+          "pair_index": 19,
+          "group": "missing",
+          "valid_neighbors": 7,
+          "missing_neighbors": 17,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.001000000000000112,
+          "mask": [
+            "..#.#",
+            "##...",
+            "#....",
+            ".#...",
+            "...#."
+          ]
+        },
+        {
+          "pair_index": 19,
+          "group": "control",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "..###",
+            "#.###",
+            ".####",
+            "##...",
+            "###.#"
+          ]
+        }
+      ]
+    },
+    {
+      "setup": "005",
+      "selection_sha256": "18dc5a13d965bd7735a58b11d49862d20c4208eeda1328ea12803aa4c1b36024",
+      "windows_sha256": "ed06a10b9d8bf341d88bd911829db08a8a9cedd5d05235dc40859a4bac166a7b",
+      "same_slice_pairs": 20,
+      "max_relative_range_difference": 0.02552316438853275,
+      "reference": {
+        "invalid_cells": 0,
+        "method": "Vollständige E57-Lesung; direkte Rohdatenorientierung, keine Verschiebung/Interpolation. Mittelpunkte gegen Auswahl bestätigt. XYZ scannerlokal ohne Pose; keine Rohdatenänderung.",
+        "missing_cells": 341,
+        "reference_records_read": 60222008,
+        "unique_requested_cells": 1000
+      },
+      "groups": {
+        "missing": {
+          "windows": 20,
+          "valid_neighbor_occurrences": 329,
+          "missing_neighbor_occurrences": 151,
+          "median_valid_neighbors": 16.5,
+          "perfect_alternating_windows": 0,
+          "median_best_alternating_mismatches": 8.5,
+          "median_of_window_nearest_neighbor_m": 0.0009999999999998899
+        },
+        "control": {
+          "windows": 20,
+          "valid_neighbor_occurrences": 310,
+          "missing_neighbor_occurrences": 170,
+          "median_valid_neighbors": 15.5,
+          "perfect_alternating_windows": 0,
+          "median_best_alternating_mismatches": 9.0,
+          "median_of_window_nearest_neighbor_m": 0.0009999999999998899
+        }
+      },
+      "coordinate_grid_probe": {
+        "point_occurrences_including_centers": 659,
+        "anchor_xyz_m": [
+          -1.07329,
+          0.34025000000000005,
+          -1.6119700000000001
+        ],
+        "step_m": 0.001,
+        "tolerance_m": 1.1e-05,
+        "within_tolerance": 659,
+        "maximum_residual_m": 1.0000000000065512e-05,
+        "windows_with_duplicate_valid_xyz": 0
+      },
+      "window_metrics": [
+        {
+          "pair_index": 0,
+          "group": "missing",
+          "valid_neighbors": 14,
+          "missing_neighbors": 10,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#....",
+            ".####",
+            "##..#",
+            "....#",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 0,
+          "group": "control",
+          "valid_neighbors": 7,
+          "missing_neighbors": 17,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 7
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".#.#.",
+            "....#",
+            "..##.",
+            "....#",
+            "##..."
+          ]
+        },
+        {
+          "pair_index": 1,
+          "group": "missing",
+          "valid_neighbors": 18,
+          "missing_neighbors": 6,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 8
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#.###",
+            "##.#.",
+            ".#..#",
+            "#####",
+            "###.#"
+          ]
+        },
+        {
+          "pair_index": 1,
+          "group": "control",
+          "valid_neighbors": 15,
+          "missing_neighbors": 9,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "##...",
+            "##.#.",
+            ".####",
+            "#.#.#",
+            ".####"
+          ]
+        },
+        {
+          "pair_index": 2,
+          "group": "missing",
+          "valid_neighbors": 17,
+          "missing_neighbors": 7,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".#.#.",
+            "####.",
+            "##.##",
+            "..###",
+            ".####"
+          ]
+        },
+        {
+          "pair_index": 2,
+          "group": "control",
+          "valid_neighbors": 19,
+          "missing_neighbors": 5,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999999992,
+          "mask": [
+            ".####",
+            "###.#",
+            "#####",
+            "..###",
+            "####."
+          ]
+        },
+        {
+          "pair_index": 3,
+          "group": "missing",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 8
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".####",
+            ".#.#.",
+            "...##",
+            "#####",
+            "#.#.#"
+          ]
+        },
+        {
+          "pair_index": 3,
+          "group": "control",
+          "valid_neighbors": 15,
+          "missing_neighbors": 9,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 7
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".#.##",
+            "#####",
+            "#.#..",
+            ".####",
+            "##..."
+          ]
+        },
+        {
+          "pair_index": 4,
+          "group": "missing",
+          "valid_neighbors": 21,
+          "missing_neighbors": 3,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 7
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#####",
+            ".##..",
+            "##.##",
+            "#####",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 4,
+          "group": "control",
+          "valid_neighbors": 22,
+          "missing_neighbors": 2,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#####",
+            "#####",
+            "..###",
+            "#####",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 5,
+          "group": "missing",
+          "valid_neighbors": 13,
+          "missing_neighbors": 11,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 7
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 7
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#..##",
+            ".#.#.",
+            "##.##",
+            "...#.",
+            "..###"
+          ]
+        },
+        {
+          "pair_index": 5,
+          "group": "control",
+          "valid_neighbors": 19,
+          "missing_neighbors": 5,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 7
+            }
+          ],
+          "median_nearest_neighbor_m": 0.001000000000000112,
+          "mask": [
+            "##.##",
+            "#####",
+            ".####",
+            "#.#.#",
+            "####."
+          ]
+        },
+        {
+          "pair_index": 6,
+          "group": "missing",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "####.",
+            "##.#.",
+            ".#..#",
+            "#####",
+            "#.#.."
+          ]
+        },
+        {
+          "pair_index": 6,
+          "group": "control",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 6
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#.###",
+            ".###.",
+            "#.#.#",
+            ".#.##",
+            "##.##"
+          ]
+        },
+        {
+          "pair_index": 7,
+          "group": "missing",
+          "valid_neighbors": 23,
+          "missing_neighbors": 1,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.001000000000000112,
+          "mask": [
+            "#####",
+            "#####",
+            "#..##",
+            "#####",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 7,
+          "group": "control",
+          "valid_neighbors": 23,
+          "missing_neighbors": 1,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#####",
+            "#####",
+            "#####",
+            "####.",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 8,
+          "group": "missing",
+          "valid_neighbors": 20,
+          "missing_neighbors": 4,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 6
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#####",
+            "#..##",
+            "##.##",
+            "##..#",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 8,
+          "group": "control",
+          "valid_neighbors": 18,
+          "missing_neighbors": 6,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#####",
+            "#####",
+            "..###",
+            "....#",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 9,
+          "group": "missing",
+          "valid_neighbors": 15,
+          "missing_neighbors": 9,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".####",
+            "##.##",
+            ".#...",
+            "..###",
+            "##..#"
+          ]
+        },
+        {
+          "pair_index": 9,
+          "group": "control",
+          "valid_neighbors": 13,
+          "missing_neighbors": 11,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#...#",
+            "####.",
+            "..#..",
+            "..##.",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 10,
+          "group": "missing",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#.##.",
+            "##.#.",
+            ".#.##",
+            "##.##",
+            ".###."
+          ]
+        },
+        {
+          "pair_index": 10,
+          "group": "control",
+          "valid_neighbors": 14,
+          "missing_neighbors": 10,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999999454,
+          "mask": [
+            "#.##.",
+            "#....",
+            "#####",
+            "##.##",
+            "...##"
+          ]
+        },
+        {
+          "pair_index": 11,
+          "group": "missing",
+          "valid_neighbors": 11,
+          "missing_neighbors": 13,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#.##.",
+            "..#.#",
+            ".#...",
+            "..##.",
+            "#.##."
+          ]
+        },
+        {
+          "pair_index": 11,
+          "group": "control",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "##.#.",
+            "....#",
+            ".##..",
+            "##.#.",
+            "##.##"
+          ]
+        },
+        {
+          "pair_index": 12,
+          "group": "missing",
+          "valid_neighbors": 10,
+          "missing_neighbors": 14,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 6
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "..#.#",
+            ".#...",
+            "#...#",
+            ".##..",
+            "###.."
+          ]
+        },
+        {
+          "pair_index": 12,
+          "group": "control",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "..##.",
+            "..###",
+            ".####",
+            "....#",
+            "#..##"
+          ]
+        },
+        {
+          "pair_index": 13,
+          "group": "missing",
+          "valid_neighbors": 14,
+          "missing_neighbors": 10,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 8
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#.###",
+            "..##.",
+            "##.#.",
+            ".#.#.",
+            "#..##"
+          ]
+        },
+        {
+          "pair_index": 13,
+          "group": "control",
+          "valid_neighbors": 18,
+          "missing_neighbors": 6,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "###.#",
+            "#.###",
+            "#####",
+            "#..#.",
+            "####."
+          ]
+        },
+        {
+          "pair_index": 14,
+          "group": "missing",
+          "valid_neighbors": 20,
+          "missing_neighbors": 4,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".#.##",
+            "#####",
+            "##.##",
+            "..###",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 14,
+          "group": "control",
+          "valid_neighbors": 20,
+          "missing_neighbors": 4,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "###.#",
+            "#.###",
+            "#####",
+            "###..",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 15,
+          "group": "missing",
+          "valid_neighbors": 21,
+          "missing_neighbors": 3,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.001000000000000112,
+          "mask": [
+            "##.##",
+            "####.",
+            "##.##",
+            "#####",
+            ".####"
+          ]
+        },
+        {
+          "pair_index": 15,
+          "group": "control",
+          "valid_neighbors": 22,
+          "missing_neighbors": 2,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "####.",
+            "####.",
+            "#####",
+            "#####",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 16,
+          "group": "missing",
+          "valid_neighbors": 20,
+          "missing_neighbors": 4,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 8
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#.###",
+            ".####",
+            "##..#",
+            "#####",
+            "###.#"
+          ]
+        },
+        {
+          "pair_index": 16,
+          "group": "control",
+          "valid_neighbors": 9,
+          "missing_neighbors": 15,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".##..",
+            "#...#",
+            ".####",
+            ".#...",
+            "....#"
+          ]
+        },
+        {
+          "pair_index": 17,
+          "group": "missing",
+          "valid_neighbors": 18,
+          "missing_neighbors": 6,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".####",
+            "###..",
+            "#..##",
+            ".####",
+            ".####"
+          ]
+        },
+        {
+          "pair_index": 17,
+          "group": "control",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".####",
+            "###..",
+            "..##.",
+            ".##..",
+            "...##"
+          ]
+        },
+        {
+          "pair_index": 18,
+          "group": "missing",
+          "valid_neighbors": 18,
+          "missing_neighbors": 6,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".#.##",
+            "#.###",
+            "#..##",
+            "####.",
+            ".####"
+          ]
+        },
+        {
+          "pair_index": 18,
+          "group": "control",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "##.##",
+            "##...",
+            "#####",
+            ".####",
+            ".##.."
+          ]
+        },
+        {
+          "pair_index": 19,
+          "group": "missing",
+          "valid_neighbors": 8,
+          "missing_neighbors": 16,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 8
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#.#.#",
+            "..#..",
+            "...#.",
+            ".#...",
+            "..#.#"
+          ]
+        },
+        {
+          "pair_index": 19,
+          "group": "control",
+          "valid_neighbors": 8,
+          "missing_neighbors": 16,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000564,
+          "mask": [
+            "...#.",
+            "##...",
+            "..#.#",
+            ".#...",
+            ".###."
+          ]
+        }
+      ]
+    },
+    {
+      "setup": "009",
+      "selection_sha256": "f4f2f4f847026f181b997aedb0fe0fa24a916de48b3657e0ad6f7b49399eabba",
+      "windows_sha256": "4dd8f1a92a852ff2371be621806dbd387a9eae2d286b6d833a178bceb319c329",
+      "same_slice_pairs": 20,
+      "max_relative_range_difference": 0.028928199791883435,
+      "reference": {
+        "invalid_cells": 0,
+        "method": "Vollständige E57-Lesung; direkte Rohdatenorientierung, keine Verschiebung/Interpolation. Mittelpunkte gegen Auswahl bestätigt. XYZ scannerlokal ohne Pose; keine Rohdatenänderung.",
+        "missing_cells": 494,
+        "reference_records_read": 58440120,
+        "unique_requested_cells": 1000
+      },
+      "groups": {
+        "missing": {
+          "windows": 20,
+          "valid_neighbor_occurrences": 237,
+          "missing_neighbor_occurrences": 243,
+          "median_valid_neighbors": 12.5,
+          "perfect_alternating_windows": 0,
+          "median_best_alternating_mismatches": 9.0,
+          "median_of_window_nearest_neighbor_m": 0.000999999999999994
+        },
+        "control": {
+          "windows": 20,
+          "valid_neighbor_occurrences": 249,
+          "missing_neighbor_occurrences": 231,
+          "median_valid_neighbors": 13.5,
+          "perfect_alternating_windows": 0,
+          "median_best_alternating_mismatches": 9.0,
+          "median_of_window_nearest_neighbor_m": 0.0010000000000000009
+        }
+      },
+      "coordinate_grid_probe": {
+        "point_occurrences_including_centers": 506,
+        "anchor_xyz_m": [
+          1.01658,
+          -0.39304000000000006,
+          -1.55607
+        ],
+        "step_m": 0.001,
+        "tolerance_m": 1.1e-05,
+        "within_tolerance": 506,
+        "maximum_residual_m": 4.440892098500626e-16,
+        "windows_with_duplicate_valid_xyz": 0
+      },
+      "window_metrics": [
+        {
+          "pair_index": 0,
+          "group": "missing",
+          "valid_neighbors": 10,
+          "missing_neighbors": 14,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 6
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".....",
+            "##.##",
+            ".#..#",
+            "#..##",
+            "..#.."
+          ]
+        },
+        {
+          "pair_index": 0,
+          "group": "control",
+          "valid_neighbors": 5,
+          "missing_neighbors": 19,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.001000000000000112,
+          "mask": [
+            "##...",
+            ".##..",
+            "..#..",
+            "...#.",
+            "....."
+          ]
+        },
+        {
+          "pair_index": 1,
+          "group": "missing",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#.##.",
+            ".####",
+            "##.#.",
+            "....#",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 1,
+          "group": "control",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "##...",
+            "#####",
+            "#.##.",
+            "#...#",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 2,
+          "group": "missing",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".#.##",
+            ".#.#.",
+            ".#..#",
+            ".##.#",
+            "#...#"
+          ]
+        },
+        {
+          "pair_index": 2,
+          "group": "control",
+          "valid_neighbors": 8,
+          "missing_neighbors": 16,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".....",
+            "..#.#",
+            "###.#",
+            ".#.#.",
+            "...#."
+          ]
+        },
+        {
+          "pair_index": 3,
+          "group": "missing",
+          "valid_neighbors": 9,
+          "missing_neighbors": 15,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.000999999999999987,
+          "mask": [
+            "...#.",
+            "..##.",
+            "....#",
+            ".##.#",
+            "#.#.."
+          ]
+        },
+        {
+          "pair_index": 3,
+          "group": "control",
+          "valid_neighbors": 7,
+          "missing_neighbors": 17,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 7
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "....#",
+            "...#.",
+            "..#.#",
+            "#..#.",
+            "..#.#"
+          ]
+        },
+        {
+          "pair_index": 4,
+          "group": "missing",
+          "valid_neighbors": 13,
+          "missing_neighbors": 11,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "##..#",
+            ".#..#",
+            ".#.#.",
+            "#.###",
+            "..##."
+          ]
+        },
+        {
+          "pair_index": 4,
+          "group": "control",
+          "valid_neighbors": 7,
+          "missing_neighbors": 17,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".....",
+            "..#.#",
+            "#.#.#",
+            ".#...",
+            ".#..#"
+          ]
+        },
+        {
+          "pair_index": 5,
+          "group": "missing",
+          "valid_neighbors": 8,
+          "missing_neighbors": 16,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 8
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".#..#",
+            "..#.#",
+            ".#...",
+            "..#..",
+            "#..#."
+          ]
+        },
+        {
+          "pair_index": 5,
+          "group": "control",
+          "valid_neighbors": 14,
+          "missing_neighbors": 10,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 8
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "###.#",
+            ".#.#.",
+            "#.#..",
+            "#..##",
+            ".####"
+          ]
+        },
+        {
+          "pair_index": 6,
+          "group": "missing",
+          "valid_neighbors": 11,
+          "missing_neighbors": 13,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "##..#",
+            "##...",
+            "...##",
+            "#...#",
+            ".#..#"
+          ]
+        },
+        {
+          "pair_index": 6,
+          "group": "control",
+          "valid_neighbors": 8,
+          "missing_neighbors": 16,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "..#.#",
+            "...##",
+            "#.##.",
+            ".....",
+            ".##.."
+          ]
+        },
+        {
+          "pair_index": 7,
+          "group": "missing",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#####",
+            ".#.#.",
+            ".#.##",
+            "###..",
+            ".#.##"
+          ]
+        },
+        {
+          "pair_index": 7,
+          "group": "control",
+          "valid_neighbors": 15,
+          "missing_neighbors": 9,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.001000000000000112,
+          "mask": [
+            ".#.#.",
+            "#..##",
+            "#.###",
+            "####.",
+            ".##.#"
+          ]
+        },
+        {
+          "pair_index": 8,
+          "group": "missing",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "...##",
+            "###.#",
+            ".#.#.",
+            ".#..#",
+            "#.#.."
+          ]
+        },
+        {
+          "pair_index": 8,
+          "group": "control",
+          "valid_neighbors": 14,
+          "missing_neighbors": 10,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "..###",
+            "#....",
+            "###.#",
+            "#####",
+            "#...#"
+          ]
+        },
+        {
+          "pair_index": 9,
+          "group": "missing",
+          "valid_neighbors": 17,
+          "missing_neighbors": 7,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "##.#.",
+            "###.#",
+            "##.##",
+            "..#.#",
+            "###.#"
+          ]
+        },
+        {
+          "pair_index": 9,
+          "group": "control",
+          "valid_neighbors": 19,
+          "missing_neighbors": 5,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "..##.",
+            "###.#",
+            "#####",
+            "#####",
+            ".####"
+          ]
+        },
+        {
+          "pair_index": 10,
+          "group": "missing",
+          "valid_neighbors": 13,
+          "missing_neighbors": 11,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "####.",
+            "#..#.",
+            ".#.#.",
+            "##..#",
+            "...##"
+          ]
+        },
+        {
+          "pair_index": 10,
+          "group": "control",
+          "valid_neighbors": 15,
+          "missing_neighbors": 9,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.001000000000000112,
+          "mask": [
+            ".##..",
+            "####.",
+            "#.##.",
+            "#.###",
+            "##.#."
+          ]
+        },
+        {
+          "pair_index": 11,
+          "group": "missing",
+          "valid_neighbors": 10,
+          "missing_neighbors": 14,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 6
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "##...",
+            "....#",
+            "##.##",
+            ".....",
+            "..###"
+          ]
+        },
+        {
+          "pair_index": 11,
+          "group": "control",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "####.",
+            "#.#..",
+            "..###",
+            ".#..#",
+            "#...#"
+          ]
+        },
+        {
+          "pair_index": 12,
+          "group": "missing",
+          "valid_neighbors": 17,
+          "missing_neighbors": 7,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#.#..",
+            "#####",
+            "##.#.",
+            "##.##",
+            "##.#."
+          ]
+        },
+        {
+          "pair_index": 12,
+          "group": "control",
+          "valid_neighbors": 17,
+          "missing_neighbors": 7,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 7
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "####.",
+            ".#.#.",
+            "#.###",
+            "###..",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 13,
+          "group": "missing",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#####",
+            "..###",
+            "#..##",
+            ".##..",
+            ".###."
+          ]
+        },
+        {
+          "pair_index": 13,
+          "group": "control",
+          "valid_neighbors": 19,
+          "missing_neighbors": 5,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "##.##",
+            "##.##",
+            "#.###",
+            "#####",
+            "#..##"
+          ]
+        },
+        {
+          "pair_index": 14,
+          "group": "missing",
+          "valid_neighbors": 6,
+          "missing_neighbors": 18,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "#....",
+            "##...",
+            "##...",
+            ".....",
+            "#...."
+          ]
+        },
+        {
+          "pair_index": 14,
+          "group": "control",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999999454,
+          "mask": [
+            "#.###",
+            "#.##.",
+            "###.#",
+            "#.##.",
+            "..###"
+          ]
+        },
+        {
+          "pair_index": 15,
+          "group": "missing",
+          "valid_neighbors": 19,
+          "missing_neighbors": 5,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "###.#",
+            ".####",
+            "##.#.",
+            "##.#.",
+            "#####"
+          ]
+        },
+        {
+          "pair_index": 15,
+          "group": "control",
+          "valid_neighbors": 13,
+          "missing_neighbors": 11,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 9
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".#..#",
+            "####.",
+            "#.#..",
+            ".###.",
+            ".##.#"
+          ]
+        },
+        {
+          "pair_index": 16,
+          "group": "missing",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            ".##..",
+            "###.#",
+            "##.##",
+            ".##.#",
+            "..###"
+          ]
+        },
+        {
+          "pair_index": 16,
+          "group": "control",
+          "valid_neighbors": 12,
+          "missing_neighbors": 12,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 10
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            "....#",
+            "##.##",
+            "..###",
+            "#...#",
+            "#.#.#"
+          ]
+        },
+        {
+          "pair_index": 17,
+          "group": "missing",
+          "valid_neighbors": 0,
+          "missing_neighbors": 24,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 10
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": null,
+          "mask": [
+            ".....",
+            ".....",
+            ".....",
+            ".....",
+            "....."
+          ]
+        },
+        {
+          "pair_index": 17,
+          "group": "control",
+          "valid_neighbors": 16,
+          "missing_neighbors": 8,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 12
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 8
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 12
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#.##.",
+            "#.###",
+            "#.#.#",
+            ".##.#",
+            ".####"
+          ]
+        },
+        {
+          "pair_index": 18,
+          "group": "missing",
+          "valid_neighbors": 15,
+          "missing_neighbors": 9,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0009999999999998899,
+          "mask": [
+            "#..#.",
+            "####.",
+            "...##",
+            "#.##.",
+            "#.###"
+          ]
+        },
+        {
+          "pair_index": 18,
+          "group": "control",
+          "valid_neighbors": 13,
+          "missing_neighbors": 11,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0010000000000000009,
+          "mask": [
+            ".#..#",
+            "#..#.",
+            "#.##.",
+            "##.##",
+            "###.."
+          ]
+        },
+        {
+          "pair_index": 19,
+          "group": "missing",
+          "valid_neighbors": 1,
+          "missing_neighbors": 23,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 9
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": null,
+          "mask": [
+            ".....",
+            "....#",
+            ".....",
+            ".....",
+            "....."
+          ]
+        },
+        {
+          "pair_index": 19,
+          "group": "control",
+          "valid_neighbors": 3,
+          "missing_neighbors": 21,
+          "patterns": [
+            {
+              "pattern": "rows",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "columns",
+              "mismatches_excluding_center": 11
+            },
+            {
+              "pattern": "checkerboard",
+              "mismatches_excluding_center": 11
+            }
+          ],
+          "median_nearest_neighbor_m": 0.0014142135623730963,
+          "mask": [
+            ".....",
+            "#....",
+            "..#..",
+            ".....",
+            ".#..#"
+          ]
+        }
+      ]
+    }
+  ],
+  "combined": {
+    "missing": {
+      "windows": 60,
+      "valid_neighbor_occurrences": 792,
+      "missing_neighbor_occurrences": 648,
+      "median_valid_neighbors": 13.5,
+      "perfect_alternating_windows": 0,
+      "median_best_alternating_mismatches": 9.0,
+      "median_of_window_nearest_neighbor_m": 0.000999999999999987
+    },
+    "control": {
+      "windows": 60,
+      "valid_neighbor_occurrences": 815,
+      "missing_neighbor_occurrences": 625,
+      "median_valid_neighbors": 14.0,
+      "perfect_alternating_windows": 0,
+      "median_best_alternating_mismatches": 9.0,
+      "median_of_window_nearest_neighbor_m": 0.001
+    }
+  }
+}

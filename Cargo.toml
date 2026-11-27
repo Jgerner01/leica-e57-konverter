@@ -1,0 +1,15 @@
+# Zweck: Rust-Workspace des RTC360-Konverters. Hardware: Windows-PC. Autor: Codex für Johann Gerner.
+[workspace]
+members = ["crates/rtc360-core", "crates/desktop", "crates/cli"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+rtc360-core = { path = "crates/rtc360-core" }
+roxmltree = "=0.21.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "=1.0.154", features = ["float_roundtrip"] }
+
