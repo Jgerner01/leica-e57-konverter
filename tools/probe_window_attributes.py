@@ -11,7 +11,7 @@ from pathlib import Path
 from probe_block2 import read_block
 
 ROOT = Path(__file__).resolve().parent.parent
-CLI = Path("C:/rust-target/leica-e57-konverter/release/rtc360-cli.exe")
+CLI = Path("C:/rust-target/Konverter-E57/release/rtc360-cli.exe")
 SIZE = 5
 CENTER = SIZE // 2
 BITS = 8

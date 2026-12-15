@@ -22,7 +22,7 @@ def main():
     for path in args.reports:
         comparison = json.loads(path.read_text(encoding="utf-8-sig"))
         print(f'Prüfe {comparison["source"]}', flush=True)
-        command = [str(Path("C:/rust-target/leica-e57-konverter/release/rtc360-cli.exe")), "compare-control-windows" if args.controls else "compare-windows", comparison["source"], str(path)]
+        command = [str(Path("C:/rust-target/Konverter-E57/release/rtc360-cli.exe")), "compare-control-windows" if args.controls else "compare-windows", comparison["source"], str(path)]
         result = subprocess.run(command, stdout=subprocess.PIPE, text=True, encoding="utf-8", check=True)
         report = json.loads(result.stdout)
         output = args.output / (path.stem + ("-controls.json" if args.controls else "-windows.json"))

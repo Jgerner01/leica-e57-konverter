@@ -86,7 +86,7 @@ fn mapping(
     (hemisphere, raw_row, raw_col)
 }
 
-fn tilt_matrix(setup: &Path) -> Result<[[f64; 3]; 3], String> {
+pub(crate) fn tilt_matrix(setup: &Path) -> Result<[[f64; 3]; 3], String> {
     let xml = crate::read_xml(&setup.join(crate::TOC))?;
     let doc = roxmltree::Document::parse(&xml).map_err(|e| e.to_string())?;
     let text = doc

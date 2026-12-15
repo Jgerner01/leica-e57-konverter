@@ -18,7 +18,7 @@ MAX_BLOCK_BYTES = 128 * 1024 * 1024
 DEFAULT_ROWS = 10
 FIXED_WIDTHS = range(5)
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_CLI = Path("C:/rust-target/leica-e57-konverter/debug/rtc360-cli.exe")
+DEFAULT_CLI = Path("C:/rust-target/Konverter-E57/debug/rtc360-cli.exe")
 
 
 def bit_at(data, position, order):

@@ -18,7 +18,7 @@ def main():
     parser.add_argument("references", type=Path)
     parser.add_argument("--output", type=Path, default=PROJECT_ROOT / "docs/reference-comparison.json")
     args = parser.parse_args()
-    executable = Path("C:/rust-target/leica-e57-konverter/release/rtc360-cli.exe")
+    executable = Path("C:/rust-target/Konverter-E57/release/rtc360-cli.exe")
     job = ET.parse(args.job / TOC_FILENAME).getroot()
     reports = []
     for setup in sorted(path for path in args.job.iterdir() if path.is_dir()):

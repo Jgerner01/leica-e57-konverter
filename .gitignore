@@ -3,3 +3,5 @@
 
 /dist/
 __pycache__/
+/tools/automation-schema/
+/automation/runtime/

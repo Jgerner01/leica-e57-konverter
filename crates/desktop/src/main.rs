@@ -11,7 +11,13 @@ fn main() -> eframe::Result {
         ..Default::default()
     };
     eframe::run_native(
-        concat!("RTC360 → E57 ", env!("CARGO_PKG_VERSION")),
+        concat!(
+            "RTC360 → E57 ",
+            env!("CARGO_PKG_VERSION"),
+            " (Build ",
+            env!("APP_BUILD_NUMMER"),
+            ")"
+        ),
         options,
         Box::new(|cc| Ok(Box::new(app::ConverterApp::new(cc)))),
     )

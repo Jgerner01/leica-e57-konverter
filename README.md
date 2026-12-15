@@ -5,7 +5,15 @@ Native Rust-Oberfläche für den geplanten Leica-unabhängigen Konverter nach Au
 
 ## Aktueller Stand
 
-**15.12.2026, Build 2:** Separater Bildexport in Oberfläche und CLI, Extraktion
+**15.12.2026, Build 4:** Neu: Panorama (2:1) als 16-Bit-TIF exportieren und E57 mit RGB-Farben aus einem Panorama (TIF) – vorläufig, unkalibriert, kein Panorama aus IMG-Rohdaten ([Details](docs/exportbuttons.md)).
+
+Build 3: Drei Exportbuttons: E57-Testexport echter Scandaten,
+Bildexport mit HDR-Option und direkter Scandatenexport als RGB-CSV.
+Standardmäßig 100.000 Punkte je Standpunkt für E57/RGB; das Limit ist abschaltbar.
+RGB benötigt genau einen markierten Standpunkt und dessen ausgerichtetes
+2:1-Panorama. [Bedienung und Testgrenzen](docs/exportbuttons.md).
+
+Separater Bildexport in Oberfläche und CLI, Extraktion
 von JPEG-LS-/HDR-EXR-Nutzdaten, IMG-Rasterdecoder sowie vorläufige RGB-Zuordnung
 aus einem ausgerichteten 2:1-Panorama zu scannerlokalen XYZ-CSV-Punkten.
 Direktes IMG-Demosaicing, hochauflösendes Panorama-Stitching und HDR-Fusion sind
@@ -13,37 +21,41 @@ noch offen. Anleitung und Bibliotheksrecherche: [Bilder, RGB und HDR](docs/bilde
 
 Projektordner öffnen, Standpunkte suchen/auswählen, referenzierte Dateien prüfen, Metadaten und vorhandene Projektpositionen anzeigen. Das Einlesen läuft im Hintergrund. Ein Prüfprotokoll zeigt fehlende Dateien und ungültige Positionen.
 
-**Noch kein realistischer RTC360-Export:** Geometrie-, RGB- und Panoramadecoder sind nicht implementiert. Der Exportknopf bleibt gesperrt. Als Zwischenschritt wurde jedoch eine Bildvalidierung für JPEG/PNG/JPEG-XR und ein E57-Writer-Prototyp für valide Platzhalterdateien ergänzt; sie prüfen nur den Dateipfad und Dateistruktur, nicht die echte RTC360-Messgeometrie.
+**Noch kein kalibrierter RTC360-Export:** Der E57-Button schreibt echte Rohpunkte
+mit unkalibrierter Winkelumrechnung und XML-Tilt, Intensität und Roh-Rasterindizes.
+RGB und Panoramen werden nicht in die E57 eingebettet. Die HDR-Option exportiert
+vorhandene EXR-Nutzdaten und Belichtungspläne, berechnet aber keine neue HDR-Fusion.
 
 Neu: `decode-scan` decodiert die echten JPEG-XR-Distanzraster als Float32 und die JPEG-Intensitätsraster als 8-Bit-Grauwerte. Die CLI liefert eine Statistik, der Kern erhält sämtliche Rasterpositionen einschließlich negativer und nicht endlicher Werte. Winkelumrechnung und Kalibrierung sind weiterhin offen.
 
 ## Start
 
-Die gebaute Anwendung liegt in `C:/rust-target/leica-e57-konverter/debug/rtc360-desktop.exe`.
+Der Testbuild liegt in `dist/Build-4/rtc360-desktop.exe`.
 
 ```powershell
-cargo run -p rtc360-desktop --target-dir C:/rust-target/leica-e57-konverter
+cargo run -p rtc360-desktop --target-dir C:/rust-target/Konverter-E57
 ```
 
 Im Dialog den Ordner auswählen, der `project.rtc360` enthält. Für die bereitgestellten Testdaten ist das `D:\3D-Scann Blaubeurer Tor\03.07.2026`.
 
-Beim Öffnen eines Projekts wird dessen Unterordner `E57` automatisch als Ziel vorbelegt, hier also `D:\3D-Scann Blaubeurer Tor\03.07.2026\E57`. Ein fehlender Zielordner wird erst beim späteren Export angelegt. Der Zielpfad bleibt bei Bedarf änderbar.
+Beim Öffnen eines Projekts wird dessen Unterordner `Exporte` als Ziel vorbelegt.
+Jeder Export erstellt dort einen neuen eigenen Unterordner. Der Zielpfad ist änderbar.
 
 Projektinventar als JSON:
 
 ```powershell
-cargo run -p rtc360-cli --target-dir C:/rust-target/leica-e57-konverter -- inspect 'D:\3D-Scann Blaubeurer Tor\03.07.2026'
+cargo run -p rtc360-cli --target-dir C:/rust-target/Konverter-E57 -- inspect 'D:\3D-Scann Blaubeurer Tor\03.07.2026'
 ```
 
-`--target-dir C:/rust-target/leica-e57-konverter` hält Builddateien im Projekt, unabhängig von globalen Cargo-Einstellungen.
+`--target-dir C:/rust-target/Konverter-E57` hält Builddateien außerhalb des synchronisierten Projektordners, unabhängig von globalen Cargo-Einstellungen.
 
 ## Prüfungen
 
 Verteilter Referenzvergleich über beide Hemisphären:
 
 ```powershell
-cargo build --release -p rtc360-cli --target-dir C:/rust-target/leica-e57-konverter
-C:/rust-target/leica-e57-konverter/release/rtc360-cli.exe compare-grid '<RTC360-Standpunktordner>' '<Referenz.e57>'
+cargo build --release -p rtc360-cli --target-dir C:/rust-target/Konverter-E57
+C:/rust-target/Konverter-E57/release/rtc360-cli.exe compare-grid '<RTC360-Standpunktordner>' '<Referenz.e57>'
 ```
 
 Der Befehl liest die E57 vollständig und vergleicht jeden 1.024. Datensatz gegen die Rohdaten. Er prüft beide Hemisphären, die alternative Zeilenrichtung der zweiten Hälfte und fünf Spaltenverschiebungen. Es ist eine Forschungsprüfung ohne Kinematikkorrektur, kein Export. Ergebnisse für `D:\E57-Test`: [Vergleichsbericht](docs/e57-test-vergleich.md).
@@ -61,7 +73,7 @@ python scripts/compare_transfer.py 'D:\3D-Scann Blaubeurer Tor\03.07.2026\Job 00
 Das Skript speichert Einzelvergleiche und eine Zusammenfassung mit Temperatur, Aufwärmzustand und den vollständigen XML-Kinematikparametern. Ein SHA-256-Wert über deren kanonische JSON-Darstellung prüft die Gleichheit der gespeicherten Parameter. Er bestätigt keine Gleichheit der temperaturabhängigen, wirksamen Kalibrierung. Befunde: [Übertragungsprüfung](docs/profil-uebertragung.md).
 
 ```powershell
-C:/rust-target/leica-e57-konverter/release/rtc360-cli.exe inspect-outliers '<RTC360-Standpunktordner>' '<compare-grid-Bericht.json>'
+C:/rust-target/Konverter-E57/release/rtc360-cli.exe inspect-outliers '<RTC360-Standpunktordner>' '<compare-grid-Bericht.json>'
 ```
 
 Dieser Befehl untersucht für die gespeicherten größten Fehler ein 5×5-Rohdatenfenster sowie die zentralen Sparse-/RLE-/Nibble-Werte. Er lädt nur betroffene Slices. Fenster enden an Slice-Grenzen; fehlende oder nicht endliche Werte erscheinen als `null`. Die Ergebnisse ersetzen keine Punktzuordnung und lösen keine Filterung aus.
@@ -86,11 +98,11 @@ Die neuen Befehle `inspect-e57 <Datei>` und `compare-reference <erster Slice> <R
 SCV6-Container einer einzelnen Rohdatendatei prüfen:
 
 ```powershell
-cargo run -p rtc360-cli --target-dir C:/rust-target/leica-e57-konverter -- inspect-scan '<Pfad zur Datei.scan>'
-cargo run -p rtc360-cli --target-dir C:/rust-target/leica-e57-konverter -- decode-scan '<Pfad zur Datei.scan>'
-cargo run -p rtc360-cli --target-dir C:/rust-target/leica-e57-konverter -- inspect-raster '<Standpunktordner>'
-cargo run -p rtc360-cli --target-dir C:/rust-target/leica-e57-konverter -- inspect-rows '<Pfad zur Datei.scan>'
-cargo run -p rtc360-cli --target-dir C:/rust-target/leica-e57-konverter -- analyze-scan '<Pfad zur Datei.scan>'
+cargo run -p rtc360-cli --target-dir C:/rust-target/Konverter-E57 -- inspect-scan '<Pfad zur Datei.scan>'
+cargo run -p rtc360-cli --target-dir C:/rust-target/Konverter-E57 -- decode-scan '<Pfad zur Datei.scan>'
+cargo run -p rtc360-cli --target-dir C:/rust-target/Konverter-E57 -- inspect-raster '<Standpunktordner>'
+cargo run -p rtc360-cli --target-dir C:/rust-target/Konverter-E57 -- inspect-rows '<Pfad zur Datei.scan>'
+cargo run -p rtc360-cli --target-dir C:/rust-target/Konverter-E57 -- analyze-scan '<Pfad zur Datei.scan>'
 ```
 
 Die Prüfung liest nur Header und Signaturen mit Datei-Seeks. Sie kontrolliert Rasterdimensionen und Blockgrenzen und meldet die noch uninterpretierten Restdaten. Sie bestätigt keine erfolgreiche Codec-Decodierung. Alle 189 Scan-Dateien des bereitgestellten Projekts bestehen diese Strukturprüfung. Befunde: [SCV6-Prüfbericht](docs/scv6-befunde.md).
@@ -107,13 +119,15 @@ Zusätzlich expandiert der Kern Block 1 anhand der Bitmaske und Block 3 als Anza
 
 ```powershell
 cargo fmt --all -- --check
-cargo test --workspace --target-dir C:/rust-target/leica-e57-konverter
-cargo clippy --workspace --all-targets --target-dir C:/rust-target/leica-e57-konverter -- -D warnings
+cargo test --workspace --target-dir C:/rust-target/Konverter-E57
+cargo clippy --workspace --all-targets --target-dir C:/rust-target/Konverter-E57 -- -D warnings
 ```
 
 Die synthetischen Tests decken fehlende Slices, XML-Fehler, Dateiverweise außerhalb eines Standpunkts sowie Posenvalidierung/-zuordnung ab. Sie bestätigen keine Messgenauigkeit.
 
 ## Quellen und nächste Schritte
+
+Der [Anwesenheitsvergleich](docs/e57-anwesenheitsmuster.md) wertet 60 Fehlstellen-/Kontrollpaare aus. Die Vorabauswahl wird aus den Kontextberichten reproduziert. Die Kontrollen haben in 25 Paaren mehr, in 26 weniger und in neun gleich viele Nachbarn. Keine der geprüften alternierenden Masken passt exakt. Die vorhandenen Referenzkoordinaten zeigen ein relatives 1-mm-Raster; als Nächstes wird dieses an unabhängigen Positionen geprüft. Das ist noch kein Nachweis einer bestimmten Ausdünnung und keine Exportfreigabe.
 
 Der [Winkel-/Umgebungsvergleich](docs/zusatzwerte-winkel-umgebung.md) umfasst alle 4.264 positiven Nibble-4-Positionen: 539 von 810 fehlenden Punkten liegen bei unkalibrierter Elevation −60° bis −45°, aber 721 Punkte dieses Bereichs bleiben erhalten. Nur 104 fehlende Fenster zeigen ≥10 cm Nachbarsprung. Als Nächstes werden lokale E57-Anwesenheitsmuster auf mögliche Ausdünnung geprüft; eine solche Verarbeitung ist noch nicht nachgewiesen.
 

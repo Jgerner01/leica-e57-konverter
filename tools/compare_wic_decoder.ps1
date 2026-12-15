@@ -41,8 +41,8 @@ public sealed class RangeComparison {
 $selfTest = [RangeComparison]::Compare([BitConverter]::GetBytes([single]1.0), [BitConverter]::GetBytes([single]2.0))
 if ($selfTest.DifferentBitPatterns -ne 1 -or $selfTest.MaxFiniteAbsoluteDifference -ne 1.0 -or $selfTest.FirstDifference -ne 0) { throw 'Interner Vergleichstest fehlgeschlagen' }
 $projectRoot = Split-Path $PSScriptRoot -Parent
-$probe = 'C:/rust-target/leica-e57-konverter/release/examples/range_decoder_probe.exe'
-$temporaryDirectory = 'C:/rust-target/leica-e57-konverter/decoder-probe'
+$probe = 'C:/rust-target/Konverter-E57/release/examples/range_decoder_probe.exe'
+$temporaryDirectory = 'C:/rust-target/Konverter-E57/decoder-probe'
 [void][System.IO.Directory]::CreateDirectory($temporaryDirectory)
 $temporary = Join-Path $temporaryDirectory ([guid]::NewGuid().ToString() + '.f32')
 $source = (Resolve-Path -LiteralPath $Scan).Path

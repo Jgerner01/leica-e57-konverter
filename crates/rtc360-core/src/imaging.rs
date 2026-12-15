@@ -2,7 +2,7 @@
 //! Hardware: RTC360 / Windows-PC. Autor: Codex für Johann Gerner.
 
 use image::{ImageReader, Rgb32FImage};
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 use std::{
     collections::BTreeMap,
     fs,
@@ -19,13 +19,14 @@ const MAX_PIXELS: u64 = 128 * 1024 * 1024;
 const EXR_MAGIC: [u8; 4] = [0x76, 0x2f, 0x31, 0x01];
 const JLS_MAGIC: [u8; 4] = [0xff, 0xd8, 0xff, 0xf7];
 const CHANNEL_MAX: f32 = 255.0;
+const CHANNEL_MAX_16: f32 = 65535.0;
 const SRGB_THRESHOLD: f32 = 0.0031308;
 const SRGB_LINEAR_FACTOR: f32 = 12.92;
 const SRGB_SCALE: f32 = 1.055;
 const SRGB_OFFSET: f32 = 0.055;
 const SRGB_GAMMA: f32 = 2.4;
 
-#[derive(Debug, Serialize)]
+#[derive(Debug, Deserialize, Serialize)]
 pub struct ImageEntry {
     pub filename: String,
     pub bytes: u64,
@@ -34,7 +35,7 @@ pub struct ImageEntry {
     pub warning: Option<String>,
 }
 
-#[derive(Debug, Serialize)]
+#[derive(Debug, Deserialize, Serialize)]
 pub struct ImageExport {
     pub source: String,
     pub rgb_verified: bool,
@@ -62,6 +63,15 @@ fn write_new(path: &Path, bytes: &[u8]) -> Result<(), String> {
 
 /// Ein eigener nummerierter Ordner pro Standpunkt verhindert Namenskollisionen.
 pub fn export_images(setups: &[std::path::PathBuf], destination: &Path) -> Result<usize, String> {
+    export_images_with_hdr(setups, destination, true)
+}
+
+/// HDR-Option steuert zusätzliche EXR-Nutzdaten und Belichtungspläne; Originale bleiben vollständig.
+pub fn export_images_with_hdr(
+    setups: &[std::path::PathBuf],
+    destination: &Path,
+    include_hdr: bool,
+) -> Result<usize, String> {
     if setups.is_empty() {
         return Err("Keine Standpunkte ausgewählt".into());
     }
@@ -69,9 +79,10 @@ pub fn export_images(setups: &[std::path::PathBuf], destination: &Path) -> Resul
         .map_err(|e| format!("Bildziel muss neu sein ({}): {e}", destination.display()))?;
     let mut count = 0;
     for (index, setup) in setups.iter().enumerate() {
-        let report = export_setup_images(
+        let report = export_setup_images_with_hdr(
             setup,
             &destination.join(format!("standpunkt-{:03}", index + 1)),
+            include_hdr,
         )?;
         count += report.images.len();
     }
@@ -130,6 +141,14 @@ pub fn unpack_img(bytes: &[u8]) -> Result<(Vec<u8>, &[u8]), String> {
 /// Exportiert alle Bilddateien des Standpunkts einschließlich nicht referenzierter Dateien.
 /// Originale bleiben unverändert. Ein bereits vorhandenes Ziel wird abgewiesen.
 pub fn export_setup_images(setup: &Path, destination: &Path) -> Result<ImageExport, String> {
+    export_setup_images_with_hdr(setup, destination, true)
+}
+
+fn export_setup_images_with_hdr(
+    setup: &Path,
+    destination: &Path,
+    include_hdr: bool,
+) -> Result<ImageExport, String> {
     let setup = setup.canonicalize().map_err(|e| e.to_string())?;
     let xml = crate::read_xml(&setup.join(crate::TOC))?;
     let doc = roxmltree::Document::parse(&xml).map_err(|e| e.to_string())?;
@@ -236,15 +255,23 @@ pub fn export_setup_images(setup: &Path, destination: &Path) -> Result<ImageExpo
                 }
                 Err(error) => item.warning = Some(error),
             }
-        } else if bytes
-            .get(CUBEMAP_HEADER..)
-            .is_some_and(|p| p.starts_with(&EXR_MAGIC))
+        } else if include_hdr
+            && bytes
+                .get(CUBEMAP_HEADER..)
+                .is_some_and(|p| p.starts_with(&EXR_MAGIC))
         {
             let filename = format!("{name}.exr");
             write_new(&extracted.join(&filename), &bytes[CUBEMAP_HEADER..])?;
             item.extracted.push(filename);
         }
         report.images.push(item);
+    }
+    if include_hdr {
+        write_new(
+            &destination.join("hdr-plan.json"),
+            &serde_json::to_vec_pretty(&crate::hdr::plan_hdr(&report))
+                .map_err(|e| e.to_string())?,
+        )?;
     }
     write_new(
         &destination.join("manifest.json"),
@@ -299,15 +326,7 @@ impl PanoramaColors {
         if !yaw_degrees.is_finite() {
             return Err("Yaw muss endlich sein".into());
         }
-        let reader = ImageReader::open(path)
-            .map_err(|e| e.to_string())?
-            .with_guessed_format()
-            .map_err(|e| e.to_string())?;
-        let hdr = reader.format() == Some(image::ImageFormat::OpenExr);
-        let image = reader.decode().map_err(|e| e.to_string())?;
-        if image.width() != image.height().saturating_mul(2) || image.height() == 0 {
-            return Err("RGB-Zuordnung benötigt ein equirektangulares 2:1-Panorama; Cubemaps sind nicht zulässig".into());
-        }
+        let (image, hdr) = load_panorama(path)?;
         Ok(Self {
             image: image.to_rgb32f(),
             yaw: yaw_degrees.to_radians(),
@@ -333,20 +352,69 @@ impl PanoramaColors {
             return None;
         }
         Some(pixel.0.map(|value| {
-            // Vorschau: Reinhard-Tonemapping für lineares EXR, danach sRGB.
-            let value = if self.hdr {
-                let linear = value.max(0.0) / (1.0 + value.max(0.0));
-                if linear <= SRGB_THRESHOLD {
-                    linear * SRGB_LINEAR_FACTOR
-                } else {
-                    SRGB_SCALE * linear.powf(1.0 / SRGB_GAMMA) - SRGB_OFFSET
-                }
-            } else {
-                value
-            };
+            let value = if self.hdr { tonemap_srgb(value) } else { value };
             (value.clamp(0.0, 1.0) * CHANNEL_MAX).round() as u8
         }))
     }
+}
+
+/// Vorschau: Reinhard-Tonemapping für lineares EXR, danach sRGB-Übertragung.
+fn tonemap_srgb(value: f32) -> f32 {
+    let linear = value.max(0.0) / (1.0 + value.max(0.0));
+    if linear <= SRGB_THRESHOLD {
+        linear * SRGB_LINEAR_FACTOR
+    } else {
+        SRGB_SCALE * linear.powf(1.0 / SRGB_GAMMA) - SRGB_OFFSET
+    }
+}
+
+/// Liest ein Panorama (PNG/JPEG/TIFF/EXR) und verlangt das Seitenverhältnis 2:1.
+fn load_panorama(path: &Path) -> Result<(image::DynamicImage, bool), String> {
+    let reader = ImageReader::open(path)
+        .map_err(|e| e.to_string())?
+        .with_guessed_format()
+        .map_err(|e| e.to_string())?;
+    let hdr = reader.format() == Some(image::ImageFormat::OpenExr);
+    let image = reader.decode().map_err(|e| e.to_string())?;
+    if image.width() != image.height().saturating_mul(2) || image.height() == 0 {
+        return Err("Panorama muss equirektangular im Seitenverhältnis 2:1 sein; Cubemaps sind nicht zulässig".into());
+    }
+    Ok((image, hdr))
+}
+
+/// Schreibt ein vorhandenes 2:1-Panorama als 16-Bit-RGB-TIFF in eine neue Datei.
+/// EXR erhält Tonemapping und sRGB-Übertragung; LDR-Werte bleiben unverändert.
+/// Es entsteht kein neues Panorama aus IMG-Rohdaten.
+pub fn export_panorama_tiff(source: &Path, destination: &Path) -> Result<(u32, u32), String> {
+    let (image, hdr) = load_panorama(source)?;
+    let converted = if hdr {
+        let float = image.to_rgb32f();
+        let mut output = image::ImageBuffer::<image::Rgb<u16>, Vec<u16>>::new(float.width(), float.height());
+        for (target, pixel) in output.pixels_mut().zip(float.pixels()) {
+            let rgb = pixel.0.map(|value| {
+                if value.is_finite() {
+                    (tonemap_srgb(value).clamp(0.0, 1.0) * CHANNEL_MAX_16).round() as u16
+                } else {
+                    0
+                }
+            });
+            *target = image::Rgb(rgb);
+        }
+        image::DynamicImage::ImageRgb16(output)
+    } else {
+        image::DynamicImage::ImageRgb16(image.to_rgb16())
+    };
+    let file = fs::OpenOptions::new()
+        .write(true)
+        .create_new(true)
+        .open(destination)
+        .map_err(|e| e.to_string())?;
+    let mut writer = std::io::BufWriter::new(file);
+    converted
+        .write_to(&mut writer, image::ImageFormat::Tiff)
+        .map_err(|e| e.to_string())?;
+    writer.flush().map_err(|e| e.to_string())?;
+    Ok((converted.width(), converted.height()))
 }
 
 /// Erwartet CSV x,y,z in scannerlokalen Metern, mit optionaler Kopfzeile.
@@ -442,6 +510,17 @@ mod tests {
         let destination = root.join("images");
         let report = export_setup_images(&setup, &destination).unwrap();
         assert_eq!(report.images.len(), 1);
+        let hdr_path = destination.join("hdr-plan.json");
+        let hdr_bytes = fs::read(&hdr_path).unwrap();
+        let hdr: serde_json::Value = serde_json::from_slice(&hdr_bytes).unwrap();
+        assert_eq!(hdr["unassigned"][0]["filename"], "raw.img");
+        let regenerated = root.join("hdr-plan.json");
+        crate::hdr::export_hdr_plan(&destination.join("manifest.json"), &regenerated).unwrap();
+        assert_eq!(fs::read(&regenerated).unwrap(), hdr_bytes);
+        assert!(
+            crate::hdr::export_hdr_plan(&destination.join("manifest.json"), &regenerated).is_err()
+        );
+        assert_eq!(fs::read(&regenerated).unwrap(), hdr_bytes);
         assert!(report.images[0].warning.is_none());
         assert_eq!(
             report.images[0].attributes["exposureTimeInMilliseconds"],
@@ -459,6 +538,23 @@ mod tests {
         let png = root.join("raster.png");
         decode_img_raster(&setup.join("raw.img"), &png).unwrap();
         assert_eq!(image::open(png).unwrap().to_luma16().as_raw(), &values);
+        let cubemap = [vec![0; CUBEMAP_HEADER], EXR_MAGIC.to_vec()].concat();
+        fs::write(setup.join("hdr.cubemap"), &cubemap).unwrap();
+        let without_hdr = root.join("without-hdr");
+        export_setup_images_with_hdr(&setup, &without_hdr, false).unwrap();
+        assert!(!without_hdr.join("hdr-plan.json").exists());
+        assert!(!without_hdr.join("extracted/hdr.cubemap.exr").exists());
+        assert_eq!(
+            fs::read(without_hdr.join("original/hdr.cubemap")).unwrap(),
+            cubemap
+        );
+        let with_hdr = root.join("with-hdr");
+        export_setup_images_with_hdr(&setup, &with_hdr, true).unwrap();
+        assert!(with_hdr.join("hdr-plan.json").exists());
+        assert_eq!(
+            fs::read(with_hdr.join("extracted/hdr.cubemap.exr")).unwrap(),
+            EXR_MAGIC
+        );
         bytes.pop();
         assert!(unpack_img(&bytes).is_err());
         // Nur den vom Test selbst angelegten, eindeutig benannten Ordner entfernen.
@@ -509,5 +605,25 @@ mod tests {
         let mut bytes = vec![124, 0, 0, 0];
         bytes.extend_from_slice(&u64::MAX.to_le_bytes());
         assert!(unpack_img(&bytes).is_err());
+    }
+
+    #[test]
+    fn panorama_tiff_roundtrip_rejects_wrong_ratio_and_existing_target() {
+        let dir = std::env::temp_dir().join(format!("rtc360-pano-tiff-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&dir);
+        fs::create_dir_all(&dir).unwrap();
+        let mut png = image::RgbImage::new(4, 2);
+        png.put_pixel(2, 0, image::Rgb([200, 100, 50]));
+        let source = dir.join("pano.png");
+        png.save(&source).unwrap();
+        let tiff = dir.join("pano.tif");
+        assert_eq!(export_panorama_tiff(&source, &tiff).unwrap(), (4, 2));
+        assert!(export_panorama_tiff(&source, &tiff).is_err());
+        let colors = PanoramaColors::open(&tiff, 0.0).unwrap();
+        // Azimut 0 (+X) liegt bei Bildmitte, Höhenwinkel knapp über Horizont: Zeile 0.
+        assert_eq!(colors.sample([1.0, 0.0, 0.1]), Some([200, 100, 50]));
+        image::RgbImage::new(3, 2).save(dir.join("bad.png")).unwrap();
+        assert!(export_panorama_tiff(&dir.join("bad.png"), &dir.join("bad.tif")).is_err());
+        fs::remove_dir_all(&dir).unwrap();
     }
 }

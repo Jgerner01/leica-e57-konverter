@@ -1,0 +1,80 @@
+{
+  "purpose": "HDR-Gruppen gegen vorhandene Bildmanifeste geprueft; keine Bildfusion oder Kalibrierung",
+  "author": "Codex fuer Johann Gerner",
+  "hardware": "RTC360 / Windows-PC",
+  "rgb_verified": false,
+  "results": [
+    {
+      "setup": "standpunkt-001",
+      "groups": 36,
+      "frames": 180,
+      "warnings": 0,
+      "manifest_sha256": "edf6f4b51b08566f7f266e75649831d0fe6737ee0530263c65081f2443c77a1f",
+      "plan_sha256": "3cdb3e0b8077730e3292e31048195f5c4589abcf100a02819ba327096a352365"
+    },
+    {
+      "setup": "standpunkt-002",
+      "groups": 36,
+      "frames": 180,
+      "warnings": 0,
+      "manifest_sha256": "8ff8319e673db6ffa720888b7750246a8404ff95f671b92c5f3fde88f0037a11",
+      "plan_sha256": "43628bea1dcf431c09f837776cf14ced2f7e693966bedee6c30c9fa9fabdd993"
+    },
+    {
+      "setup": "standpunkt-003",
+      "groups": 36,
+      "frames": 180,
+      "warnings": 0,
+      "manifest_sha256": "8a5dae1662c4dd9b33c72857704e427c6113d0d09b038f68ce80f4ad80c2aaf2",
+      "plan_sha256": "74bc33ec1359132c931a8ed373ad7ac4b08c69e9ae31d44aab666aa5e53968b0"
+    },
+    {
+      "setup": "standpunkt-004",
+      "groups": 36,
+      "frames": 180,
+      "warnings": 0,
+      "manifest_sha256": "13fbf29d9a48e11c44b492bab5a72f0cdece85a17dea91d6e2a863d391146dc2",
+      "plan_sha256": "269c66a804106835d8f0c827c8dfc6d6873b6de2f783a700a24a4777387fd50e"
+    },
+    {
+      "setup": "standpunkt-005",
+      "groups": 36,
+      "frames": 180,
+      "warnings": 0,
+      "manifest_sha256": "5132fabb4e31fd00f53b546b53050d0dd8be6e5886070069b66c46bb6bfc3d22",
+      "plan_sha256": "cf8abec809edf5f1287cdc13025ccbbba32323656268f83bc82691e47dc9680b"
+    },
+    {
+      "setup": "standpunkt-006",
+      "groups": 36,
+      "frames": 180,
+      "warnings": 0,
+      "manifest_sha256": "c8c7cb268d9337e980aae3fc73feef28c7b62f0392122cf5f877e8f4b76276dd",
+      "plan_sha256": "a9fbfc2b985f6d0e004ae088f1bfd88ce7d676d71f9129cfdc40ddcbead54106"
+    },
+    {
+      "setup": "standpunkt-007",
+      "groups": 36,
+      "frames": 180,
+      "warnings": 0,
+      "manifest_sha256": "1c65d7719e12ecd50d375583dc9b618b356dcabbedbb902d17387b32124777c7",
+      "plan_sha256": "25b87cee55cec4c6b95e47cb38758f286e0be0f2d335bb36168d1f083137868e"
+    },
+    {
+      "setup": "standpunkt-008",
+      "groups": 36,
+      "frames": 180,
+      "warnings": 0,
+      "manifest_sha256": "2d5b8372ae7a9de899a7e43b3683e1e97fb80dbbf529ddde1cb9b651270fcf4b",
+      "plan_sha256": "6c0a8f607b9a5802ea6e3376368f2844ae952d8c668d1924c2eda37157465bb4"
+    },
+    {
+      "setup": "standpunkt-009",
+      "groups": 36,
+      "frames": 180,
+      "warnings": 0,
+      "manifest_sha256": "f318d4084e2b612f5e01f1391cfc85c86bbf2de7efcf30a0f9fc6f2dbac798e9",
+      "plan_sha256": "813c038ff5330a9acb363745f560f4738d1a2481ec5988a81190b97de97763fa"
+    }
+  ]
+}

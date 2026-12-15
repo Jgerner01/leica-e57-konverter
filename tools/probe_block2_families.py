@@ -10,7 +10,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CLI = Path("C:/rust-target/leica-e57-konverter/release/rtc360-cli.exe")
+CLI = Path("C:/rust-target/Konverter-E57/release/rtc360-cli.exe")
 BITS_PER_BYTE = 8
 MAX_PREFIX = 31
 MAX_BLOCK_BYTES = 128 * 1024 * 1024

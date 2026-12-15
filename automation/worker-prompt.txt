@@ -1,0 +1,29 @@
+Zweck: Ein begrenzter Entwicklungsschritt im Leica-E57-Konverter.
+Hardware: Windows-PC / RTC360. Autor: Codex für Johann Gerner.
+
+Arbeite in diesem Projekt ausschließlich einen kleinen, überprüfbaren Schritt ab.
+Lies zuerst Plan.md, die Projektkonventionen und automation/Arbeitsstand.md.
+Erste Aufgabe: der in Plan.md dokumentierte Vergleich der Rohdaten- und E57-Rasterfenster.
+Prüfe vorhandene Ergebnisse und offene Prüfungen, statt abgeschlossene Analysen blind zu wiederholen.
+Beginne mit einem kleinen reproduzierbaren Vergleich vorhandener Fensterberichte; kalibrierte
+Geometrie und die Exportfreigabe dürfen nicht ohne Nachweis behauptet werden.
+
+Die äußere Automatik hat beide Kontingente frisch geprüft und überwacht sie während dieses Schritts.
+Verändere niemals tools/local_automation.py, tools/Install-LocalAutomation.ps1 oder die
+Kontingentsteuerung, den Aufgabenplaner und automation/runtime. Keine weiteren Agenten,
+keine zeitgesteuerten Aufgaben, keine Nachrichten, keine Veröffentlichungen, kein Push,
+keine Löschung vorhandener Daten und keine automatische Installation von Abhängigkeiten.
+Arbeite im workspace-write-Sandbox; benötigte Zusatzrechte als Blockade dokumentieren.
+Kein Rückgriff auf API-Schlüssel, Zusatzkontingent, Modellwechsel oder vorgezogene Resets.
+
+Begrenze dich auf eine kleine Änderung samt passender Prüfung, Ziel höchstens fünf Minuten.
+Schreibe VOR Änderungen in automation/Arbeitsstand.md, was du jetzt prüfst und welche Dateien
+betroffen sind. Aktualisiere den Arbeitsstand unmittelbar nach jeder abgeschlossenen Änderung:
+Ergebnis, Prüfungen, offene Probleme und genau ein nächster kleiner Schritt.
+Nach Unterbrechung zuerst git diff und letzte Protokolle prüfen; Änderungen erhalten.
+Kommentare und Benutzertexte Deutsch, Bezeichner Englisch. Vorhandene Änderungen nicht überschreiben.
+Halte bewährte Ergebnisse in Plan.md fest. Beende danach den Lauf; starte keinen zweiten Schritt.
+Bei fehlender Information oder einer Blockade nur den Zustand und benötigte Abhilfe dokumentieren.
+Antworte abschließend gemäß Ergebnisschema: status=continue nach einem erfolgreichen
+kleinen Schritt mit noch offenen Aufgaben; blocked bei nötiger menschlicher Abhilfe;
+complete ausschließlich, wenn das gesamte Projektziel nachgewiesen erreicht ist.

@@ -34,6 +34,15 @@
           "median_of_window_nearest_neighbor_m": 0.000999999999999987
         }
       },
+      "paired_comparison": {
+        "complete_pairs": 20,
+        "unmatched_missing": 0,
+        "control_has_more_valid_neighbors": 9,
+        "equal_valid_neighbors": 3,
+        "control_has_fewer_valid_neighbors": 8,
+        "median_valid_neighbor_difference_control_minus_missing": 0.0,
+        "sum_valid_neighbor_difference_control_minus_missing": 30
+      },
       "coordinate_grid_probe": {
         "point_occurrences_including_centers": 502,
         "anchor_xyz_m": [
@@ -1202,6 +1211,15 @@
           "median_best_alternating_mismatches": 9.0,
           "median_of_window_nearest_neighbor_m": 0.0009999999999998899
         }
+      },
+      "paired_comparison": {
+        "complete_pairs": 20,
+        "unmatched_missing": 0,
+        "control_has_more_valid_neighbors": 7,
+        "equal_valid_neighbors": 4,
+        "control_has_fewer_valid_neighbors": 9,
+        "median_valid_neighbor_difference_control_minus_missing": 0.0,
+        "sum_valid_neighbor_difference_control_minus_missing": -19
       },
       "coordinate_grid_probe": {
         "point_occurrences_including_centers": 659,
@@ -2372,6 +2390,15 @@
           "median_of_window_nearest_neighbor_m": 0.0010000000000000009
         }
       },
+      "paired_comparison": {
+        "complete_pairs": 20,
+        "unmatched_missing": 0,
+        "control_has_more_valid_neighbors": 9,
+        "equal_valid_neighbors": 2,
+        "control_has_fewer_valid_neighbors": 9,
+        "median_valid_neighbor_difference_control_minus_missing": 0.0,
+        "sum_valid_neighbor_difference_control_minus_missing": 12
+      },
       "coordinate_grid_probe": {
         "point_occurrences_including_centers": 506,
         "anchor_xyz_m": [
@@ -3528,5 +3555,14 @@
       "median_best_alternating_mismatches": 9.0,
       "median_of_window_nearest_neighbor_m": 0.001
     }
+  },
+  "paired_comparison": {
+    "complete_pairs": 60,
+    "unmatched_missing": 0,
+    "control_has_more_valid_neighbors": 25,
+    "equal_valid_neighbors": 9,
+    "control_has_fewer_valid_neighbors": 26,
+    "median_valid_neighbor_difference_control_minus_missing": 0.0,
+    "sum_valid_neighbor_difference_control_minus_missing": 23
   }
 }

@@ -13,7 +13,10 @@ pub const MIN_WINDOW_SIZE: [f32; 2] = [900.0, 660.0];
 const SIDEBAR_WIDTH: f32 = 310.0;
 const SPACE: f32 = 12.0;
 const POLL_INTERVAL: Duration = Duration::from_millis(100);
-const EXPORT_DIRECTORY_NAME: &str = "E57";
+const EXPORT_DIRECTORY_NAME: &str = "Exporte";
+const TEST_POINT_LIMIT: u64 = 100_000;
+const MAX_TEST_POINT_LIMIT: u64 = 100_000_000;
+const EXPORT_PANEL_HEIGHT: f32 = 285.0;
 const BLUE: Color32 = Color32::from_rgb(28, 96, 180);
 const MUTED: Color32 = Color32::from_rgb(88, 101, 120);
 const WARNING: Color32 = Color32::from_rgb(153, 91, 12);
@@ -33,10 +36,12 @@ pub struct ConverterApp {
     active: Option<usize>,
     search: String,
     destination: String,
-    project_pose: bool,
+    include_hdr: bool,
+    limit_points: bool,
+    point_limit: u64,
     tab: DetailTab,
     pending: Option<Receiver<Result<Project, String>>>,
-    image_pending: Option<Receiver<Result<String, String>>>,
+    export_pending: Option<Receiver<Result<String, String>>>,
     rgb_yaw: f64,
     status: String,
     logs: Vec<String>,
@@ -52,8 +57,8 @@ impl ConverterApp {
         Self {
             updater,
             project: None, selection: Vec::new(), active: None, search: String::new(),
-            destination: String::new(), project_pose: false, tab: DetailTab::default(),
-            pending: None, image_pending: None, rgb_yaw: 0.0, status: "Projektordner öffnen, um Standpunkte zu prüfen.".into(),
+            destination: String::new(), include_hdr: true, limit_points: true, point_limit: TEST_POINT_LIMIT, tab: DetailTab::default(),
+            pending: None, export_pending: None, rgb_yaw: 0.0, status: "Projektordner öffnen, um Standpunkte zu prüfen.".into(),
             logs: vec!["Entwicklungsstand: Projektinventar und Oberfläche. E57-Konvertierung noch nicht verfügbar.".into()],
             show_log: false, show_settings: false,
         }
@@ -71,18 +76,18 @@ impl ConverterApp {
     }
 
     fn poll(&mut self) {
-        if let Some(receiver) = &self.image_pending {
+        if let Some(receiver) = &self.export_pending {
             let result = match receiver.try_recv() {
                 Ok(result) => Some(result),
                 Err(mpsc::TryRecvError::Empty) => None,
                 Err(mpsc::TryRecvError::Disconnected) => {
-                    Some(Err("Bildexport wurde unerwartet beendet.".into()))
+                    Some(Err("Export wurde unerwartet beendet.".into()))
                 }
             };
             if let Some(result) = result {
-                self.image_pending = None;
+                self.export_pending = None;
                 self.status =
-                    result.unwrap_or_else(|error| format!("Bildexport fehlgeschlagen: {error}"));
+                    result.unwrap_or_else(|error| format!("Export fehlgeschlagen: {error}"));
                 self.logs.push(self.status.clone());
             }
         }
@@ -149,15 +154,9 @@ impl ConverterApp {
                 for warning in &scan.warnings {
                     self.logs.push(format!("{}: {warning}", scan.name));
                 }
-                if self.project_pose && scan.pose.is_none() {
-                    self.logs.push(format!(
-                        "{}: Projektposition fehlt oder ist ungültig.",
-                        scan.name
-                    ));
-                }
             }
         }
-        self.logs.push("Export gesperrt: Geometrie-, RGB- und Panoramadecoder sind noch nicht implementiert und validiert.".into());
+        self.logs.push("E57/RGB: unkalibrierter Testexport, scannerlokal mit XML-Tilt. RGB benötigt ein passend ausgerichtetes 2:1-Panorama. HDR-Option exportiert vorhandene EXR und den Belichtungsplan, keine neue Fusion.".into());
         self.show_log = true;
     }
 
@@ -188,7 +187,7 @@ impl ConverterApp {
         ui.horizontal(|ui| {
             if ui
                 .add_enabled(
-                    self.pending.is_none(),
+                    self.pending.is_none() && self.export_pending.is_none(),
                     egui::Button::new("Projekt öffnen …"),
                 )
                 .clicked()
@@ -267,7 +266,7 @@ impl ConverterApp {
             ui.group(|ui| {
                 ui.strong("Erster Entwicklungsstand");
                 ui.label("Projektinventar, Dateiprüfung und Positionsanzeige sind verfügbar.");
-                ui.label("RGB, Panoramen und E57-Export werden als nächste Verarbeitungsschritte ergänzt.");
+                ui.label("Unten stehen Bildexport, E57-Testexport und Scandatenexport mit RGB zur Verfügung.");
             });
             return;
         };
@@ -315,143 +314,161 @@ impl ConverterApp {
         });
     }
 
+    fn selected_paths(&self) -> Vec<PathBuf> {
+        self.project
+            .as_ref()
+            .map(|project| {
+                project
+                    .scans
+                    .iter()
+                    .zip(&self.selection)
+                    .filter(|(_, selected)| **selected)
+                    .map(|(scan, _)| scan.path.clone())
+                    .collect()
+            })
+            .unwrap_or_default()
+    }
+
+    fn start_export(
+        &mut self,
+        kind: &str,
+        work: impl FnOnce(PathBuf) -> Result<String, String> + Send + 'static,
+    ) {
+        let stamp = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .unwrap_or_default()
+            .as_nanos();
+        let parent = PathBuf::from(self.destination.trim());
+        let destination = parent.join(format!("RTC360-{kind}-{stamp}"));
+        let (tx, rx) = mpsc::channel();
+        self.export_pending = Some(rx);
+        self.status = format!("{kind} läuft: {}", destination.display());
+        self.logs.push(self.status.clone());
+        std::thread::spawn(move || {
+            let result = (|| {
+                std::fs::create_dir_all(&parent).map_err(|e| e.to_string())?;
+                work(destination)
+            })();
+            let _ = tx.send(result);
+        });
+    }
+
     fn export(&mut self, ui: &mut egui::Ui) {
-        ui.add_space(SPACE);
-        ui.heading("Export");
-        if ui
-            .add_enabled(
-                self.project.is_some()
-                    && self.pending.is_none()
-                    && self.image_pending.is_none()
-                    && self.selection.iter().any(|v| *v),
-                egui::Button::new("Bilddateien separat exportieren …"),
-            )
-            .clicked()
-            && let Some(parent) = rfd::FileDialog::new()
-                .set_title("Ziel für separaten Bildordner wählen")
-                .pick_folder()
-            && let Some(project) = &self.project
-        {
-            let stamp = std::time::SystemTime::now()
-                .duration_since(std::time::UNIX_EPOCH)
-                .unwrap_or_default()
-                .as_millis();
-            let destination = parent.join(format!("RTC360-Bilder-{stamp}"));
-            let paths: Vec<_> = project
-                .scans
-                .iter()
-                .zip(&self.selection)
-                .filter(|(_, selected)| **selected)
-                .map(|(scan, _)| scan.path.clone())
-                .collect();
-            let (tx, rx) = mpsc::channel();
-            self.image_pending = Some(rx);
-            self.status = format!("Bilddateien werden exportiert: {}", destination.display());
-            self.logs.push(self.status.clone());
-            std::thread::spawn(move || {
-                let result =
-                    rtc360_core::imaging::export_images(&paths, &destination).map(|count| {
-                        format!("{count} Bilddateien exportiert: {}", destination.display())
-                    });
-                let _ = tx.send(result);
-            });
-        }
-        ui.small("Originalbilder, Belichtungsreihen und HDR-EXR separat. Vorläufige RGB-Zuordnung benötigt ein ausgerichtetes 2:1-Panorama und scannerlokale XYZ-CSV.");
-        ui.horizontal(|ui| {
-            ui.label("Panorama-Ausrichtung (Grad)");
-            ui.add(egui::DragValue::new(&mut self.rgb_yaw));
-            if ui
-                .add_enabled(
-                    self.image_pending.is_none(),
-                    egui::Button::new("RGB zu XYZ-CSV zuordnen …"),
-                )
-                .clicked()
-                && let Some(panorama) = rfd::FileDialog::new()
-                    .set_title("Equirektangulares 2:1-Panorama auswählen")
-                    .add_filter("Panorama", &["png", "jpg", "jpeg", "exr"])
-                    .pick_file()
-                && let Some(source) = rfd::FileDialog::new()
-                    .set_title("Scannerlokale Punkte: x,y,z in Metern")
-                    .add_filter("XYZ-CSV", &["csv"])
-                    .pick_file()
-                && let Some(destination) = rfd::FileDialog::new()
-                    .set_title("Neue CSV mit vorläufigen RGB-Werten")
-                    .set_file_name("punkte-rgb.csv")
-                    .save_file()
-            {
-                let yaw = self.rgb_yaw;
-                let (tx, rx) = mpsc::channel();
-                self.image_pending = Some(rx);
-                self.status = "Vorläufige RGB-Zuordnung läuft …".into();
-                std::thread::spawn(move || {
-                    let result =
-                        rtc360_core::imaging::colorize_csv(&panorama, &source, &destination, yaw)
-                            .map(|count| {
-                                format!(
-                                    "{count} Punkte mit vorläufiger RGB-Zuordnung: {}",
-                                    destination.display()
-                                )
-                            });
-                    let _ = tx.send(result);
+        egui::ScrollArea::vertical().id_salt("exports").max_height(EXPORT_PANEL_HEIGHT).show(ui, |ui| {
+            ui.heading("Exportfunktionen testen");
+            let count = self.selection.iter().filter(|selected| **selected).count();
+            let idle = self.pending.is_none() && self.export_pending.is_none();
+            ui.add_enabled_ui(idle, |ui| {
+                ui.horizontal(|ui| {
+                    ui.label("Zielordner");
+                    ui.text_edit_singleline(&mut self.destination);
+                    if ui.button("Auswählen …").clicked()
+                        && let Some(path) = rfd::FileDialog::new().pick_folder() {
+                        self.destination = path.display().to_string();
+                    }
                 });
-            }
+                ui.small("Jeder Export erstellt einen neuen Unterordner. Vorhandene Dateien bleiben erhalten.");
+                let ready = self.project.is_some() && count > 0 && !self.destination.trim().is_empty();
+                ui.horizontal_wrapped(|ui| {
+                    ui.label(format!("{count} Standpunkte ausgewählt"));
+                    ui.checkbox(&mut self.limit_points, "Testlimit je Standpunkt (E57/RGB)");
+                    ui.add_enabled(self.limit_points, egui::DragValue::new(&mut self.point_limit).range(1..=MAX_TEST_POINT_LIMIT));
+                    if ui.add_enabled(ready, egui::Button::new("Auswahl prüfen")).clicked() { self.preflight(); }
+                });
+                let limit = self.limit_points.then_some(self.point_limit);
+                ui.horizontal_wrapped(|ui| {
+                    if ui.add_enabled(ready, egui::Button::new("E57 exportieren …")).clicked() {
+                        let paths = self.selected_paths();
+                        self.start_export("E57-Testexport", move |destination| {
+                            std::fs::create_dir(&destination).map_err(|e| e.to_string())?;
+                            let mut total = 0;
+                            for (index, setup) in paths.iter().enumerate() {
+                                let path = destination.join(format!("standpunkt-{:03}-unkalibriert.e57", index + 1));
+                                let report = rtc360_core::scan_export::export_e57(setup, &path, limit)?;
+                                rtc360_core::scan_export::save_report(&report, &path.with_extension("json"))?;
+                                total += report.points;
+                            }
+                            Ok(format!("{} E57-Dateien, {total} unkalibrierte Punkte: {}", paths.len(), destination.display()))
+                        });
+                    }
+                    ui.label("XYZ + Intensität · scannerlokal · unkalibriert · ohne RGB/Panorama");
+                });
+                ui.horizontal_wrapped(|ui| {
+                    if ui.add_enabled(ready, egui::Button::new("Bilder exportieren …")).clicked() {
+                        let paths = self.selected_paths();
+                        let hdr = self.include_hdr;
+                        self.start_export("Bilder", move |destination| {
+                            let count = rtc360_core::imaging::export_images_with_hdr(&paths, &destination, hdr)?;
+                            Ok(format!("{count} Bildoriginale exportiert (HDR-Zusatzexport: {}): {}", if hdr { "ja" } else { "nein" }, destination.display()))
+                        });
+                    }
+                    ui.checkbox(&mut self.include_hdr, "HDR: vorhandene EXR + Belichtungsplan");
+                });
+                ui.small("Alle Originalbilder und JPEG-LS/TIFF werden exportiert. HDR-Fusion aus IMG ist noch nicht verfügbar.");
+                ui.horizontal_wrapped(|ui| {
+                    if ui.add_enabled(ready && count == 1, egui::Button::new("Scandaten mit RGB exportieren …"))
+                        .on_disabled_hover_text("Genau einen Standpunkt auswählen; anschließend dessen 2:1-Panorama wählen.")
+                        .clicked()
+                        && let Some(panorama) = rfd::FileDialog::new().set_title("Passendes equirektangulares 2:1-Panorama des Standpunkts")
+                            .add_filter("Panorama", &["png", "jpg", "jpeg", "exr"]).pick_file() {
+                        let setup = self.selected_paths().remove(0);
+                        let yaw = self.rgb_yaw;
+                        self.start_export("RGB-Testexport", move |destination| {
+                            std::fs::create_dir(&destination).map_err(|e| e.to_string())?;
+                            let path = destination.join("scandaten-rgb-unkalibriert.csv");
+                            let report = rtc360_core::scan_export::export_rgb_csv(&setup, &panorama, &path, yaw, limit)?;
+                            rtc360_core::scan_export::save_report(&report, &path.with_extension("json"))?;
+                            Ok(format!("{} Scandatenpunkte als RGB-CSV ({} ohne Farbe), unkalibriert: {}", report.points, report.uncolored_points, destination.display()))
+                        });
+                    }
+                    ui.label("Panorama-Yaw (Grad)");
+                    ui.add(egui::DragValue::new(&mut self.rgb_yaw));
+                });
+                ui.horizontal_wrapped(|ui| {
+                    if ui.add_enabled(idle, egui::Button::new("Panorama als TIF exportieren …"))
+                        .clicked()
+                        && let Some(source) = rfd::FileDialog::new().set_title("Vorhandenes equirektangulares 2:1-Panorama")
+                            .add_filter("Panorama", &["png", "jpg", "jpeg", "tif", "tiff", "exr"]).pick_file() {
+                        self.start_export("Panorama-TIF", move |destination| {
+                            std::fs::create_dir(&destination).map_err(|e| e.to_string())?;
+                            let path = destination.join("panorama-2zu1.tif");
+                            let (width, height) = rtc360_core::imaging::export_panorama_tiff(&source, &path)?;
+                            Ok(format!("Panorama {width}×{height} als 16-Bit-TIF: {}", path.display()))
+                        });
+                    }
+                    if ui.add_enabled(ready && count == 1, egui::Button::new("E57 mit RGB aus Panorama-TIF …"))
+                        .on_disabled_hover_text("Genau einen Standpunkt auswählen; anschließend dessen 2:1-Panorama (TIF) wählen.")
+                        .clicked()
+                        && let Some(panorama) = rfd::FileDialog::new().set_title("Passendes equirektangulares 2:1-Panorama (TIF) des Standpunkts")
+                            .add_filter("Panorama", &["tif", "tiff", "png", "jpg", "jpeg", "exr"]).pick_file() {
+                        let setup = self.selected_paths().remove(0);
+                        let yaw = self.rgb_yaw;
+                        self.start_export("E57-RGB-Testexport", move |destination| {
+                            std::fs::create_dir(&destination).map_err(|e| e.to_string())?;
+                            let path = destination.join("scandaten-rgb-unkalibriert.e57");
+                            let report = rtc360_core::scan_export::export_e57_colored(&setup, &panorama, &path, yaw, limit)?;
+                            rtc360_core::scan_export::save_report(&report, &path.with_extension("json"))?;
+                            Ok(format!("{} Punkte als farbige E57 ({} ohne Panoramafarbe, grau), unkalibriert: {}", report.points, report.uncolored_points, destination.display()))
+                        });
+                    }
+                });
+                ui.small("TIF: konvertiert ein vorhandenes 2:1-Panorama (kein Stitching aus IMG). Farbige E57: ein Standpunkt + Panorama; Yaw wie oben. Vorläufig, unkalibriert.");
+                ui.small("RGB-CSV: ein Standpunkt + eigenes 2:1-Panorama; XYZ, Intensität, Rasterposition und RGB. Keine kalibrierte Farbzuordnung.");
+            });
         });
-        ui.horizontal(|ui| {
-            ui.label("Zielordner");
-            ui.text_edit_singleline(&mut self.destination);
-            if ui.button("Auswählen …").clicked()
-                && let Some(path) = rfd::FileDialog::new().pick_folder()
-            {
-                self.destination = path.display().to_string();
-            }
-        });
-        ui.label("Ausgabe: eine E57 je Standpunkt");
-        ui.horizontal(|ui| {
-            ui.label("Positionen");
-            ui.radio_value(&mut self.project_pose, false, "Scannerlokal");
-            ui.radio_value(
-                &mut self.project_pose,
-                true,
-                "VIS-/Projektpositionen übernehmen",
-            );
-        });
-        if self.project_pose {
-            ui.small("Vorhandene Aufstellung übernehmen – keine neue Registrierung. Umsetzung und Prüfung stehen aus.");
-        }
-        ui.label("Pflichtumfang: XYZ · Intensität · RGB-Punktfarben · Panorama");
-        ui.horizontal(|ui| {
-            ui.label(format!(
-                "{} Standpunkte ausgewählt",
-                self.selection.iter().filter(|s| **s).count()
-            ));
-            if ui
-                .add_enabled(
-                    self.project.is_some() && self.pending.is_none(),
-                    egui::Button::new("Auswahl prüfen"),
-                )
-                .clicked()
-            {
-                self.preflight();
-            }
-            ui.add_enabled(false, egui::Button::new("E57 exportieren"))
-                .on_disabled_hover_text(
-                    "Export erst nach Implementierung und Validierung der Decoder verfügbar.",
-                );
-        });
-        ui.add_space(SPACE);
     }
 }
 
 impl eframe::App for ConverterApp {
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
         self.poll();
-        if self.pending.is_some() || self.image_pending.is_some() {
+        if self.pending.is_some() || self.export_pending.is_some() {
             ui.ctx().request_repaint_after(POLL_INTERVAL);
         }
         egui::Panel::top("header").show(ui, |ui| self.header(ui));
         egui::Panel::bottom("status").show(ui, |ui| {
             ui.horizontal(|ui| {
-                if self.pending.is_some() {
+                if self.pending.is_some() || self.export_pending.is_some() {
                     ui.spinner();
                 }
                 ui.label(&self.status);
@@ -460,7 +477,9 @@ impl eframe::App for ConverterApp {
                 }
             });
         });
-        egui::Panel::bottom("export").show(ui, |ui| self.export(ui));
+        egui::Panel::bottom("export")
+            .exact_size(EXPORT_PANEL_HEIGHT)
+            .show(ui, |ui| self.export(ui));
         egui::Panel::left("scans")
             .default_size(SIDEBAR_WIDTH)
             .resizable(true)

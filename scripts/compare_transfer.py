@@ -60,7 +60,7 @@ def main():
         setup = matches[0]
         meta = metadata(setup)
         reference = args.references / f'{job_name}- {meta["attributes"]["Name"]}.e57'
-        command = [str(Path("C:/rust-target/leica-e57-konverter/release/rtc360-cli.exe")), "compare-grid", str(setup), str(reference), str(args.profile_report)]
+        command = [str(Path("C:/rust-target/Konverter-E57/release/rtc360-cli.exe")), "compare-grid", str(setup), str(reference), str(args.profile_report)]
         print(f"Prüfe {setup.name}", flush=True)
         completed = subprocess.run(command, stdout=subprocess.PIPE, text=True, encoding="utf-8", check=True)
         report = json.loads(completed.stdout)
@@ -77,7 +77,7 @@ def main():
             "range_error_distribution": report["residual_diagnostics"].get("range_error_distribution"),
         }
         if args.range_outliers:
-            neighborhood_command = [str(Path("C:/rust-target/leica-e57-konverter/release/rtc360-cli.exe")), "inspect-range-outliers", str(setup), str(report_path)]
+            neighborhood_command = [str(Path("C:/rust-target/Konverter-E57/release/rtc360-cli.exe")), "inspect-range-outliers", str(setup), str(report_path)]
             neighborhoods = subprocess.run(neighborhood_command, stdout=subprocess.PIPE, text=True, encoding="utf-8", check=True)
             neighborhood_path = args.output.parent / f"range-outliers-{number}.json"
             neighborhood_path.write_text(neighborhoods.stdout, encoding="utf-8")

@@ -3,6 +3,7 @@
 
 mod control_selection;
 mod direction_probe;
+pub mod hdr;
 pub mod imaging;
 pub mod packed_rows;
 pub mod raster;
@@ -13,6 +14,7 @@ pub mod reference_windows;
 mod residuals;
 pub mod scan_analysis;
 pub mod scv6;
+pub mod scan_export;
 
 use e57::{E57Reader, E57Writer, Record, RecordDataType, RecordName, RecordValue};
 use image::{GenericImageView, ImageReader};

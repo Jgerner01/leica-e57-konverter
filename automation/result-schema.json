@@ -1,0 +1,11 @@
+{
+  "description": "Zweck: Abschluss eines einzelnen Arbeitsschritts. Hardware: Windows-PC. Autor: Codex für Johann Gerner.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "status": {"type": "string", "enum": ["continue", "blocked", "complete"]},
+    "summary": {"type": "string"},
+    "next_step": {"type": "string"}
+  },
+  "required": ["status", "summary", "next_step"]
+}

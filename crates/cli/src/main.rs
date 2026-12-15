@@ -2,6 +2,69 @@
 use std::{path::PathBuf, process::ExitCode};
 fn main() -> ExitCode {
     let args: Vec<_> = std::env::args_os().skip(1).collect();
+    if (args.len() == 4 && args[0] == "export-test-e57")
+        || (args.len() == 6
+            && (args[0] == "export-scan-rgb" || args[0] == "export-e57-rgb"))
+    {
+        return image_result((|| {
+            let maximum = args
+                .last()
+                .and_then(|value| value.to_str())
+                .ok_or("Punktlimit fehlt")?
+                .parse::<u64>()
+                .map_err(|e| e.to_string())?;
+            let limit = (maximum > 0).then_some(maximum);
+            let setup = PathBuf::from(&args[1]);
+            let destination = PathBuf::from(&args[2]);
+            let report = if args[0] == "export-test-e57" {
+                rtc360_core::scan_export::export_e57(&setup, &destination, limit)?
+            } else {
+                let yaw = args[4]
+                    .to_str()
+                    .ok_or("Yaw fehlt")?
+                    .parse::<f64>()
+                    .map_err(|e| e.to_string())?;
+                let panorama = PathBuf::from(&args[3]);
+                if args[0] == "export-e57-rgb" {
+                    rtc360_core::scan_export::export_e57_colored(
+                        &setup,
+                        &panorama,
+                        &destination,
+                        yaw,
+                        limit,
+                    )?
+                } else {
+                    rtc360_core::scan_export::export_rgb_csv(
+                        &setup,
+                        &panorama,
+                        &destination,
+                        yaw,
+                        limit,
+                    )?
+                }
+            };
+            rtc360_core::scan_export::save_report(&report, &destination.with_extension("json"))?;
+            Ok(format!(
+                "{} unkalibrierte Scandatenpunkte exportiert: {}",
+                report.points,
+                destination.display()
+            ))
+        })());
+    }
+    if args.len() == 3 && args[0] == "export-panorama-tiff" {
+        return image_result(
+            rtc360_core::imaging::export_panorama_tiff(
+                &PathBuf::from(&args[1]),
+                &PathBuf::from(&args[2]),
+            )
+            .map(|(width, height)| format!("Panorama-TIFF {width}×{height} geschrieben.")),
+        );
+    }
+    if args.len() == 3 && args[0] == "plan-hdr" {
+        return image_result(rtc360_core::hdr::export_hdr_plan(
+            &PathBuf::from(&args[1]), &PathBuf::from(&args[2]),
+        ).map(|count| format!("{count} HDR-Gruppen geplant; Prüfhinweise stehen im Bericht, noch keine Bildfusion.")));
+    }
     if args.len() == 3 && args[0] == "export-images" {
         return image_result((|| {
             let project = rtc360_core::inspect_project(&PathBuf::from(&args[1]))?;
@@ -129,7 +192,18 @@ fn main() -> ExitCode {
             && args[0] != "inspect-raster")
     {
         eprintln!("Bildexport: rtc360-cli export-images <Projektordner> <neuer Zielordner>");
+        eprintln!(
+            "E57-Test: rtc360-cli export-test-e57 <Standpunkt> <neue.e57> <Punktlimit, 0=alle>"
+        );
+        eprintln!(
+            "Scan-RGB: rtc360-cli export-scan-rgb <Standpunkt> <neue.csv> <2:1-Panorama> <Yaw-Grad> <Punktlimit, 0=alle>"
+        );
+        eprintln!(
+            "E57 mit RGB: rtc360-cli export-e57-rgb <Standpunkt> <neue.e57> <2:1-Panorama, z. B. TIF> <Yaw-Grad> <Punktlimit, 0=alle>"
+        );
+        eprintln!("Panorama-TIFF: rtc360-cli export-panorama-tiff <2:1-Panorama> <neue.tif>");
         eprintln!("Bildraster: rtc360-cli decode-img <Datei.img> <neues Raster.png>");
+        eprintln!("HDR-Plan: rtc360-cli plan-hdr <manifest.json> <neuer Plan.json>");
         eprintln!(
             "RGB vorläufig: rtc360-cli colorize-xyz <2:1-Panorama> <XYZ.csv> <neue RGB.csv> <Yaw-Grad>"
         );

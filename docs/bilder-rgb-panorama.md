@@ -4,6 +4,11 @@ Hardware: RTC360 / Windows-PC. Autor: Codex für Johann Gerner. -->
 
 ## Bedienung
 
+Build 3 ergänzt drei direkt bedienbare Exportbuttons und eine HDR-Checkbox.
+Der RGB-Button verarbeitet jetzt Scandaten des markierten Standpunkts direkt;
+der bisherige XYZ-CSV-Farbzuordner bleibt als CLI verfügbar.
+[Bedienung der Exportbuttons und Testgrenzen](exportbuttons.md).
+
 Die Desktopoberfläche bietet einen separaten Bildexport ausgewählter Standpunkte
 und eine vorläufige RGB-Zuordnung zu scannerlokalen XYZ-CSV-Punkten. Beide laufen
 im Hintergrund. Die CLI unterstützt dieselben Funktionen:
@@ -11,6 +16,7 @@ im Hintergrund. Die CLI unterstützt dieselben Funktionen:
 ```powershell
 rtc360-cli export-images '<Projektordner>' '<neuer Bildordner>'
 rtc360-cli decode-img '<Original.img>' '<neues Raster.png>'
+rtc360-cli plan-hdr '<manifest.json>' '<neuer HDR-Plan.json>'
 rtc360-cli colorize-xyz '<Panorama.png oder .exr>' '<Punkte.csv>' '<neue RGB.csv>' 0
 ```
 
@@ -28,6 +34,20 @@ Pro Standpunkt entstehen:
 - `setup.xml`: ursprüngliche Metadaten einschließlich Kinematik.
 - `manifest.json`: Originalnamen, Größen, Kamerakennung, Position, Belichtungszeit,
   Pose, weitere XML-Attribute, abgeleitete Dateien und Extraktionswarnungen.
+- `hdr-plan.json`: Belichtungsgruppen je Kamera und Aufnahmeposition, aufsteigend
+  nach tatsächlicher Belichtungszeit sortiert; individuelle XML-Attribute und
+  Posen bleiben pro Aufnahme erhalten. Wird bei neuen GUI-/CLI-Bildexporten
+  automatisch geschrieben. `plan-hdr` ergänzt den Bericht aus einem bestehenden
+  Manifest, ohne den Bildexport zu wiederholen.
+
+Der HDR-Plan meldet fehlende oder ungültige Gruppenattribute und nichtpositive
+oder nichtendliche Belichtungszeiten unter `unassigned`. Bei doppelten Dateinamen
+werden alle betroffenen Einträge dort ausgegeben. Gruppenwarnungen kennzeichnen
+abweichende Aufnahmezahlen gegenüber den beobachteten fünf Belichtungen,
+identische Belichtungszeiten, fehlende Posen und vorhandene Extraktionsfehler.
+Fünf Aufnahmen ohne Warnungen belegen nur diese Metadatenprüfungen: Der Plan
+prüft weder Pixeldateien noch die Gültigkeit der Posenmatrizen und führt keine
+Ausrichtung, HDR-Fusion oder Farbkalibrierung aus. `rgb_verified` bleibt `false`.
 
 `decode-img` decodiert das unveränderte JPEG-LS-Raster als 16-Bit-Graustufen-PNG.
 Die ursprünglichen 12-Bit-Werte werden nicht hochskaliert. Das ist eine
@@ -115,3 +135,24 @@ ungültige Punkte und HDR-Tonemapping. Release-Build beider EXEs erfolgreich.
 `--all-targets` meldet einen bestehenden `manual_is_multiple_of`-Hinweis im
 unabhängigen, bereits vorher uncommitteten Beispiel `sample_attribute_probe.rs`.
 Diese Prüfung bestätigt keine Kalibrierung, IMG-Farbinterpretation oder Panoramaqualität.
+
+## Fortsetzung: HDR-Gruppen – 15.12.2026
+
+Die neue Gruppierung wurde gegen die neun vorhandenen Exportmanifeste geprüft:
+je 36 Gruppen mit fünf Aufnahmen, insgesamt 324 Gruppen und 1.620 IMG-Dateien.
+Keine unzugeordneten Aufnahmen und keine Gruppenwarnungen. Ein unabhängiger
+Python-Abgleich bestätigte die vollständige einmalige Dateizuordnung, Kamera,
+Position, sortierte unterschiedliche Belichtungszeiten und unveränderte Attribute
+einschließlich individueller Pose. Manifest- und Plan-Hashes stehen in
+[HDR-Gruppenprüfung](hdr-gruppen-pruefung.json); erzeugte Pläne liegen unter
+`target/hdr-plan-check-2026-12-15`.
+
+Validierung: 45 Core-Bibliothekstests bestanden, einschließlich vier neuer
+HDR-Tests und erweitertem Export-/Manifest-Roundtrip mit Überschreibschutz.
+`cargo clippy -p rtc360-core -p rtc360-cli --lib --bins --tests --offline --locked -- -D warnings`
+bestanden; CLI-Debug-Build erfolgreich. Build-Artefakte im Workspace-`target`.
+Bestehende Release-Pakete wurden nicht ersetzt.
+
+Nächster Bildverarbeitungsschritt: die IMG-Pixelanordnung anhand der TIFF-Metadaten
+und decodierter Raster untersuchen und mit Referenzbildern nachweisen. Erst danach
+sind belastbares Demosaicing und eine HDR-Fusion dieser Gruppen möglich.
