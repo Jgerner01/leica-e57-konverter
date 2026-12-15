@@ -1994,7 +1994,7 @@ dependencies = [
 
 [[package]]
 name = "rtc360-cli"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "rtc360-core",
  "serde_json",
@@ -2002,7 +2002,7 @@ dependencies = [
 
 [[package]]
 name = "rtc360-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "codecsls",
  "e57",
@@ -2016,7 +2016,7 @@ dependencies = [
 
 [[package]]
 name = "rtc360-desktop"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "eframe",
