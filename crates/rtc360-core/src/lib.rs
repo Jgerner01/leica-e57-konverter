@@ -3,6 +3,7 @@
 
 mod control_selection;
 mod direction_probe;
+pub mod imaging;
 pub mod packed_rows;
 pub mod raster;
 pub mod reference;

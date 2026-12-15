@@ -5,6 +5,12 @@ Native Rust-Oberfläche für den geplanten Leica-unabhängigen Konverter nach Au
 
 ## Aktueller Stand
 
+**15.12.2026, Build 2:** Separater Bildexport in Oberfläche und CLI, Extraktion
+von JPEG-LS-/HDR-EXR-Nutzdaten, IMG-Rasterdecoder sowie vorläufige RGB-Zuordnung
+aus einem ausgerichteten 2:1-Panorama zu scannerlokalen XYZ-CSV-Punkten.
+Direktes IMG-Demosaicing, hochauflösendes Panorama-Stitching und HDR-Fusion sind
+noch offen. Anleitung und Bibliotheksrecherche: [Bilder, RGB und HDR](docs/bilder-rgb-panorama.md).
+
 Projektordner öffnen, Standpunkte suchen/auswählen, referenzierte Dateien prüfen, Metadaten und vorhandene Projektpositionen anzeigen. Das Einlesen läuft im Hintergrund. Ein Prüfprotokoll zeigt fehlende Dateien und ungültige Positionen.
 
 **Noch kein realistischer RTC360-Export:** Geometrie-, RGB- und Panoramadecoder sind nicht implementiert. Der Exportknopf bleibt gesperrt. Als Zwischenschritt wurde jedoch eine Bildvalidierung für JPEG/PNG/JPEG-XR und ein E57-Writer-Prototyp für valide Platzhalterdateien ergänzt; sie prüfen nur den Dateipfad und Dateistruktur, nicht die echte RTC360-Messgeometrie.

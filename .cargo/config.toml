@@ -1,4 +1,8 @@
 # Zweck: Build-Artefakte außerhalb des synchronisierten Projektordners ablegen.
 # Hardware: Windows-PC. Autor: Codex für Johann Gerner.
 [build]
-target-dir = "C:/rust-target/leica-e57-konverter"
+target-dir = "C:/rust-target/Konverter-E57"
+
+# VC++-Laufzeit statisch in Windows-Programme einbinden (keine Redistributable auf Zielgeräten nötig)
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

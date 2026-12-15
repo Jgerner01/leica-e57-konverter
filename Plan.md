@@ -10,6 +10,8 @@ Stand: 26.11.2026. Status: Rust-Desktopoberfläche, Rohdatenraster und Referenzv
 
 ## Umsetzungsstand
 
+- [x] 15.12.2026: Separater Bildexport (Originale, JPEG-LS, TIFF-Metadaten, HDR-EXR) und vorläufige RGB-Zuordnung aus explizitem 2:1-Panorama zu XYZ-CSV in GUI/CLI implementiert. IMG-Rasterdecoder an Originaldatei erfolgreich. Recherche zu OpenCV, Hugin/Enblend/Enfuse und HDR dokumentiert in `docs/bilder-rgb-panorama.md`. IMG-Umordnung/Demosaicing, kalibriertes Stitching, HDR-Fusion und echter E57-Export bleiben offen. Frühere nächste Schritte beziehen sich auf die Geometrieforschung.
+
 - [x] 26.11.2026: Alle 4.264 positiven Nibble-4-Stichproben um unkalibrierte Winkel und 5×5-Rohfenster ergänzt. 539/810 fehlende Punkte liegen bei −60° bis −45°; dort bleiben zugleich 721 Punkte erhalten. Nur 104/810 fehlende Fenster zeigen ≥10 cm Nachbarsprung, alle besitzen 24 positive Nachbarn. Keine pauschale Kanten-/Winkelregel. 46 Rust- und vier Python-Tests bestanden. [Winkel-/Umgebungsbericht](docs/zusatzwerte-winkel-umgebung.md). Nächster Schritt: E57-Anwesenheitsmuster in ruhigen niedrigen Fenstern und vorher festgelegten Kontrollen prüfen.
 
 - [x] 26.11.2026: Rohdistanzen derselben 10.080 festen Positionen ergänzt; 63 Slices / 508.329.666 Rasterwerte decodiert. Von 6.624 fehlenden E57-Positionen sind 6.498 positiv und 126 negativ; alle 810 fehlenden Nibble-4-Positionen positiv. Nibble 2 ist nicht gleichbedeutend mit negativer Distanz. Originalfelder unverändert, Bitmuster geprüft; 45 Rust- und zwei neue Python-Tests bestanden. [Rohdistanzbericht](docs/zusatzwerte-rohdistanzen.md). Nächster Schritt: positive Nibble-4-Fälle nach Winkel und Nachbarschaft vergleichen.

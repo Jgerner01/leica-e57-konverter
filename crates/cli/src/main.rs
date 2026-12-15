@@ -2,6 +2,45 @@
 use std::{path::PathBuf, process::ExitCode};
 fn main() -> ExitCode {
     let args: Vec<_> = std::env::args_os().skip(1).collect();
+    if args.len() == 3 && args[0] == "export-images" {
+        return image_result((|| {
+            let project = rtc360_core::inspect_project(&PathBuf::from(&args[1]))?;
+            let destination = PathBuf::from(&args[2]);
+            let paths: Vec<_> = project.scans.iter().map(|scan| scan.path.clone()).collect();
+            let count = rtc360_core::imaging::export_images(&paths, &destination)?;
+            Ok(format!(
+                "{count} Bilddateien exportiert: {}",
+                destination.display()
+            ))
+        })());
+    }
+    if args.len() == 3 && args[0] == "decode-img" {
+        return image_result(
+            rtc360_core::imaging::decode_img_raster(
+                &PathBuf::from(&args[1]),
+                &PathBuf::from(&args[2]),
+            )
+            .map(|()| "JPEG-LS-Raster als 16-Bit-PNG gespeichert; noch kein RGB-Bild.".into()),
+        );
+    }
+    if args.len() == 5 && args[0] == "colorize-xyz" {
+        return image_result((|| {
+            let yaw = args[4]
+                .to_str()
+                .ok_or("Yaw ungültig")?
+                .parse::<f64>()
+                .map_err(|e| e.to_string())?;
+            let count = rtc360_core::imaging::colorize_csv(
+                &PathBuf::from(&args[1]),
+                &PathBuf::from(&args[2]),
+                &PathBuf::from(&args[3]),
+                yaw,
+            )?;
+            Ok(format!(
+                "{count} Punkte verarbeitet; RGB-Zuordnung vorläufig, nicht kalibriert."
+            ))
+        })());
+    }
     if args.len() == 3 && (args[0] == "compare-windows" || args[0] == "compare-control-windows") {
         let compare = if args[0] == "compare-control-windows" {
             rtc360_core::reference_windows::compare_control_windows
@@ -89,6 +128,11 @@ fn main() -> ExitCode {
             && args[0] != "analyze-scan"
             && args[0] != "inspect-raster")
     {
+        eprintln!("Bildexport: rtc360-cli export-images <Projektordner> <neuer Zielordner>");
+        eprintln!("Bildraster: rtc360-cli decode-img <Datei.img> <neues Raster.png>");
+        eprintln!(
+            "RGB vorläufig: rtc360-cli colorize-xyz <2:1-Panorama> <XYZ.csv> <neue RGB.csv> <Yaw-Grad>"
+        );
         eprintln!(
             "Zusätzlich: rtc360-cli compare-grid <Standpunktordner> <Referenz.e57> [Profilbericht.json]"
         );
@@ -141,6 +185,19 @@ fn main() -> ExitCode {
         },
         Err(error) => {
             eprintln!("Projektprüfung fehlgeschlagen: {error}");
+            ExitCode::FAILURE
+        }
+    }
+}
+
+fn image_result(result: Result<String, String>) -> ExitCode {
+    match result {
+        Ok(message) => {
+            println!("{message}");
+            ExitCode::SUCCESS
+        }
+        Err(error) => {
+            eprintln!("Bildverarbeitung fehlgeschlagen: {error}");
             ExitCode::FAILURE
         }
     }

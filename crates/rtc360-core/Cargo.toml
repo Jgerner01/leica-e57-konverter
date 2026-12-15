@@ -11,4 +11,6 @@ serde_json.workspace = true
 openreadout-jpegxr = "=0.4.0"
 image = { version = "=0.25.10", default-features = false, features = ["jpeg", "png", "exr"] }
 e57 = "=0.11.13"
+flate2 = "1"
+codecsls = "=0.1.0"
 

@@ -36,6 +36,8 @@ pub struct ConverterApp {
     project_pose: bool,
     tab: DetailTab,
     pending: Option<Receiver<Result<Project, String>>>,
+    image_pending: Option<Receiver<Result<String, String>>>,
+    rgb_yaw: f64,
     status: String,
     logs: Vec<String>,
     show_log: bool,
@@ -51,7 +53,7 @@ impl ConverterApp {
             updater,
             project: None, selection: Vec::new(), active: None, search: String::new(),
             destination: String::new(), project_pose: false, tab: DetailTab::default(),
-            pending: None, status: "Projektordner öffnen, um Standpunkte zu prüfen.".into(),
+            pending: None, image_pending: None, rgb_yaw: 0.0, status: "Projektordner öffnen, um Standpunkte zu prüfen.".into(),
             logs: vec!["Entwicklungsstand: Projektinventar und Oberfläche. E57-Konvertierung noch nicht verfügbar.".into()],
             show_log: false, show_settings: false,
         }
@@ -69,6 +71,21 @@ impl ConverterApp {
     }
 
     fn poll(&mut self) {
+        if let Some(receiver) = &self.image_pending {
+            let result = match receiver.try_recv() {
+                Ok(result) => Some(result),
+                Err(mpsc::TryRecvError::Empty) => None,
+                Err(mpsc::TryRecvError::Disconnected) => {
+                    Some(Err("Bildexport wurde unerwartet beendet.".into()))
+                }
+            };
+            if let Some(result) = result {
+                self.image_pending = None;
+                self.status =
+                    result.unwrap_or_else(|error| format!("Bildexport fehlgeschlagen: {error}"));
+                self.logs.push(self.status.clone());
+            }
+        }
         let Some(receiver) = &self.pending else {
             return;
         };
@@ -156,7 +173,11 @@ impl ConverterApp {
                 ui.menu_button("Hilfe", |ui| {
                     self.updater.menu_entry(ui);
                     ui.separator();
-                    ui.label(format!("{} {}", crate::version::PROGRAMM, crate::version::FULL));
+                    ui.label(format!(
+                        "{} {}",
+                        crate::version::PROGRAMM,
+                        crate::version::FULL
+                    ));
                 });
                 if ui.button("Einstellungen").clicked() {
                     self.show_settings = true;
@@ -297,6 +318,84 @@ impl ConverterApp {
     fn export(&mut self, ui: &mut egui::Ui) {
         ui.add_space(SPACE);
         ui.heading("Export");
+        if ui
+            .add_enabled(
+                self.project.is_some()
+                    && self.pending.is_none()
+                    && self.image_pending.is_none()
+                    && self.selection.iter().any(|v| *v),
+                egui::Button::new("Bilddateien separat exportieren …"),
+            )
+            .clicked()
+            && let Some(parent) = rfd::FileDialog::new()
+                .set_title("Ziel für separaten Bildordner wählen")
+                .pick_folder()
+            && let Some(project) = &self.project
+        {
+            let stamp = std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap_or_default()
+                .as_millis();
+            let destination = parent.join(format!("RTC360-Bilder-{stamp}"));
+            let paths: Vec<_> = project
+                .scans
+                .iter()
+                .zip(&self.selection)
+                .filter(|(_, selected)| **selected)
+                .map(|(scan, _)| scan.path.clone())
+                .collect();
+            let (tx, rx) = mpsc::channel();
+            self.image_pending = Some(rx);
+            self.status = format!("Bilddateien werden exportiert: {}", destination.display());
+            self.logs.push(self.status.clone());
+            std::thread::spawn(move || {
+                let result =
+                    rtc360_core::imaging::export_images(&paths, &destination).map(|count| {
+                        format!("{count} Bilddateien exportiert: {}", destination.display())
+                    });
+                let _ = tx.send(result);
+            });
+        }
+        ui.small("Originalbilder, Belichtungsreihen und HDR-EXR separat. Vorläufige RGB-Zuordnung benötigt ein ausgerichtetes 2:1-Panorama und scannerlokale XYZ-CSV.");
+        ui.horizontal(|ui| {
+            ui.label("Panorama-Ausrichtung (Grad)");
+            ui.add(egui::DragValue::new(&mut self.rgb_yaw));
+            if ui
+                .add_enabled(
+                    self.image_pending.is_none(),
+                    egui::Button::new("RGB zu XYZ-CSV zuordnen …"),
+                )
+                .clicked()
+                && let Some(panorama) = rfd::FileDialog::new()
+                    .set_title("Equirektangulares 2:1-Panorama auswählen")
+                    .add_filter("Panorama", &["png", "jpg", "jpeg", "exr"])
+                    .pick_file()
+                && let Some(source) = rfd::FileDialog::new()
+                    .set_title("Scannerlokale Punkte: x,y,z in Metern")
+                    .add_filter("XYZ-CSV", &["csv"])
+                    .pick_file()
+                && let Some(destination) = rfd::FileDialog::new()
+                    .set_title("Neue CSV mit vorläufigen RGB-Werten")
+                    .set_file_name("punkte-rgb.csv")
+                    .save_file()
+            {
+                let yaw = self.rgb_yaw;
+                let (tx, rx) = mpsc::channel();
+                self.image_pending = Some(rx);
+                self.status = "Vorläufige RGB-Zuordnung läuft …".into();
+                std::thread::spawn(move || {
+                    let result =
+                        rtc360_core::imaging::colorize_csv(&panorama, &source, &destination, yaw)
+                            .map(|count| {
+                                format!(
+                                    "{count} Punkte mit vorläufiger RGB-Zuordnung: {}",
+                                    destination.display()
+                                )
+                            });
+                    let _ = tx.send(result);
+                });
+            }
+        });
         ui.horizontal(|ui| {
             ui.label("Zielordner");
             ui.text_edit_singleline(&mut self.destination);
@@ -346,7 +445,7 @@ impl ConverterApp {
 impl eframe::App for ConverterApp {
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
         self.poll();
-        if self.pending.is_some() {
+        if self.pending.is_some() || self.image_pending.is_some() {
             ui.ctx().request_repaint_after(POLL_INTERVAL);
         }
         egui::Panel::top("header").show(ui, |ui| self.header(ui));
